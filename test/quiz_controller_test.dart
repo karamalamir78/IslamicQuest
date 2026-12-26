@@ -39,6 +39,9 @@ class _FakeAssetBundle extends CachingAssetBundle {
 }
 
 class _SilentAudioService extends AudioService {
+  // Keep the explicit constructor: AudioService exposes its storage dependency
+  // as a private field-formal parameter from another library.
+  // ignore: use_super_parameters
   _SilentAudioService(StorageService storageService)
       : super(storageService, player: null);
 
