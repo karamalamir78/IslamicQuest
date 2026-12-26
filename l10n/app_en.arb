@@ -1,6 +1,6 @@
 {
   "@@locale": "en",
-  "appName": "NoorQuest",
+  "appName": "Noor Al-Islam",
   "startGame": "Start Game",
   "continueGame": "Continue Game",
   "settings": "Settings",
@@ -86,5 +86,5 @@
   "categoryAqeedah": "Tawheed & creed",
   "categoryProphets": "Prophets & messengers",
   "categoryPillars": "Pillars of Islam",
-  "errorLoadingQuestions": "Unable to load questions for this stage."
+  "errorLoadingQuestions": "Questions for this stage could not be loaded. Check that its question file exists, then try again."
 }
