@@ -73,9 +73,35 @@ class _QuizScreenState extends State<QuizScreen> {
                 ? Center(
                     child: Padding(
                       padding: const EdgeInsets.all(24),
-                      child: Text(
-                        l10n.errorLoadingQuestions,
-                        textAlign: TextAlign.center,
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          const Icon(
+                            Icons.error_outline,
+                            size: 48,
+                            color: AppColors.wrongRed,
+                          ),
+                          const SizedBox(height: 12),
+                          Text(
+                            l10n.errorLoadingQuestions,
+                            textAlign: TextAlign.center,
+                          ),
+                          const SizedBox(height: 20),
+                          SizedBox(
+                            width: double.infinity,
+                            child: ElevatedButton(
+                              onPressed: controller.isLoading
+                                  ? null
+                                  : () => controller.startStage(),
+                              child: Text(l10n.retry),
+                            ),
+                          ),
+                          TextButton(
+                            onPressed: () => Navigator.of(context)
+                                .popUntil((route) => route.isFirst),
+                            child: Text(l10n.backToHome),
+                          ),
+                        ],
                       ),
                     ),
                   )
