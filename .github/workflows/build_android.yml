@@ -35,11 +35,11 @@ jobs:
       - name: Run tests
         run: flutter test
 
-      - name: Build release APK
-        run: flutter build apk --release
+      - name: Build release APK (Android 9+ / ARM64)
+        run: flutter build apk --release --target-platform android-arm64
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: noor-al-islam-release-apk
+          name: noor-al-islam-android-arm64-release-apk
           path: build/app/outputs/flutter-apk/app-release.apk
