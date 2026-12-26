@@ -3,7 +3,8 @@ import '../../core/constants/app_constants.dart';
 import 'storage_service.dart';
 
 class AudioService {
-  AudioService(this._storageService);
+  AudioService(this._storageService, {AudioPlayer? player})
+      : _sfxPlayer = player;
 
   final StorageService _storageService;
   // Create the platform player lazily so services can be safely instantiated
