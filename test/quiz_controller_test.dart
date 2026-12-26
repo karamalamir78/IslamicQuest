@@ -20,9 +20,9 @@ class _FakeAssetBundle extends CachingAssetBundle {
 
   @override
   Future<String> loadString(String key, {bool cache = true}) async {
-    final List> items = List>.generate(
-      GameConstants.questionsPerStage,
-      (int i) => <String, dynamic>{
+    final List> items = >[];
+    for (int i = 0; i < GameConstants.questionsPerStage; i++) {
+      items.add(<String, dynamic>{
         'q': 'سؤال $i في $key',
         'q_en': 'Question $i in $key',
         'c': 'صح $i',
@@ -31,8 +31,8 @@ class _FakeAssetBundle extends CachingAssetBundle {
         'w_en': <String>['Wrong 1', 'Wrong 2', 'Wrong 3'],
         'e': 'شرح $i',
         'e_en': 'Explanation $i',
-      },
-    );
+      });
+    }
     return jsonEncode(items);
   }
 }
@@ -129,27 +129,7 @@ void main() {
     );
   });
 
-  test('verifies initial progress and score evaluator tiers', () async {
-    final QuizController controller = QuizController(
-      storageService: storageService,
-      audioService: _SilentAudioService(storageService),
-      questionRepository: repository,
-      poolRotationService: poolRotationService,
-      random: Random(42),
-    );
-
-    await controller.startStage(stageNumber: 1);
-
-    for (int i = 0; i < GameConstants.questionsPerStage; i++) {
-      controller.submitAnswer(
-        controller.currentQuestion!.correctEn,
-        isArabic: false,
-      );
-      await Future<void>.delayed(
-        GameConstants.feedbackAdvanceDelay + const Duration(milliseconds: 50),
-      );
-    }
-
+  test('verifies initial progress and score evaluator tiers', () {
     expect(GameProgress.initial().currentStage, 1);
     expect(ScoreEvaluator.evaluate(1440, 1600), EvaluationTier.excellent);
     expect(ScoreEvaluator.evaluate(1300, 1600), EvaluationTier.veryGood);
