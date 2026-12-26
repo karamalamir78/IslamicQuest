@@ -1,8 +1,5 @@
-# Keep Flutter and Google Fonts reflection/serialization metadata
--keep class io.flutter.app.** { *; }
--keep class io.flutter.plugin.**  { *; }
--keep class io.flutter.util.**  { *; }
--keep class io.flutter.view.**  { *; }
--keep class io.flutter.**  { *; }
--keep class io.flutter.embedding.** { *; }
--dontwarn io.flutter.embedding.**
+# Keep rules are intentionally minimal.
+# Flutter and Android plugins provide their own consumer rules.
+# Avoid broad io.flutter.** keep rules: they retain unused legacy
+# Play Store deferred-component classes and trigger missing Play Core
+# references during R8 when deferred components are not configured.
