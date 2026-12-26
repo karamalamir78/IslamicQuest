@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../../core/constants/game_constants.dart';
 import '../../core/localization/app_localizations.dart';
+import '../../core/localization/locale_controller.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/utils/time_formatter.dart';
 import '../../data/models/stage_result.dart';
@@ -18,10 +19,17 @@ class StageResultScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final QuizController controller = context.read<QuizController>();
+    final bool isArabic = context.watch<LocaleController>().isArabic;
     final l10n = context.l10n;
     final bool passed = result.passed;
     final bool completedAll =
         passed && result.stageNumber >= GameConstants.totalStages;
+
+    final String encouragement = passed
+        ? (isArabic ? 'واصلوا هكذا، أحسنتم!' : 'Keep it up. Well done!')
+        : (isArabic
+            ? 'قوموا بتطوير معلوماتكم، وحاولوا مرة أخرى.'
+            : 'Keep learning and improving. Try again!');
 
     return Scaffold(
       appBar: AppBar(
@@ -63,6 +71,15 @@ class StageResultScreen extends StatelessWidget {
                             color: passed
                                 ? AppColors.correctGreen
                                 : AppColors.wrongRed,
+                          ),
+                    ),
+                    const SizedBox(height: 8),
+                    Text(
+                      encouragement,
+                      textAlign: TextAlign.center,
+                      style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                            fontWeight: FontWeight.w700,
+                            color: AppColors.ink,
                           ),
                     ),
                   ],
