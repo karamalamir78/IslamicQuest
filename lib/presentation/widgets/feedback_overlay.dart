@@ -30,7 +30,7 @@ class FeedbackOverlay extends StatelessWidget {
     return Positioned.fill(
       child: IgnorePointer(
         child: Container(
-          color: AppColors.ink.withValues(alpha: 0.35),
+          color: AppColors.ink.withOpacity(0.35),
           child: Center(
             child: AnimatedScale(
               scale: feedbackType == FeedbackType.none ? 0.6 : 1.0,
@@ -46,7 +46,7 @@ class FeedbackOverlay extends StatelessWidget {
                       shape: BoxShape.circle,
                       boxShadow: [
                         BoxShadow(
-                          color: AppColors.ink.withValues(alpha: 0.25),
+                          color: AppColors.ink.withOpacity(0.25),
                           blurRadius: 16,
                         ),
                       ],
