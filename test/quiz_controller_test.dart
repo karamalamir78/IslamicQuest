@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:math';
+
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:noorquest/core/constants/game_constants.dart';
@@ -20,7 +21,7 @@ class _FakeAssetBundle extends CachingAssetBundle {
 
   @override
   Future<String> loadString(String key, {bool cache = true}) async {
-    final List> items = >[];
+    final List<Map<String, dynamic>> items = <Map<String, dynamic>>[];
     for (int i = 0; i < GameConstants.questionsPerStage; i++) {
       items.add(<String, dynamic>{
         'q': 'سؤال $i في $key',
@@ -42,16 +43,12 @@ class _SilentAudioService extends AudioService {
 
   @override
   Future<void> playCorrect() async {}
-
   @override
   Future<void> playWrong() async {}
-
   @override
   Future<void> playTimeout() async {}
-
   @override
   Future<void> playStagePass() async {}
-
   @override
   Future<void> playStageFail() async {}
 }
@@ -79,10 +76,8 @@ void main() {
       poolRotationService: poolRotationService,
       random: Random(42),
     );
-
     await controller.startStage(stageNumber: 1);
     expect(controller.activePoolIndex, 0);
-
     for (int i = 0; i < GameConstants.questionsPerStage; i++) {
       final String chosenOption = i < 14
           ? controller.currentQuestion!.wrongEn.first
@@ -92,11 +87,11 @@ void main() {
         GameConstants.feedbackAdvanceDelay + const Duration(milliseconds: 50),
       );
     }
-
     expect(controller.stageCompleted, isTrue);
     expect(controller.lastStageResult?.passed, isFalse);
     expect(controller.activePoolIndex, 1);
     expect(controller.progress.totalScore, 0);
+    controller.dispose();
   });
 
   test('advances stage and banks score on pass (>= 15/20)', () async {
@@ -107,9 +102,7 @@ void main() {
       poolRotationService: poolRotationService,
       random: Random(42),
     );
-
     await controller.startStage(stageNumber: 1);
-
     for (int i = 0; i < GameConstants.questionsPerStage; i++) {
       final String chosenOption = i < 15
           ? controller.currentQuestion!.correctEn
@@ -119,14 +112,11 @@ void main() {
         GameConstants.feedbackAdvanceDelay + const Duration(milliseconds: 50),
       );
     }
-
     expect(controller.stageCompleted, isTrue);
     expect(controller.lastStageResult?.passed, isTrue);
     expect(controller.progress.currentStage, 2);
-    expect(
-      controller.progress.totalScore,
-      15 * GameConstants.pointsPerCorrectAnswer,
-    );
+    expect(controller.progress.totalScore, 15 * GameConstants.pointsPerCorrectAnswer);
+    controller.dispose();
   });
 
   test('verifies initial progress and score evaluator tiers', () {
