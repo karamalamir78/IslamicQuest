@@ -38,8 +38,8 @@ class StageResultScreen extends StatelessWidget {
                 padding: const EdgeInsets.all(20),
                 decoration: BoxDecoration(
                   color: passed
-                      ? AppColors.correctGreen.withValues(alpha: 0.1)
-                      : AppColors.wrongRed.withValues(alpha: 0.1),
+                      ? AppColors.correctGreen.withOpacity(0.1)
+                      : AppColors.wrongRed.withOpacity(0.1),
                   borderRadius: BorderRadius.circular(20),
                   border: Border.all(
                     color: passed ? AppColors.correctGreen : AppColors.wrongRed,
