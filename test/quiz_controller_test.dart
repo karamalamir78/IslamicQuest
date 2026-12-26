@@ -14,19 +14,21 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 class _FakeAssetBundle extends CachingAssetBundle {
   @override
-  Future<ByteData> load(String key) async => throw UnimplementedError();
+  Future<ByteData> load(String key) async {
+    throw UnimplementedError('load is not used in unit tests: $key');
+  }
 
   @override
   Future<String> loadString(String key, {bool cache = true}) async {
-    final List> items = List.generate(
+    final List> items = List>.generate(
       GameConstants.questionsPerStage,
-      (i) => {
+      (int i) => <String, dynamic>{
         'q': 'سؤال $i في $key',
         'q_en': 'Question $i in $key',
         'c': 'صح $i',
         'c_en': 'Correct $i',
-        'w': ['خطأ 1', 'خطأ 2', 'خطأ 3'],
-        'w_en': ['Wrong 1', 'Wrong 2', 'Wrong 3'],
+        'w': <String>['خطأ 1', 'خطأ 2', 'خطأ 3'],
+        'w_en': <String>['Wrong 1', 'Wrong 2', 'Wrong 3'],
         'e': 'شرح $i',
         'e_en': 'Explanation $i',
       },
@@ -62,7 +64,7 @@ void main() {
   late QuestionRepository repository;
 
   setUp(() async {
-    SharedPreferences.setMockInitialValues({});
+    SharedPreferences.setMockInitialValues(<String, Object>{});
     final SharedPreferences prefs = await SharedPreferences.getInstance();
     storageService = StorageService(prefs);
     poolRotationService = PoolRotationService(storageService);
@@ -82,11 +84,13 @@ void main() {
     expect(controller.activePoolIndex, 0);
 
     for (int i = 0; i < GameConstants.questionsPerStage; i++) {
-      final String wrongOption = i < 14
+      final String chosenOption = i < 14
           ? controller.currentQuestion!.wrongEn.first
           : controller.currentQuestion!.correctEn;
-      controller.submitAnswer(wrongOption, isArabic: false);
-      await Future<void>.delayed(GameConstants.feedbackAdvanceDelay + const Duration(milliseconds: 50));
+      controller.submitAnswer(chosenOption, isArabic: false);
+      await Future<void>.delayed(
+        GameConstants.feedbackAdvanceDelay + const Duration(milliseconds: 50),
+      );
     }
 
     expect(controller.stageCompleted, isTrue);
@@ -107,20 +111,25 @@ void main() {
     await controller.startStage(stageNumber: 1);
 
     for (int i = 0; i < GameConstants.questionsPerStage; i++) {
-      final String option = i < 15
+      final String chosenOption = i < 15
           ? controller.currentQuestion!.correctEn
           : controller.currentQuestion!.wrongEn.first;
-      controller.submitAnswer(option, isArabic: false);
-      await Future<void>.delayed(GameConstants.feedbackAdvanceDelay + const Duration(milliseconds: 50));
+      controller.submitAnswer(chosenOption, isArabic: false);
+      await Future<void>.delayed(
+        GameConstants.feedbackAdvanceDelay + const Duration(milliseconds: 50),
+      );
     }
 
     expect(controller.stageCompleted, isTrue);
     expect(controller.lastStageResult?.passed, isTrue);
     expect(controller.progress.currentStage, 2);
-    expect(controller.progress.totalScore, 15 * GameConstants.pointsPerCorrectAnswer);
+    expect(
+      controller.progress.totalScore,
+      15 * GameConstants.pointsPerCorrectAnswer,
+    );
   });
 
-  test('timeout counts as unanswered rather than wrong', () async {
+  test('verifies initial progress and score evaluator tiers', () async {
     final QuizController controller = QuizController(
       storageService: storageService,
       audioService: _SilentAudioService(storageService),
@@ -136,10 +145,11 @@ void main() {
         controller.currentQuestion!.correctEn,
         isArabic: false,
       );
-      await Future<void>.delayed(GameConstants.feedbackAdvanceDelay + const Duration(milliseconds: 50));
+      await Future<void>.delayed(
+        GameConstants.feedbackAdvanceDelay + const Duration(milliseconds: 50),
+      );
     }
 
-    // Verify initial progress helper and score evaluator tiers.
     expect(GameProgress.initial().currentStage, 1);
     expect(ScoreEvaluator.evaluate(1440, 1600), EvaluationTier.excellent);
     expect(ScoreEvaluator.evaluate(1300, 1600), EvaluationTier.veryGood);
