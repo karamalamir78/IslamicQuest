@@ -6,12 +6,26 @@ import '../../core/localization/app_localizations.dart';
 import '../../core/localization/locale_controller.dart';
 import '../../core/theme/app_colors.dart';
 import '../../game/quiz_controller.dart';
+import '../../data/services/audio_service.dart';
 import '../widgets/progress_bar.dart';
 import 'settings_screen.dart';
 import 'stage_intro_screen.dart';
 
-class HomeScreen extends StatelessWidget {
+class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
+
+  @override
+  State<HomeScreen> createState() => _HomeScreenState();
+}
+
+class _HomeScreenState extends State<HomeScreen> {
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) context.read<AudioService>().playWelcome();
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
