@@ -6,7 +6,9 @@ class AudioService {
   AudioService(this._storageService);
 
   final StorageService _storageService;
-  final AudioPlayer _sfxPlayer = AudioPlayer();
+  // Create the platform player lazily so services can be safely instantiated
+  // in unit tests and in environments without an audio plugin implementation.
+  AudioPlayer? _sfxPlayer;
 
   Future<void> playCorrect() => _playAsset(AppConstants.soundCorrect);
 
@@ -21,14 +23,16 @@ class AudioService {
   Future<void> _playAsset(String assetPath) async {
     if (!_storageService.isSoundEnabled()) return;
     try {
-      await _sfxPlayer.stop();
-      await _sfxPlayer.play(AssetSource(assetPath));
+      final AudioPlayer player = _sfxPlayer ??= AudioPlayer();
+      await player.stop();
+      await player.play(AssetSource(assetPath));
     } catch (_) {
       // Graceful fallback when MP3 assets are absent or audio hardware is unavailable.
     }
   }
 
   Future<void> dispose() async {
-    await _sfxPlayer.dispose();
+    await _sfxPlayer?.dispose();
+    _sfxPlayer = null;
   }
 }
