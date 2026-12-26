@@ -1,0 +1,90 @@
+{
+  "@@locale": "ar",
+  "appName": "نور كويست",
+  "startGame": "ابدأ اللعبة",
+  "continueGame": "متابعة اللعب",
+  "settings": "الإعدادات",
+  "language": "اللغة",
+  "arabic": "العربية",
+  "english": "الإنجليزية",
+  "soundEffects": "المؤثرات الصوتية",
+  "backgroundMusic": "الموسيقى الخلفية",
+  "resetProgress": "إعادة ضبط التقدم",
+  "resetProgressConfirm": "هل تريد إعادة ضبط المرحلة وتدوير المجموعات والرصيد التراكمي؟",
+  "cancel": "إلغاء",
+  "confirm": "تأكيد",
+  "stageLabel": "المرحلة {stage}",
+  "@stageLabel": {
+    "placeholders": {
+      "stage": {
+        "type": "int"
+      }
+    }
+  },
+  "stageRulesSummary": "{questions} سؤال · {passThreshold} للنجاح",
+  "@stageRulesSummary": {
+    "placeholders": {
+      "questions": {
+        "type": "int"
+      },
+      "passThreshold": {
+        "type": "int"
+      }
+    }
+  },
+  "beginStage": "ابدأ المرحلة",
+  "questionCounter": "{current}/{total}",
+  "@questionCounter": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "correctAnswer": "إجابة صحيحة",
+  "wrongAnswer": "إجابة خاطئة",
+  "timeoutLabel": "انتهى الوقت",
+  "stagePassed": "تم اجتياز المرحلة!",
+  "stageFailedRetry": "لم تجتز المرحلة، حاول مرة أخرى بأسئلة جديدة",
+  "correctCount": "صحيحة",
+  "wrongCount": "خاطئة",
+  "timeoutCount": "لم يُجب عليها",
+  "durationLabel": "المدة",
+  "stageScore": "نقاط المرحلة",
+  "nextStage": "المرحلة التالية",
+  "retryStage": "إعادة المرحلة",
+  "finalEvaluation": "التقييم النهائي",
+  "totalScore": "المجموع الكلي",
+  "playAgain": "العب مجدداً",
+  "evalExcellent": "ممتاز",
+  "evalVeryGood": "جيد جداً",
+  "evalGood": "جيد",
+  "evalAverage": "متوسط",
+  "evalWeak": "ضعيف — بحاجة إلى تطوير معلوماتك",
+  "totalProgressLabel": "المرحلة {stage} / {totalStages} · النقاط: {score}",
+  "@totalProgressLabel": {
+    "placeholders": {
+      "stage": {
+        "type": "int"
+      },
+      "totalStages": {
+        "type": "int"
+      },
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "categoryQuran": "القرآن وعلومه",
+  "categoryHadith": "علوم الحديث",
+  "categorySeerah": "السيرة النبوية",
+  "categoryCompanions": "الصحابة والتابعون",
+  "categoryFiqh": "الفقه الإسلامي",
+  "categoryAqeedah": "التوحيد والعقيدة",
+  "categoryProphets": "الأنبياء والرسل",
+  "categoryPillars": "أركان الإسلام",
+  "errorLoadingQuestions": "تعذر تحميل أسئلة هذه المرحلة."
+}
