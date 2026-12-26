@@ -77,7 +77,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
               child: Column(
                 children: [
                   SwitchListTile(
-                    activeThumbColor: AppColors.deepGreen,
+                    activeColor: AppColors.deepGreen,
                     title: Text(l10n.soundEffects),
                     value: _soundEnabled,
                     onChanged: (value) async {
@@ -87,7 +87,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   ),
                   const Divider(height: 1),
                   SwitchListTile(
-                    activeThumbColor: AppColors.deepGreen,
+                    activeColor: AppColors.deepGreen,
                     title: Text(l10n.backgroundMusic),
                     value: _musicEnabled,
                     onChanged: (value) async {
