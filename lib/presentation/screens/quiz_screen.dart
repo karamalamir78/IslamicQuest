@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../../core/constants/game_constants.dart';
@@ -5,6 +6,7 @@ import '../../core/localization/app_localizations.dart';
 import '../../core/localization/locale_controller.dart';
 import '../../core/theme/app_colors.dart';
 import '../../data/models/question.dart';
+import '../../data/services/audio_service.dart';
 import '../../game/quiz_controller.dart';
 import '../widgets/answer_button.dart';
 import '../widgets/feedback_overlay.dart';
@@ -92,13 +94,19 @@ class _QuizScreenState extends State<QuizScreen> {
                             child: ElevatedButton(
                               onPressed: controller.isLoading
                                   ? null
-                                  : () => controller.startStage(),
+                                  : () {
+                                      unawaited(context.read<AudioService>().playTap());
+                                      controller.startStage();
+                                    },
                               child: Text(l10n.retry),
                             ),
                           ),
                           TextButton(
-                            onPressed: () => Navigator.of(context)
-                                .popUntil((route) => route.isFirst),
+                            onPressed: () {
+                              unawaited(context.read<AudioService>().playTap());
+                              Navigator.of(context)
+                                  .popUntil((route) => route.isFirst);
+                            },
                             child: Text(l10n.backToHome),
                           ),
                         ],
@@ -150,10 +158,13 @@ class _QuizScreenState extends State<QuizScreen> {
                                     showResult: controller.isLocked,
                                     isSelected: isSelected,
                                     isCorrect: isCorrect,
-                                    onTap: () => controller.submitAnswer(
-                                      option,
-                                      isArabic: isArabic,
-                                    ),
+                                    onTap: () {
+                                      unawaited(context.read<AudioService>().playSelect());
+                                      controller.submitAnswer(
+                                        option,
+                                        isArabic: isArabic,
+                                      );
+                                    },
                                   );
                                 },
                               ),
