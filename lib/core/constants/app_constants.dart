@@ -1,7 +1,7 @@
 class AppConstants {
   AppConstants._();
 
-  static const String appName = 'NoorQuest';
+  static const String appName = 'Noor Al-Islam';
   static const String logoAssetPath = 'assets/images/logo.png';
   static const String questionsAssetPrefix = 'assets/questions/';
   static const String soundsAssetPrefix = 'assets/sounds/';
