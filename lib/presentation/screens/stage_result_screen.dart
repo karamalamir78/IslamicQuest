@@ -7,17 +7,38 @@ import '../../core/theme/app_colors.dart';
 import '../../core/utils/time_formatter.dart';
 import '../../data/models/stage_result.dart';
 import '../../game/quiz_controller.dart';
+import '../../data/services/audio_service.dart';
 import '../widgets/stat_row.dart';
 import 'final_result_screen.dart';
 import 'stage_intro_screen.dart';
 
-class StageResultScreen extends StatelessWidget {
+class StageResultScreen extends StatefulWidget {
   const StageResultScreen({super.key, required this.result});
 
   final StageResult result;
 
   @override
+  State<StageResultScreen> createState() => _StageResultScreenState();
+}
+
+class _StageResultScreenState extends State<StageResultScreen> {
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      final audio = context.read<AudioService>();
+      if (widget.result.passed) {
+        audio.playStagePassVoice();
+      } else {
+        audio.playStageFailVoice();
+      }
+    });
+  }
+
+  @override
   Widget build(BuildContext context) {
+    final StageResult result = widget.result;
     final QuizController controller = context.read<QuizController>();
     final bool isArabic = context.watch<LocaleController>().isArabic;
     final l10n = context.l10n;
