@@ -39,7 +39,8 @@ class _FakeAssetBundle extends CachingAssetBundle {
 }
 
 class _SilentAudioService extends AudioService {
-  _SilentAudioService(super.storageService);
+  _SilentAudioService(StorageService storageService)
+      : super(storageService, player: null);
 
   @override
   Future<void> playCorrect() async {}
