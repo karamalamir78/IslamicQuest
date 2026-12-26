@@ -21,10 +21,12 @@ class FeedbackOverlay extends StatelessWidget {
       FeedbackType.none => Colors.transparent,
     };
 
+    // A correct answer must never display a cross: use a clear check mark.
     final IconData iconData = switch (feedbackType) {
-      FeedbackType.timeout => Icons.schedule,
-      FeedbackType.correct || FeedbackType.wrong => Icons.close,
-      FeedbackType.none => Icons.close,
+      FeedbackType.correct => Icons.check_rounded,
+      FeedbackType.wrong => Icons.close_rounded,
+      FeedbackType.timeout => Icons.schedule_rounded,
+      FeedbackType.none => Icons.help_outline_rounded,
     };
 
     return Positioned.fill(
@@ -53,7 +55,7 @@ class FeedbackOverlay extends StatelessWidget {
                     ),
                     child: Icon(
                       iconData,
-                      size: 56,
+                      size: 62,
                       color: AppColors.white,
                     ),
                   ),
