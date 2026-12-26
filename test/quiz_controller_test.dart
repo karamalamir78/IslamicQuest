@@ -79,6 +79,7 @@ void main() {
       questionRepository: repository,
       poolRotationService: poolRotationService,
       random: Random(42),
+      feedbackAdvanceDelay: const Duration(milliseconds: 1),
     );
     await controller.startStage(stageNumber: 1);
     expect(controller.activePoolIndex, 0);
@@ -87,9 +88,7 @@ void main() {
           ? controller.currentQuestion!.wrongEn.first
           : controller.currentQuestion!.correctEn;
       controller.submitAnswer(chosenOption, isArabic: false);
-      await Future<void>.delayed(
-        GameConstants.feedbackAdvanceDelay + const Duration(milliseconds: 50),
-      );
+      await Future<void>.delayed(const Duration(milliseconds: 10));
     }
     expect(controller.stageCompleted, isTrue);
     expect(controller.lastStageResult?.passed, isFalse);
@@ -105,6 +104,7 @@ void main() {
       questionRepository: repository,
       poolRotationService: poolRotationService,
       random: Random(42),
+      feedbackAdvanceDelay: const Duration(milliseconds: 1),
     );
     await controller.startStage(stageNumber: 1);
     for (int i = 0; i < GameConstants.questionsPerStage; i++) {
@@ -112,9 +112,7 @@ void main() {
           ? controller.currentQuestion!.correctEn
           : controller.currentQuestion!.wrongEn.first;
       controller.submitAnswer(chosenOption, isArabic: false);
-      await Future<void>.delayed(
-        GameConstants.feedbackAdvanceDelay + const Duration(milliseconds: 50),
-      );
+      await Future<void>.delayed(const Duration(milliseconds: 10));
     }
     expect(controller.stageCompleted, isTrue);
     expect(controller.lastStageResult?.passed, isTrue);
