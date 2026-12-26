@@ -18,7 +18,7 @@ Future<void> main() async {
   );
 
   runApp(
-    NoorQuestApp(
+    NoorAlIslamApp(
       storageService: storageService,
       audioService: audioService,
       questionRepository: questionRepository,
