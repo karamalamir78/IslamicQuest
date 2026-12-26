@@ -17,7 +17,7 @@ class QuestionCard extends StatelessWidget {
         border: Border.all(color: AppColors.gold, width: 1.5),
         boxShadow: [
           BoxShadow(
-            color: AppColors.deepGreen.withValues(alpha: 0.06),
+            color: AppColors.deepGreen.withOpacity(0.06),
             blurRadius: 12,
             offset: const Offset(0, 4),
           ),
