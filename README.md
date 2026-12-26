@@ -1,33 +1,24 @@
-# NoorQuest (نور كويست)
+# Noor Al-Islam (نور الإسلام)
 
-Bilingual Islamic knowledge quiz game built with Flutter (Android-first, RTL/LTR ready).
+A bilingual Arabic/English Islamic knowledge quiz app built with Flutter.
 
-- **English:** 8 stages of 20-question pools (320 total bilingual questions), 20-second per-question timers, ≥15/20 pass threshold, automatic pool rotation on failure, persistent progress, and full Arabic/English localization.
-- **العربية:** لعبة مسابقات معرفية إسلامية ثنائية اللغة (8 مراحل × 20 سؤالاً مع تدوير المجموعات عند الإخفاق، مؤقت 20 ثانية، حد نجاح 15/20، وحفظ دائم للتقدم).
+## Current implementation
 
-## Screenshots
-> Add screenshots under `assets/images/screenshots/` before release.
+- Arabic RTL and English LTR localization.
+- Quiz engine with a 20-second question timer, answer feedback, scoring, and a stage pass threshold.
+- Persistent progress and question-pool rotation after a failed stage.
+- Android-first Flutter project with automated analysis, tests, and release APK workflow.
 
-## Features
-- Full RTL/LTR mirroring (`Cairo` for Arabic, `Inter` for English).
-- Pool rotation (`pool1` ↔ `pool2`) per category when a stage is failed.
-- Timeout tracked separately as unanswered (not wrong).
-- Five-tier final evaluation (`Excellent` / `ممتاز` down to `Weak` / `ضعيف`).
-- Graceful audio fallback when MP3 files are missing.
+## Important content status
 
-## Audio Assets Setup
-Place these 5 files in `assets/sounds/`:
-- `correct.mp3`
-- `wrong.mp3`
-- `timeout.mp3`
-- `stage_pass.mp3`
-- `stage_fail.mp3`
+The game configuration currently defines eight subject stages and two question pools per subject. **Only the two Quran question-pool files are currently present in the repository.** The other fourteen pool files must be authored, checked against reliable Islamic references, and added before the remaining seven stages can be played. The configured stage count is not proof that all content is complete.
 
-Obtain CC0 or royalty-free clips from **SFXMint (CC0)** or **Pixabay**, then re-run `flutter pub get`.
+The repository also does not yet contain the referenced logo image or the five optional sound files. The interface has a fallback for the missing logo; optional audio assets are not bundled yet.
 
-## Build & Test (Android)
-```bash
-flutter pub get
-flutter analyze
-flutter test
-flutter build apk --release
+Religious questions and explanations should be reviewed by a qualified subject-matter reviewer before public release. Verify hadith grading and disputed scholarly classifications rather than presenting weak or disputed reports as established facts.
+
+## Build and test
+
+Run `flutter pub get`, `flutter gen-l10n`, `flutter analyze`, `flutter test`, then `flutter build apk --release`.
+
+The GitHub Actions workflow builds a release APK and uploads it as the `noor-al-islam-release-apk` artifact.
