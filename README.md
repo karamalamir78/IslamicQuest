@@ -27,3 +27,13 @@ The GitHub Actions workflow builds a release APK and uploads it as the `noor-al-
 ## Sound effects
 
 The app bundles seven natural, non-musical effects from [abdulmominsakib/halal-sound-effects](https://github.com/abdulmominsakib/halal-sound-effects). Files are stored in `assets/sounds/` and packaged with the APK, so no network access is needed for playback. The in-app Sound effects setting enables or disables them. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the MIT license notice.
+
+### Sound mapping
+
+- Button feedback: `tap`
+- Answer selection: `select`
+- Correct answer: `success`
+- Incorrect answer: `error`
+- Question timer expiry: `timer_end`
+- Stage passed: `goal_reached`
+- Stage failed: `warning`
