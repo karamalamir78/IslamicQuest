@@ -23,6 +23,27 @@ class QuizScreen extends StatefulWidget {
 
 class _QuizScreenState extends State<QuizScreen> {
   bool _navigatedToResult = false;
+  int _lastHeartbeatSecond = -1;
+
+  void _syncHeartbeat(QuizController controller) {
+    final audio = context.read<AudioService>();
+    if (controller.currentQuestion == null || controller.isLoading || controller.stageCompleted) {
+      _lastHeartbeatSecond = -1;
+      unawaited(audio.stopHeartbeat());
+      return;
+    }
+    unawaited(audio.startHeartbeat());
+    if (_lastHeartbeatSecond != controller.secondsRemaining) {
+      _lastHeartbeatSecond = controller.secondsRemaining;
+      unawaited(audio.setHeartbeatIntensity(controller.secondsRemaining));
+    }
+  }
+
+  @override
+  void dispose() {
+    unawaited(context.read<AudioService>().stopHeartbeat());
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -46,6 +67,7 @@ class _QuizScreenState extends State<QuizScreen> {
 
     final Question? question = controller.currentQuestion;
     final List<String> options = controller.shuffledOptions(isArabic: isArabic);
+    _syncHeartbeat(controller);
 
     return Scaffold(
       appBar: AppBar(
