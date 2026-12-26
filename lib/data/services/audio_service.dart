@@ -10,8 +10,11 @@ class AudioService {
 
   final StorageService _storageService;
   AudioPlayer? _fallbackPlayer;
-  final AudioPlayer _voicePlayer = AudioPlayer();
-  final AudioPlayer _heartbeatPlayer = AudioPlayer();
+  AudioPlayer? _voicePlayer;
+  AudioPlayer? _heartbeatPlayer;
+
+  AudioPlayer get _voice => _voicePlayer ??= AudioPlayer();
+  AudioPlayer get _heartbeat => _heartbeatPlayer ??= AudioPlayer();
   final FlutterTts _tts = FlutterTts();
   final Map<String, AudioPool> _pools = <String, AudioPool>{};
   bool _initialized = false;
@@ -95,8 +98,8 @@ class AudioService {
   Future<void> _playVoice(String url, String fallbackText) async {
     if (!_storageService.isSoundEnabled()) return;
     try {
-      await _voicePlayer.stop();
-      await _voicePlayer.play(UrlSource(url));
+      await _voice.stop();
+      await _voice.play(UrlSource(url));
     } catch (_) {
       try {
         await _tts.stop();
@@ -116,10 +119,10 @@ class AudioService {
   Future<void> startHeartbeat() async {
     if (!_storageService.isSoundEnabled() || _heartbeatStarted) return;
     try {
-      await _heartbeatPlayer.stop();
-      await _heartbeatPlayer.setReleaseMode(ReleaseMode.loop);
-      await _heartbeatPlayer.setVolume(0.18);
-      await _heartbeatPlayer.play(AssetSource('sounds/heartbeat.wav'));
+      await _heartbeat.stop();
+      await _heartbeat.setReleaseMode(ReleaseMode.loop);
+      await _heartbeat.setVolume(0.18);
+      await _heartbeat.play(AssetSource('sounds/heartbeat.wav'));
       _heartbeatStarted = true;
     } catch (_) {
       _heartbeatStarted = false;
@@ -131,7 +134,7 @@ class AudioService {
     final double elapsed = ((20 - secondsRemaining).clamp(0, 20)) / 20;
     final double volume = 0.18 + (0.72 * elapsed * elapsed);
     try {
-      await _heartbeatPlayer.setVolume(volume.clamp(0.18, 0.9));
+      await _heartbeat.setVolume(volume.clamp(0.18, 0.9));
     } catch (_) {}
   }
 
@@ -139,7 +142,7 @@ class AudioService {
     if (!_heartbeatStarted) return;
     _heartbeatStarted = false;
     try {
-      await _heartbeatPlayer.stop();
+      await _heartbeat.stop();
     } catch (_) {}
   }
 
@@ -168,8 +171,10 @@ class AudioService {
     _pools.clear();
     await _fallbackPlayer?.dispose();
     _fallbackPlayer = null;
-    await _voicePlayer.dispose();
-    await _heartbeatPlayer.dispose();
+    await _voicePlayer?.dispose();
+    _voicePlayer = null;
+    await _heartbeatPlayer?.dispose();
+    _heartbeatPlayer = null;
     await _tts.stop();
   }
 }
