@@ -86,5 +86,7 @@
   "categoryAqeedah": "Tawheed & creed",
   "categoryProphets": "Prophets & messengers",
   "categoryPillars": "Pillars of Islam",
-  "errorLoadingQuestions": "Questions for this stage could not be loaded. Check that its question file exists, then try again."
+  "errorLoadingQuestions": "Questions for this stage could not be loaded. Check that its question file exists, then try again.",
+  "retry": "Try Again",
+  "backToHome": "Back to Home"
 }
