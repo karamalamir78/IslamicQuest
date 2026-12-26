@@ -1,0 +1,90 @@
+{
+  "@@locale": "en",
+  "appName": "NoorQuest",
+  "startGame": "Start Game",
+  "continueGame": "Continue Game",
+  "settings": "Settings",
+  "language": "Language",
+  "arabic": "Arabic",
+  "english": "English",
+  "soundEffects": "Sound Effects",
+  "backgroundMusic": "Background Music",
+  "resetProgress": "Reset Progress",
+  "resetProgressConfirm": "Reset your stage, pool rotation, and accumulated score?",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "stageLabel": "Stage {stage}",
+  "@stageLabel": {
+    "placeholders": {
+      "stage": {
+        "type": "int"
+      }
+    }
+  },
+  "stageRulesSummary": "{questions} questions · {passThreshold} to pass",
+  "@stageRulesSummary": {
+    "placeholders": {
+      "questions": {
+        "type": "int"
+      },
+      "passThreshold": {
+        "type": "int"
+      }
+    }
+  },
+  "beginStage": "Begin Stage",
+  "questionCounter": "{current}/{total}",
+  "@questionCounter": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "correctAnswer": "Correct Answer",
+  "wrongAnswer": "Wrong Answer",
+  "timeoutLabel": "Time Up",
+  "stagePassed": "Stage Passed!",
+  "stageFailedRetry": "Stage failed — retry with new questions",
+  "correctCount": "Correct",
+  "wrongCount": "Wrong",
+  "timeoutCount": "Unanswered",
+  "durationLabel": "Duration",
+  "stageScore": "Stage Score",
+  "nextStage": "Next Stage",
+  "retryStage": "Retry Stage",
+  "finalEvaluation": "Final Evaluation",
+  "totalScore": "Total Score",
+  "playAgain": "Play Again",
+  "evalExcellent": "Excellent",
+  "evalVeryGood": "Very Good",
+  "evalGood": "Good",
+  "evalAverage": "Average",
+  "evalWeak": "Weak — needs improvement",
+  "totalProgressLabel": "Stage {stage} / {totalStages} · Score: {score}",
+  "@totalProgressLabel": {
+    "placeholders": {
+      "stage": {
+        "type": "int"
+      },
+      "totalStages": {
+        "type": "int"
+      },
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "categoryQuran": "Quran & its sciences",
+  "categoryHadith": "Hadith sciences",
+  "categorySeerah": "Prophetic biography",
+  "categoryCompanions": "Companions & successors",
+  "categoryFiqh": "Islamic jurisprudence",
+  "categoryAqeedah": "Tawheed & creed",
+  "categoryProphets": "Prophets & messengers",
+  "categoryPillars": "Pillars of Islam",
+  "errorLoadingQuestions": "Unable to load questions for this stage."
+}
