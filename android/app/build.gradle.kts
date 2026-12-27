@@ -15,7 +15,7 @@ val hasUploadSigning = !uploadKeystorePath.isNullOrBlank() &&
 
 android {
     namespace = "com.noorquest.app"
-    compileSdk = 35
+    compileSdk = 36
     ndkVersion = "26.1.10909125"
 
     compileOptions {
@@ -30,9 +30,9 @@ android {
     defaultConfig {
         applicationId = "com.noorquest.app"
         minSdk = 28
-        targetSdk = 35
-        versionCode = 2
-        versionName = "1.0.0"
+        targetSdk = 36
+        versionCode = 3
+        versionName = "1.0.1"
 
         ndk {
             abiFilters += listOf("arm64-v8a")
