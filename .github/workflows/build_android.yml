@@ -2,9 +2,10 @@ name: Build Android release artifacts
 
 on:
   push:
-    branches: [ main ]
+    branches: [ main, maintenance/noor-al-islam-review ]
   pull_request:
     branches: [ main ]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -56,6 +57,7 @@ jobs:
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
+          : "${ANDROID_KEYSTORE_PATH:=}"
           if [ -n "$ANDROID_KEYSTORE_PATH" ] &&
              [ -n "$ANDROID_KEYSTORE_PASSWORD" ] &&
              [ -n "$ANDROID_KEY_ALIAS" ] &&
