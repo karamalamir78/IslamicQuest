@@ -39,34 +39,52 @@ jobs:
       - name: Run tests
         run: flutter test
 
-      - name: Prepare upload keystore (when repository secrets are configured)
+      - name: Prepare upload keystore
+        id: prepare_signing
         env:
           ANDROID_UPLOAD_KEYSTORE_BASE64: ${{ secrets.ANDROID_UPLOAD_KEYSTORE_BASE64 }}
-        run: |
-          if [ -n "$ANDROID_UPLOAD_KEYSTORE_BASE64" ]; then
-            echo "$ANDROID_UPLOAD_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/noor-upload-key.jks"
-            test -s "$RUNNER_TEMP/noor-upload-key.jks"
-            echo "ANDROID_KEYSTORE_PATH=$RUNNER_TEMP/noor-upload-key.jks" >> "$GITHUB_ENV"
-          else
-            echo "Upload key not configured; producing unsigned review bundle only."
-          fi
-
-      - name: Build Google Play App Bundle
-        env:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
-          : "${ANDROID_KEYSTORE_PATH:=}"
-          if [ -n "$ANDROID_KEYSTORE_PATH" ] &&
+          if [ -n "$ANDROID_UPLOAD_KEYSTORE_BASE64" ] &&
              [ -n "$ANDROID_KEYSTORE_PASSWORD" ] &&
              [ -n "$ANDROID_KEY_ALIAS" ] &&
              [ -n "$ANDROID_KEY_PASSWORD" ]; then
-            flutter build appbundle --release --target-platform android-arm64
-            echo "Bundle built with the configured upload key."
+            echo "$ANDROID_UPLOAD_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/noor-upload-key.jks"
+            test -s "$RUNNER_TEMP/noor-upload-key.jks"
+            echo "ANDROID_KEYSTORE_PATH=$RUNNER_TEMP/noor-upload-key.jks" >> "$GITHUB_ENV"
+            echo "signed=true" >> "$GITHUB_OUTPUT"
           else
-            flutter build appbundle --release --target-platform android-arm64
-            echo "::warning::AAB is unsigned because upload-key secrets are not configured. Do not upload it to Play Console."
+            echo "signed=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::Upload key secrets are incomplete. This run will create an unsigned review bundle, not a Google Play release."
+          fi
+
+      - name: Build Android App Bundle
+        env:
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: flutter build appbundle --release --target-platform android-arm64
+
+      - name: Verify App Bundle signature
+        env:
+          SIGNED: ${{ steps.prepare_signing.outputs.signed }}
+        run: |
+          if [ "$SIGNED" = "true" ]; then
+            jarsigner -verify -verbose -certs build/app/outputs/bundle/release/app-release.aab > "$RUNNER_TEMP/aab-signature.txt" 2>&1
+            cat "$RUNNER_TEMP/aab-signature.txt"
+            grep -q "jar verified." "$RUNNER_TEMP/aab-signature.txt" || {
+              echo "::error::The App Bundle did not pass signature verification."
+              exit 1
+            }
+          else
+            jarsigner -verify build/app/outputs/bundle/release/app-release.aab > "$RUNNER_TEMP/aab-signature.txt" 2>&1 || true
+            grep -q "jar is unsigned." "$RUNNER_TEMP/aab-signature.txt" || {
+              echo "::error::Unsigned review bundle could not be identified as unsigned."
+              exit 1
+            }
+            echo "Confirmed: review bundle is unsigned and must not be uploaded to Play Console."
           fi
 
       - name: Build unsigned QA APK (not for distribution)
@@ -75,7 +93,7 @@ jobs:
       - name: Upload App Bundle
         uses: actions/upload-artifact@v4
         with:
-          name: noor-al-islam-play-aab
+          name: ${{ steps.prepare_signing.outputs.signed == 'true' && 'noor-al-islam-play-aab-signed' || 'noor-al-islam-review-aab-unsigned' }}
           path: build/app/outputs/bundle/release/app-release.aab
           if-no-files-found: error
 
