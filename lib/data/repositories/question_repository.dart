@@ -35,8 +35,15 @@ class QuestionRepository {
   }) async {
     final CategoryMeta category = GameConstants.categories.firstWhere(
       (c) => c.id == categoryId,
-      orElse: () => GameConstants.categories.first,
+      orElse: () => throw ArgumentError.value(
+        categoryId,
+        'categoryId',
+        'Unknown question category',
+      ),
     );
+    if (category.pools.isEmpty) {
+      throw StateError('No question pools configured for $categoryId');
+    }
     final int safeIndex = poolIndex % category.pools.length;
     final String fileName = category.pools[safeIndex];
 
@@ -122,25 +129,36 @@ class QuestionRepository {
       return cached;
     }
 
-    final prefs = await SharedPreferences.getInstance();
-    final String? saved = prefs.getString(cacheKey);
-    if (saved != null) {
-      try {
-        final List<dynamic> decoded = jsonDecode(saved) as List<dynamic>;
-        final questions = decoded
-            .whereType<Map>()
-            .map((item) => Question.fromApiJson(
-                  Map<String, dynamic>.from(item),
-                ))
-            .where((question) => question.isValidForQuiz)
-            .toList(growable: false);
-        if (questions.length >= GameConstants.questionsPerStage) {
-          _cache[cacheKey] = questions;
-          return questions;
+    // Local persistence is optional: a storage plugin failure must not prevent
+    // online loading or crash the quiz. The in-memory cache still works.
+    SharedPreferences? prefs;
+    try {
+      prefs = await SharedPreferences.getInstance();
+      final String? saved = prefs.getString(cacheKey);
+      if (saved != null) {
+        try {
+          final List<dynamic> decoded = jsonDecode(saved) as List<dynamic>;
+          final questions = decoded
+              .whereType<Map>()
+              .map((item) => Question.fromApiJson(
+                    Map<String, dynamic>.from(item),
+                  ))
+              .where((question) => question.isValidForQuiz)
+              .toList(growable: false);
+          if (questions.length >= GameConstants.questionsPerStage) {
+            _cache[cacheKey] = questions;
+            return questions;
+          }
+        } catch (_) {
+          try {
+            await prefs.remove(cacheKey);
+          } catch (_) {
+            // Ignore an unreadable or non-removable cache entry.
+          }
         }
-      } catch (_) {
-        await prefs.remove(cacheKey);
       }
+    } catch (_) {
+      prefs = null;
     }
 
     try {
@@ -171,7 +189,13 @@ class QuestionRepository {
       if (questions.length < GameConstants.questionsPerStage) return null;
 
       _cache[cacheKey] = questions;
-      await prefs.setString(cacheKey, jsonEncode(rawQuestions));
+      if (prefs != null) {
+        try {
+          await prefs.setString(cacheKey, jsonEncode(rawQuestions));
+        } catch (_) {
+          // Keep the valid in-memory result even if disk caching is unavailable.
+        }
+      }
       return questions;
     } catch (_) {
       return null;
