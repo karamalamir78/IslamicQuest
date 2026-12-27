@@ -50,6 +50,34 @@ void main() {
       expect(question.isValidForQuiz, isFalse);
     });
 
+    test('rejects duplicate answer choices', () {
+      final question = Question.fromApiJson({
+        'q': 'سؤال مكرر',
+        'answers': [
+          {'answer': 'الإجابة', 't': 1},
+          {'answer': 'الإجابة', 't': 0},
+          {'answer': 'خيار آخر', 't': 0},
+        ],
+      });
+
+      expect(question.isValidForQuiz, isFalse);
+    });
+
+    test('handles malformed local JSON fields without unsafe casts', () {
+      final question = Question.fromJson({
+        'q': 42,
+        'c': null,
+        'w': 'not-a-list',
+        'w_en': [1, 'Wrong'],
+      });
+
+      expect(question.questionAr, isEmpty);
+      expect(question.correctAr, isEmpty);
+      expect(question.wrongAr, isEmpty);
+      expect(question.wrongEn, ['Wrong']);
+      expect(question.isValidForQuiz, isFalse);
+    });
+
     test('does not produce empty answer labels when English is unavailable', () {
       final question = Question.fromApiJson({
         'q': 'سؤال عربي',
