@@ -44,7 +44,9 @@ class QuestionRepository {
     if (category.pools.isEmpty) {
       throw StateError('No question pools configured for $categoryId');
     }
-    final int safeIndex = poolIndex % category.pools.length;
+    final int safeIndex =
+        ((poolIndex % category.pools.length) + category.pools.length) %
+        category.pools.length;
     final String fileName = category.pools[safeIndex];
 
     // Prefer source questions. A successful page is cached on-device for offline replay.
@@ -62,11 +64,20 @@ class QuestionRepository {
 
     final String assetPath = '${AppConstants.questionsAssetPrefix}$fileName';
     final List<Question> questions = await _loadQuestionsFromAsset(assetPath);
+    final validQuestions =
+        questions.where((question) => question.isValidForQuiz).toList();
+    if (validQuestions.length < GameConstants.questionsPerStage) {
+      throw StateError(
+        'Insufficient valid questions for $categoryId. '
+        'Expected at least ${GameConstants.questionsPerStage}, '
+        'found ${validQuestions.length}.',
+      );
+    }
     return QuestionPool(
       categoryId: category.id,
       poolIndex: safeIndex,
       assetFile: fileName,
-      questions: questions,
+      questions: validQuestions.take(GameConstants.questionsPerStage).toList(),
     );
   }
 
