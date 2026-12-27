@@ -15,17 +15,18 @@ class QuestionRepository {
   final AssetBundle _bundle;
   final http.Client _client;
   final Map<String, List<Question>> _cache = {};
+  Map<String, int>? _apiCategoryIds;
 
   static const String _apiBase = 'https://islamicquiz.i8x.net/api';
-  static const Map<String, int> _apiCategoryIds = {
-    'quran': 1,
-    'aqeedah': 2,
-    'hadith': 3,
-    'fiqh': 4,
-    'seerah': 5,
-    'companions': 5,
-    'prophets': 5,
-    'pillars': 4,
+
+  // Resolve IDs from /categories at runtime. The API's IDs are data, not
+  // constants: hard-coding them previously mapped some stages to wrong topics.
+  static const Map<String, List<String>> _categoryAliases = {
+    'quran': ['tafseer', 'tafsir', 'التفسير'],
+    'aqeedah': ['aqeedah', 'العقيدة'],
+    'hadith': ['hadith', 'الحديث'],
+    'fiqh': ['fiqh', 'الفقه'],
+    'seerah': ['sira', 'seerah', 'السيرة النبوية'],
   };
 
   Future<QuestionPool> loadPool({
@@ -62,14 +63,60 @@ class QuestionRepository {
     );
   }
 
+  Future<int?> _resolveApiCategoryId(String stageId) async {
+    final aliases = _categoryAliases[stageId];
+    if (aliases == null) return null;
+
+    _apiCategoryIds ??= await _fetchApiCategories();
+    final categories = _apiCategoryIds;
+    if (categories == null) return null;
+
+    for (final alias in aliases) {
+      final id = categories[alias.trim().toLowerCase()];
+      if (id != null) return id;
+    }
+    return null;
+  }
+
+  Future<Map<String, int>?> _fetchApiCategories() async {
+    try {
+      final response = await _client
+          .get(
+            Uri.parse('$_apiBase/categories'),
+            headers: const {'Accept': 'application/json'},
+          )
+          .timeout(const Duration(seconds: 8));
+      if (response.statusCode != 200) return null;
+
+      final dynamic decoded = jsonDecode(utf8.decode(response.bodyBytes));
+      if (decoded is! List) return null;
+
+      final result = <String, int>{};
+      for (final item in decoded.whereType<Map>()) {
+        final category = Map<String, dynamic>.from(item);
+        final rawId = category['id'];
+        final id = rawId is num ? rawId.toInt() : int.tryParse('$rawId');
+        if (id == null) continue;
+
+        for (final field in ['englishName', 'arabicName']) {
+          final name = (category[field] as String? ?? '').trim().toLowerCase();
+          if (name.isNotEmpty) result[name] = id;
+        }
+      }
+      return result.isEmpty ? null : result;
+    } catch (_) {
+      return null;
+    }
+  }
+
   Future<List<Question>?> _loadQuestionsFromApi(
     String stageId,
     int page,
   ) async {
-    final int? categoryId = _apiCategoryIds[stageId];
+    final int? categoryId = await _resolveApiCategoryId(stageId);
     if (categoryId == null) return null;
-    final String cacheKey = 'islamic_quiz_api_${categoryId}_$page';
 
+    final String cacheKey = 'islamic_quiz_api_${categoryId}_$page';
     final cached = _cache[cacheKey];
     if (cached != null && cached.length >= GameConstants.questionsPerStage) {
       return cached;
@@ -81,11 +128,11 @@ class QuestionRepository {
       try {
         final List<dynamic> decoded = jsonDecode(saved) as List<dynamic>;
         final questions = decoded
-            .map((item) => Question.fromApiJson(item as Map<String, dynamic>))
-            .where((question) =>
-                question.questionAr.isNotEmpty &&
-                question.correctAr.isNotEmpty &&
-                question.wrongAr.length >= 2)
+            .whereType<Map>()
+            .map((item) => Question.fromApiJson(
+                  Map<String, dynamic>.from(item),
+                ))
+            .where((question) => question.isValidForQuiz)
             .toList(growable: false);
         if (questions.length >= GameConstants.questionsPerStage) {
           _cache[cacheKey] = questions;
@@ -106,19 +153,20 @@ class QuestionRepository {
       if (response.statusCode != 200) return null;
 
       final dynamic decoded = jsonDecode(utf8.decode(response.bodyBytes));
-      final List<dynamic> items = decoded is List
+      final dynamic rawItems = decoded is List
           ? decoded
-          : (decoded as Map<String, dynamic>)['questions'] as List<dynamic>? ??
-              const [];
-      final List<Map<String, dynamic>> rawQuestions = items
-          .whereType<Map<String, dynamic>>()
+          : decoded is Map
+              ? decoded['questions']
+              : null;
+      if (rawItems is! List) return null;
+
+      final List<Map<String, dynamic>> rawQuestions = rawItems
+          .whereType<Map>()
+          .map((item) => Map<String, dynamic>.from(item))
           .toList(growable: false);
       final questions = rawQuestions
           .map(Question.fromApiJson)
-          .where((question) =>
-              question.questionAr.isNotEmpty &&
-              question.correctAr.isNotEmpty &&
-              question.wrongAr.length >= 2)
+          .where((question) => question.isValidForQuiz)
           .toList(growable: false);
       if (questions.length < GameConstants.questionsPerStage) return null;
 
