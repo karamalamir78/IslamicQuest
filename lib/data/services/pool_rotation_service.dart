@@ -8,7 +8,20 @@ class PoolRotationService {
   final StorageService _storageService;
 
   int currentPoolIndex(GameProgress progress, String categoryId) {
-    return progress.poolIndexFor(categoryId) % GameConstants.poolsPerCategory;
+    final category = GameConstants.categories.firstWhere(
+      (item) => item.id == categoryId,
+      orElse: () => throw ArgumentError.value(
+        categoryId,
+        'categoryId',
+        'Unknown question category',
+      ),
+    );
+    final poolCount = category.pools.length;
+    if (poolCount == 0) {
+      throw StateError('No question pools configured for $categoryId');
+    }
+    final storedIndex = progress.poolIndexFor(categoryId);
+    return ((storedIndex % poolCount) + poolCount) % poolCount;
   }
 
   Future<GameProgress> rotatePool(
@@ -16,7 +29,10 @@ class PoolRotationService {
     String categoryId,
   ) async {
     final int currentIndex = currentPoolIndex(current, categoryId);
-    final int nextIndex = (currentIndex + 1) % GameConstants.poolsPerCategory;
+    final category = GameConstants.categories.firstWhere(
+      (item) => item.id == categoryId,
+    );
+    final int nextIndex = (currentIndex + 1) % category.pools.length;
     final Map<String, int> updatedMap = Map<String, int>.from(
       current.poolIndexByCategory,
     )..[categoryId] = nextIndex;
