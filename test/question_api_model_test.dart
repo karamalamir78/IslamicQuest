@@ -1,7 +1,18 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:noorquest/data/models/question.dart';
+import 'package:noorquest/data/repositories/question_repository.dart';
 
 void main() {
+  test('repository rejects unknown categories instead of loading Quran by mistake', () async {
+    final repository = QuestionRepository();
+    addTearDown(repository.dispose);
+
+    await expectLater(
+      repository.loadPool(categoryId: 'unknown-category', poolIndex: 0),
+      throwsArgumentError,
+    );
+  });
+
   group('Question.fromApiJson', () {
     test('maps the documented IslamicQuizAPI response and source link', () {
       final question = Question.fromApiJson({
