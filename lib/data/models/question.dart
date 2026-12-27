@@ -35,32 +35,61 @@ class Question {
     );
   }
 
+  /// Maps the documented IslamicQuizAPI schema:
+  /// { q, link, answers: [{ answer, t }], category, topic }.
   factory Question.fromApiJson(Map<String, dynamic> json) {
-    final answers = (json['answers'] as List<dynamic>? ?? const [])
-        .whereType<Map<String, dynamic>>()
+    final rawAnswers = json['answers'];
+    final answers = rawAnswers is List
+        ? rawAnswers
+            .whereType<Map>()
+            .map((answer) => Map<String, dynamic>.from(answer))
+            .toList(growable: false)
+        : const <Map<String, dynamic>>[];
+
+    final correct = answers.where((answer) => _isCorrect(answer['t'])).toList();
+    final wrong = answers.where((answer) => !_isCorrect(answer['t'])).toList();
+
+    final correctAr = correct.length == 1
+        ? (correct.first['answer'] as String? ?? '').trim()
+        : '';
+    final wrongAr = wrong
+        .map((answer) => (answer['answer'] as String? ?? '').trim())
+        .where((answer) => answer.isNotEmpty)
         .toList(growable: false);
-    final correct = answers.where((answer) => answer['t'] == 1).toList();
-    final wrong = answers.where((answer) => answer['t'] != 1).toList();
+
+    final questionAr = (json['q'] as String? ?? '').trim();
+    final questionEn = (json['q_en'] as String? ?? '').trim();
+    final correctEn = (json['c_en'] as String? ?? '').trim();
+    final rawWrongEn = json['w_en'];
+    final wrongEn = rawWrongEn is List
+        ? rawWrongEn.whereType<String>().map((value) => value.trim()).toList()
+        : wrongAr;
+
     return Question(
-      questionAr: (json['q'] as String? ?? '').trim(),
-      questionEn: (json['q_en'] as String? ?? '').trim(),
-      correctAr: correct.isEmpty
-          ? ''
-          : (correct.first['answer'] as String? ?? '').trim(),
-      correctEn: correct.isEmpty
-          ? ''
-          : (correct.first['answer'] as String? ?? '').trim(),
-      wrongAr: wrong
-          .map((answer) => (answer['answer'] as String? ?? '').trim())
-          .toList(),
-      wrongEn: wrong
-          .map((answer) => (answer['answer'] as String? ?? '').trim())
-          .toList(),
-      explanationAr: '',
-      explanationEn: '',
+      questionAr: questionAr,
+      questionEn: questionEn,
+      correctAr: correctAr,
+      // The API currently documents Arabic-only questions. Fall back to the
+      // Arabic text in English mode rather than showing empty answer buttons.
+      correctEn: correctEn.isEmpty ? correctAr : correctEn,
+      wrongAr: wrongAr,
+      wrongEn: wrongEn.length == wrongAr.length ? wrongEn : wrongAr,
+      explanationAr: (json['explanation'] as String? ?? '').trim(),
+      explanationEn: (json['explanation_en'] as String? ?? '').trim(),
       sourceLink: (json['link'] as String? ?? '').trim(),
     );
   }
+
+  static bool _isCorrect(dynamic value) {
+    if (value is num) return value == 1;
+    return value?.toString() == '1';
+  }
+
+  bool get isValidForQuiz =>
+      questionAr.isNotEmpty &&
+      correctAr.isNotEmpty &&
+      wrongAr.length >= 2 &&
+      wrongAr.every((answer) => answer.isNotEmpty);
 
   String questionText(bool isArabic) =>
       isArabic || questionEn.isEmpty ? questionAr : questionEn;
