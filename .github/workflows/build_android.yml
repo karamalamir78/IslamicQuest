@@ -76,7 +76,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: noor-al-islam-play-aab
-          path: build/app/outputs/bundle/release/app.aab
+          path: build/app/outputs/bundle/release/app-release.aab
           if-no-files-found: error
 
       - name: Upload QA APK
