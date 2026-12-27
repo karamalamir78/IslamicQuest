@@ -39,7 +39,6 @@ jobs:
         run: flutter test
 
       - name: Prepare upload keystore (when repository secrets are configured)
-        if: ${{ secrets.ANDROID_UPLOAD_KEYSTORE_BASE64 != '' }}
         env:
           ANDROID_UPLOAD_KEYSTORE_BASE64: ${{ secrets.ANDROID_UPLOAD_KEYSTORE_BASE64 }}
         run: |
