@@ -20,7 +20,7 @@ class _FinalResultScreenState extends State<FinalResultScreen> {
   void initState() {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted) {
+      if (mounted && context.read<QuizController>().progress.completedAllStages) {
         context.read<AudioService>().playAllStagesCompleteVoice();
       }
     });
