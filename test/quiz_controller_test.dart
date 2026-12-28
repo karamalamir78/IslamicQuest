@@ -22,7 +22,7 @@ class _FakeAssetBundle extends CachingAssetBundle {
   @override
   Future<String> loadString(String key, {bool cache = true}) async {
     final List<Map<String, dynamic>> items = <Map<String, dynamic>>[];
-    for (int i = 0; i < GameConstants.questionsPerStage; i++) {
+    for (int i = 0; i < GameConstants.totalStages * GameConstants.questionsPerStage; i++) {
       items.add(<String, dynamic>{
         'q': 'سؤال $i في $key',
         'q_en': 'Question $i in $key',
@@ -72,7 +72,7 @@ void main() {
     repository = QuestionRepository(bundle: _FakeAssetBundle());
   });
 
-  test('rotates pool on failure (< 15/20) and retries with pool2', () async {
+  test('retries the same stage pool on failure (< 15/20)', () async {
     final QuizController controller = QuizController(
       storageService: storageService,
       audioService: _SilentAudioService(storageService),
@@ -92,7 +92,7 @@ void main() {
     }
     expect(controller.stageCompleted, isTrue);
     expect(controller.lastStageResult?.passed, isFalse);
-    expect(controller.activePoolIndex, 1);
+    expect(controller.activePoolIndex, 0);
     expect(controller.progress.totalScore, 0);
     controller.dispose();
   });
@@ -118,6 +118,22 @@ void main() {
     expect(controller.lastStageResult?.passed, isTrue);
     expect(controller.progress.currentStage, 2);
     expect(controller.progress.totalScore, 15 * GameConstants.pointsPerCorrectAnswer);
+    controller.dispose();
+  });
+
+  test('loads a distinct 20-question slice for stage 2', () async {
+    final QuizController controller = QuizController(
+      storageService: storageService,
+      audioService: _SilentAudioService(storageService),
+      questionRepository: repository,
+      poolRotationService: poolRotationService,
+      random: Random(42),
+      feedbackAdvanceDelay: const Duration(milliseconds: 1),
+    );
+    await controller.startStage(stageNumber: 2);
+    expect(controller.currentQuestion, isNotNull);
+    expect(controller.currentQuestion!.questionAr, contains('سؤال 20'));
+    expect(controller.questions, hasLength(GameConstants.questionsPerStage));
     controller.dispose();
   });
 
