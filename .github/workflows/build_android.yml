@@ -87,7 +87,11 @@ jobs:
             echo "Confirmed: review bundle is unsigned and must not be uploaded to Play Console."
           fi
 
-      - name: Build unsigned QA APK (not for distribution)
+      - name: Build Android APK
+        env:
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: flutter build apk --release --target-platform android-arm64
 
       - name: Upload App Bundle
@@ -100,7 +104,7 @@ jobs:
       - name: Upload QA APK
         uses: actions/upload-artifact@v4
         with:
-          name: noor-al-islam-qa-apk-unsigned
+          name: ${{ steps.prepare_signing.outputs.signed == 'true' && 'noor-al-islam-android-apk-signed' || 'noor-al-islam-review-apk-unsigned' }}
           path: build/app/outputs/flutter-apk/app-release.apk
           if-no-files-found: error
 
