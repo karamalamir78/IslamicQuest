@@ -11,7 +11,8 @@ class AudioService {
 
   final StorageService _storageService;
   AudioPlayer? _fallbackPlayer;
-  final AudioPlayer _voicePlayer = AudioPlayer();
+  AudioPlayer? _voicePlayer;
+  AudioPlayer get _narrationPlayer => _voicePlayer ??= AudioPlayer();
   final FlutterTts _tts = FlutterTts();
   final Map<String, AudioPool> _pools = <String, AudioPool>{};
   bool _initialized = false;
@@ -102,8 +103,8 @@ class AudioService {
     if (!_storageService.isSoundEnabled()) return;
     try {
       await _tts.stop();
-      await _voicePlayer.stop();
-      await _voicePlayer.play(UrlSource(url));
+      await _narrationPlayer.stop();
+      await _narrationPlayer.play(UrlSource(url));
     } catch (_) {
       await _speakWithFemaleVoice(fallbackText);
     }
@@ -112,7 +113,7 @@ class AudioService {
   Future<void> _speakWithFemaleVoice(String text) async {
     if (!_storageService.isSoundEnabled() || !_femaleArabicTtsAvailable) return;
     try {
-      await _voicePlayer.stop();
+      await _narrationPlayer.stop();
       await _tts.stop();
       await _tts.speak(text);
     } catch (_) {}
@@ -150,7 +151,8 @@ class AudioService {
     _pools.clear();
     await _fallbackPlayer?.dispose();
     _fallbackPlayer = null;
-    await _voicePlayer.dispose();
+    await _voicePlayer?.dispose();
+    _voicePlayer = null;
     await _tts.stop();
   }
 }
