@@ -66,18 +66,20 @@ class QuestionRepository {
     final List<Question> questions = await _loadQuestionsFromAsset(assetPath);
     final validQuestions =
         questions.where((question) => question.isValidForQuiz).toList();
-    if (validQuestions.length < GameConstants.questionsPerStage) {
+    final int stageNumber = int.tryParse(categoryId.split('_').last) ?? 1;
+    final int start = (stageNumber - 1) * GameConstants.questionsPerStage;
+    final int end = start + GameConstants.questionsPerStage;
+    if (validQuestions.length < end) {
       throw StateError(
         'Insufficient valid questions for $categoryId. '
-        'Expected at least ${GameConstants.questionsPerStage}, '
-        'found ${validQuestions.length}.',
+        'Expected $end, found ${validQuestions.length}.',
       );
     }
     return QuestionPool(
       categoryId: category.id,
       poolIndex: safeIndex,
       assetFile: fileName,
-      questions: validQuestions.take(GameConstants.questionsPerStage).toList(),
+      questions: validQuestions.sublist(start, end),
     );
   }
 
