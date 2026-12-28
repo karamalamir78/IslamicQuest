@@ -52,7 +52,7 @@ class StorageService {
             jsonDecode(rawMap) as Map<String, dynamic>;
         for (final entry in decoded.entries) {
           if (indices.containsKey(entry.key) && entry.value is int) {
-            indices[entry.key] = (entry.value as int) % GameConstants.poolsPerCategory;
+            indices[entry.key] = (entry.value as int) % GameConstants.categories.firstWhere((category) => category.id == entry.key).pools.length;
           }
         }
       } catch (_) {
