@@ -2,16 +2,27 @@ import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter_tts/flutter_tts.dart';
 import 'storage_service.dart';
 
-/// Local sound effects and on-device spoken prompts. No remote audio hosts.
+/// Sound effects are bundled locally. Approved narration clips are streamed
+/// from Pollo's public CDN; if unavailable, Arabic female TTS is used when
+/// the device exposes a voice explicitly marked as female.
 class AudioService {
   AudioService(this._storageService, {AudioPlayer? player})
       : _fallbackPlayer = player;
 
   final StorageService _storageService;
   AudioPlayer? _fallbackPlayer;
+  final AudioPlayer _voicePlayer = AudioPlayer();
   final FlutterTts _tts = FlutterTts();
   final Map<String, AudioPool> _pools = <String, AudioPool>{};
   bool _initialized = false;
+  bool _femaleArabicTtsAvailable = false;
+
+  static const String _welcomeVoiceUrl =
+      'https://videocdn.pollo.ai/web-cdn/pollo/production/cmy7954hu08gekz8r1mbt6y5v/audio/1798460833300-0eb69993-a8b5-427b-9c32-c932b9471cea.mp3';
+  static const String _stagePassVoiceUrl =
+      'https://videocdn.pollo.ai/web-cdn/pollo/production/cmy797y0m08z9767tiwenkze4/audio/1798460964184-876b4da5-81bb-46f9-b26c-7bbef5eb4df0.mp3';
+  static const String _stageFailVoiceUrl =
+      'https://videocdn.pollo.ai/web-cdn/pollo/production/cmy797zeb08uv1eqhw7ctjqsq/audio/1798460966264-0eef4ce2-ceeb-4557-a89e-c0fe66e797b3.mp3';
 
   static const List<String> _soundNames = <String>[
     'tap',
@@ -39,7 +50,7 @@ class AudioService {
     try {
       await _tts.setLanguage('ar-SA');
       await _tts.setSpeechRate(0.43);
-      await _tts.setPitch(0.78);
+      await _tts.setPitch(1.0);
       await _tts.setVolume(1.0);
       await _tts.awaitSpeakCompletion(true);
       final dynamic voices = await _tts.getVoices;
@@ -48,13 +59,16 @@ class AudioService {
           if (voice is Map &&
               (voice['locale']?.toString().toLowerCase().startsWith('ar') ??
                   false) &&
-              voice['gender']?.toString().toLowerCase() == 'male') {
+              voice['gender']?.toString().toLowerCase() == 'female') {
             await _tts.setVoice(Map<String, String>.from(voice));
+            _femaleArabicTtsAvailable = true;
             break;
           }
         }
       }
-    } catch (_) {}
+    } catch (_) {
+      _femaleArabicTtsAvailable = false;
+    }
 
     for (final String name in _soundNames) {
       try {
@@ -66,17 +80,39 @@ class AudioService {
     }
   }
 
-  Future<void> playWelcome() =>
-      _playVoice('السلام عليكم، أهلاً بكم في مسابقة اختبر نفسك.');
+  Future<void> playWelcome() => _playNarration(
+        _welcomeVoiceUrl,
+        'السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ',
+      );
 
-  Future<void> playStagePassVoice() => _playVoice('واصلوا هكذا، أحسنتم!');
+  Future<void> playStagePassVoice() => _playNarration(
+        _stagePassVoiceUrl,
+        'هَذَا جَيِّدٌ، تَابِعُوا هَكَذَا',
+      );
 
-  Future<void> playStageFailVoice() =>
-      _playVoice('طوّروا معلوماتكم، وحاولوا من جديد.');
+  Future<void> playStageFailVoice() => _playNarration(
+        _stageFailVoiceUrl,
+        'حَاوِلُوا مَرَّةً أُخْرَى، وَطَوِّرُوا مَعْلُومَاتِكُمْ',
+      );
 
-  Future<void> _playVoice(String text) async {
+  Future<void> playAllStagesCompleteVoice() =>
+      _speakWithFemaleVoice('أَتَمَّ اللَّهُ عَلَيْكُمْ عِلْمَهُ');
+
+  Future<void> _playNarration(String url, String fallbackText) async {
     if (!_storageService.isSoundEnabled()) return;
     try {
+      await _tts.stop();
+      await _voicePlayer.stop();
+      await _voicePlayer.play(UrlSource(url));
+    } catch (_) {
+      await _speakWithFemaleVoice(fallbackText);
+    }
+  }
+
+  Future<void> _speakWithFemaleVoice(String text) async {
+    if (!_storageService.isSoundEnabled() || !_femaleArabicTtsAvailable) return;
+    try {
+      await _voicePlayer.stop();
       await _tts.stop();
       await _tts.speak(text);
     } catch (_) {}
@@ -114,6 +150,7 @@ class AudioService {
     _pools.clear();
     await _fallbackPlayer?.dispose();
     _fallbackPlayer = null;
+    await _voicePlayer.dispose();
     await _tts.stop();
   }
 }
