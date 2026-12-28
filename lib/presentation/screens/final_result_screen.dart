@@ -4,11 +4,27 @@ import '../../core/constants/game_constants.dart';
 import '../../core/localization/app_localizations.dart';
 import '../../core/theme/app_colors.dart';
 import '../../core/utils/score_evaluator.dart';
+import '../../data/services/audio_service.dart';
 import '../../game/quiz_controller.dart';
 import 'home_screen.dart';
 
-class FinalResultScreen extends StatelessWidget {
+class FinalResultScreen extends StatefulWidget {
   const FinalResultScreen({super.key});
+
+  @override
+  State<FinalResultScreen> createState() => _FinalResultScreenState();
+}
+
+class _FinalResultScreenState extends State<FinalResultScreen> {
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) {
+        context.read<AudioService>().playAllStagesCompleteVoice();
+      }
+    });
+  }
 
   String _tierLabel(AppLocalizations l10n, EvaluationTier tier) {
     switch (tier) {
