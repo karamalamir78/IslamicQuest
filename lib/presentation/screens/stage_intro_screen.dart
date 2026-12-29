@@ -69,7 +69,7 @@ class StageIntroScreen extends StatelessWidget {
                       child: Text(
                         l10n.stageRulesSummary(
                           GameConstants.questionsPerStage,
-                          GameConstants.passThreshold,
+                          GameConstants.passThresholdForStage(stageNumber),
                         ),
                         style:
                             Theme.of(context).textTheme.titleMedium?.copyWith(
