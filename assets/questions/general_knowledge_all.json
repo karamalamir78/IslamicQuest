@@ -5796,600 +5796,760 @@
   },
   {
     "q": "ما هي آخر وصايا الرسول صلى الله عليه وسلم قبل موته؟",
-    "q_en": "",
+    "q_en": "What were the final instructions of the Messenger of Allah before his death?",
     "c": "الصلاة الصلاة وما ملكت أيمانكم",
-    "c_en": "",
+    "c_en": "The prayer, the prayer, and those under your care",
     "w": [
       "الزكاة",
       "الجهاد",
       "الصيام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Zakah",
+      "Jihad",
+      "Fasting"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أول ما يحاسب عليه العبد يوم القيامة؟",
-    "q_en": "",
+    "q_en": "What is the first deed for which a servant will be held accountable on the Day of Resurrection?",
     "c": "الصلاة",
-    "c_en": "",
+    "c_en": "The prayer",
     "w": [
       "الزكاة",
       "الصيام",
       "الحج"
     ],
-    "w_en": [],
+    "w_en": [
+      "Zakah",
+      "Fasting",
+      "Hajj"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من سور القرآن الكريم التي بدأت بحرفين؟",
-    "q_en": "",
+    "q_en": "Which Quranic surah begins with two letters?",
     "c": "طه",
-    "c_en": "",
+    "c_en": "Ta-Ha",
     "w": [
       "يس",
       "ص",
       "ق"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ya-Sin",
+      "Sad",
+      "Qaf"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو قائد رماة المسلمين في معركة احد؟",
-    "q_en": "",
+    "q_en": "Who commanded the Muslim archers at the Battle of Uhud?",
     "c": "عبد الله بن جبير",
-    "c_en": "",
+    "c_en": "Abdullah ibn Jubayr",
     "w": [
       "خالد بن الوليد",
       "مصعب بن عمير",
       "الزبير بن العوام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Khalid ibn al-Walid",
+      "Mus'ab ibn Umayr",
+      "Az-Zubayr ibn al-Awwam"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي قال الرسول صلى الله عليه وسلم انه سيطأ الجنة بعرجته؟",
-    "q_en": "",
+    "q_en": "Which Companion did the Messenger of Allah say would enter Paradise limping?",
     "c": "عمر بن الجموح",
-    "c_en": "",
+    "c_en": "Amr ibn al-Jamuh",
     "w": [
       "عمرو بن العاص",
       "عثمان بن عفان",
       "علي بن أبي طالب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Amr ibn al-As",
+      "Uthman ibn Affan",
+      "Ali ibn Abi Talib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "بما ذا لقب الصحابي الجليل حنظلة بن عامر رضي الله عنه؟",
-    "q_en": "",
+    "q_en": "What title was given to the eminent Companion Hanzalah ibn Amir?",
     "c": "غسيل الملائكة",
-    "c_en": "",
+    "c_en": "The one washed by the angels (Ghasil al-Mala'ikah)",
     "w": [
       "سيد الشهداء",
       "أسد الله",
       "سيف الله"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Master of Martyrs",
+      "The Lion of Allah",
+      "The Sword of Allah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي تسمى سورة النعمة؟",
-    "q_en": "",
+    "q_en": "Which surah is also known as the Surah of Blessings?",
     "c": "النحل",
-    "c_en": "",
+    "c_en": "An-Nahl",
     "w": [
       "الأنعام",
       "يونس",
       "هود"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-An'am",
+      "Yunus",
+      "Hud"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد السور المكية؟",
-    "q_en": "",
+    "q_en": "How many surahs are classified as Makkan?",
     "c": "86 سورة",
-    "c_en": "",
+    "c_en": "86 surahs",
     "w": [
       "82 سورة",
       "88 سورة",
       "90 سورة"
     ],
-    "w_en": [],
+    "w_en": [
+      "82 surahs",
+      "88 surahs",
+      "90 surahs"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد السور المدنية؟",
-    "q_en": "",
+    "q_en": "How many surahs are classified as Madinan?",
     "c": "28 سورة",
-    "c_en": "",
+    "c_en": "28 surahs",
     "w": [
       "30 سورة",
       "26 سورة",
       "24 سورة"
     ],
-    "w_en": [],
+    "w_en": [
+      "30 surahs",
+      "26 surahs",
+      "24 surahs"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي تسمى سورة بني إسرائيل؟",
-    "q_en": "",
+    "q_en": "Which surah is also known as Surah Bani Isra'il?",
     "c": "الإسراء",
-    "c_en": "",
+    "c_en": "Al-Isra",
     "w": [
       "الكهف",
       "مريم",
       "طه"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Kahf",
+      "Maryam",
+      "Ta-Ha"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي تسمى سورة القتال؟",
-    "q_en": "",
+    "q_en": "Which surah is also known as Surah al-Qital (The Fighting)?",
     "c": "محمد",
-    "c_en": "",
+    "c_en": "Muhammad",
     "w": [
       "الفتح",
       "الأنفال",
       "التوبة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Fath",
+      "Al-Anfal",
+      "At-Tawbah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي تسمى سورة التوديع؟",
-    "q_en": "",
+    "q_en": "Which surah is also known as Surah at-Tawdi' (The Farewell)?",
     "c": "النصر",
-    "c_en": "",
+    "c_en": "An-Nasr",
     "w": [
       "الفاتحة",
       "الإخلاص",
       "الكوثر"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Fatihah",
+      "Al-Ikhlas",
+      "Al-Kawthar"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي تسمى سورة الحواريين؟",
-    "q_en": "",
+    "q_en": "Which surah is also known as the Surah of the Disciples?",
     "c": "الصف",
-    "c_en": "",
+    "c_en": "As-Saff",
     "w": [
       "المائدة",
       "آل عمران",
       "الأنفال"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Ma'idah",
+      "Ali 'Imran",
+      "Al-Anfal"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي تسمى سورة النساء الصغرى؟",
-    "q_en": "",
+    "q_en": "Which surah is also known as 'the Lesser Surah of Women'?",
     "c": "الطلاق",
-    "c_en": "",
+    "c_en": "At-Talaq",
     "w": [
       "النساء",
       "الممتحنة",
       "المجادلة"
     ],
-    "w_en": [],
+    "w_en": [
+      "An-Nisa",
+      "Al-Mumtahanah",
+      "Al-Mujadilah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد الآيات التي تبدأ بـ 'يا أيها الذين آمنوا'؟",
-    "q_en": "",
+    "q_en": "How many verses begin with the words 'O you who have believed'?",
     "c": "89 آية",
-    "c_en": "",
+    "c_en": "89 verses",
     "w": [
       "85 آية",
       "90 آية",
       "95 آية"
     ],
-    "w_en": [],
+    "w_en": [
+      "85 verses",
+      "90 verses",
+      "95 verses"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي أطول آية في القرآن الكريم؟",
-    "q_en": "",
+    "q_en": "What is the longest verse in the Quran?",
     "c": "آية الدين",
-    "c_en": "",
+    "c_en": "The Verse of Debt",
     "w": [
       "آية الكرسي",
       "آية المواريث",
       "آية الوضوء"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ayat al-Kursi",
+      "The verse on inheritance",
+      "The verse on ablution"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي أقصر سورة في القرآن الكريم؟",
-    "q_en": "",
+    "q_en": "What is the shortest surah in the Quran?",
     "c": "الكوثر",
-    "c_en": "",
+    "c_en": "Al-Kawthar",
     "w": [
       "الإخلاص",
       "الفلق",
       "الناس"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Ikhlas",
+      "Al-Falaq",
+      "An-Nas"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد آيات سورة الكوثر؟",
-    "q_en": "",
+    "q_en": "How many verses are in Surah Al-Kawthar?",
     "c": "3 آيات",
-    "c_en": "",
+    "c_en": "3 verses",
     "w": [
       "4 آيات",
       "5 آيات",
       "6 آيات"
     ],
-    "w_en": [],
+    "w_en": [
+      "4 verses",
+      "5 verses",
+      "6 verses"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي ليس فيها حرف الميم؟",
-    "q_en": "",
+    "q_en": "Which surah does not contain the letter Meem (م)?",
     "c": "الكوثر",
-    "c_en": "",
+    "c_en": "Al-Kawthar",
     "w": [
       "الإخلاص",
       "الفلق",
       "الناس"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Ikhlas",
+      "Al-Falaq",
+      "An-Nas"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي تبدأ بـ 'الحمد لله الذي أنزل على عبده الكتاب'؟",
-    "q_en": "",
+    "q_en": "Which surah begins with 'All praise is due to Allah, Who has sent down the Book to His servant'?",
     "c": "الكهف",
-    "c_en": "",
+    "c_en": "Al-Kahf",
     "w": [
       "الإسراء",
       "الفرقان",
       "السجدة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Isra",
+      "Al-Furqan",
+      "As-Sajdah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي سورة توجد آية الكرسي؟",
-    "q_en": "",
+    "q_en": "In which surah is Ayat al-Kursi found?",
     "c": "البقرة",
-    "c_en": "",
+    "c_en": "Al-Baqarah",
     "w": [
       "آل عمران",
       "النساء",
       "المائدة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ali 'Imran",
+      "An-Nisa",
+      "Al-Ma'idah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو عدد آيات سورة الفاتحة؟",
-    "q_en": "",
+    "q_en": "How many verses are there in Surah Al-Fatihah?",
     "c": "7 آيات",
-    "c_en": "",
+    "c_en": "7 verses",
     "w": [
       "6 آيات",
       "8 آيات",
       "5 آيات"
     ],
-    "w_en": [],
+    "w_en": [
+      "6 verses",
+      "8 verses",
+      "5 verses"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي تبدأ بـ 'قل هو الله أحد'؟",
-    "q_en": "",
+    "q_en": "Which surah begins with 'Say: He is Allah, the One'?",
     "c": "الإخلاص",
-    "c_en": "",
+    "c_en": "Al-Ikhlas",
     "w": [
       "الفلق",
       "الناس",
       "الكافرون"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Falaq",
+      "An-Nas",
+      "Al-Kafirun"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي تسمى سورة العقيدة؟",
-    "q_en": "",
+    "q_en": "Which surah is also known as the Surah of Creed (Aqidah)?",
     "c": "الإخلاص",
-    "c_en": "",
+    "c_en": "Al-Ikhlas",
     "w": [
       "الفاتحة",
       "البقرة",
       "يس"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Fatihah",
+      "Al-Baqarah",
+      "Ya-Sin"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي تسمى سورة العذاب؟",
-    "q_en": "",
+    "q_en": "Which surah is also known as the Surah of Punishment?",
     "c": "المسد",
-    "c_en": "",
+    "c_en": "Al-Masad",
     "w": [
       "الهمزة",
       "المطففين",
       "التكاثر"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Humazah",
+      "Al-Mutaffifin",
+      "At-Takathur"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد آيات سورة البقرة؟",
-    "q_en": "",
+    "q_en": "How many verses are there in Surah Al-Baqarah?",
     "c": "286 آية",
-    "c_en": "",
+    "c_en": "286 verses",
     "w": [
       "285 آية",
       "287 آية",
       "288 آية"
     ],
-    "w_en": [],
+    "w_en": [
+      "285 verses",
+      "287 verses",
+      "288 verses"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي كان يكتب الوحي؟",
-    "q_en": "",
+    "q_en": "Which Companion used to write down the revelation?",
     "c": "زيد بن ثابت",
-    "c_en": "",
+    "c_en": "Zayd ibn Thabit",
     "w": [
       "أبو بكر الصديق",
       "عمر بن الخطاب",
       "علي بن أبي طالب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr As-Siddiq",
+      "Umar ibn al-Khattab",
+      "Ali ibn Abi Talib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي لُقب بأمين الأمة؟",
-    "q_en": "",
+    "q_en": "Which Companion was given the title 'The Trusted One of the Ummah'?",
     "c": "أبو عبيدة بن الجراح",
-    "c_en": "",
+    "c_en": "Abu Ubaydah ibn al-Jarrah",
     "w": [
       "أبو بكر الصديق",
       "عمر بن الخطاب",
       "عثمان بن عفان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr As-Siddiq",
+      "Umar ibn al-Khattab",
+      "Uthman ibn Affan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي لُقب بحبر الأمة؟",
-    "q_en": "",
+    "q_en": "Which Companion was known as 'the Scholar of the Ummah'?",
     "c": "عبد الله بن عباس",
-    "c_en": "",
+    "c_en": "Abdullah ibn Abbas",
     "w": [
       "عبد الله بن عمر",
       "عبد الله بن مسعود",
       "أبي بن كعب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abdullah ibn Umar",
+      "Abdullah ibn Mas'ud",
+      "Ubayy ibn Ka'b"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي لُقب بترجمان القرآن؟",
-    "q_en": "",
+    "q_en": "Which Companion was known as 'the Interpreter of the Quran'?",
     "c": "عبد الله بن عباس",
-    "c_en": "",
+    "c_en": "Abdullah ibn Abbas",
     "w": [
       "عبد الله بن مسعود",
       "زيد بن ثابت",
       "أبي بن كعب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abdullah ibn Mas'ud",
+      "Zayd ibn Thabit",
+      "Ubayy ibn Ka'b"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي لُقب بسيد القراء؟",
-    "q_en": "",
+    "q_en": "Which Companion was known as 'the Master of the Reciters'?",
     "c": "أبي بن كعب",
-    "c_en": "",
+    "c_en": "Ubayy ibn Ka'b",
     "w": [
       "زيد بن ثابت",
       "عبد الله بن مسعود",
       "عثمان بن عفان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Zayd ibn Thabit",
+      "Abdullah ibn Mas'ud",
+      "Uthman ibn Affan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي لُقب بذي النورين؟",
-    "q_en": "",
+    "q_en": "Which Companion was known as 'Dhu an-Nurayn' (Possessor of Two Lights)?",
     "c": "عثمان بن عفان",
-    "c_en": "",
+    "c_en": "Uthman ibn Affan",
     "w": [
       "علي بن أبي طالب",
       "عبد الرحمن بن عوف",
       "طلحة بن عبيد الله"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ali ibn Abi Talib",
+      "Abd ar-Rahman ibn Awf",
+      "Talhah ibn Ubaydullah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي لُقب بالمرتضى؟",
-    "q_en": "",
+    "q_en": "Which Companion was known by the title 'Al-Murtada'?",
     "c": "علي بن أبي طالب",
-    "c_en": "",
+    "c_en": "Ali ibn Abi Talib",
     "w": [
       "عمر بن الخطاب",
       "عثمان بن عفان",
       "أبو بكر الصديق"
     ],
-    "w_en": [],
+    "w_en": [
+      "Umar ibn al-Khattab",
+      "Uthman ibn Affan",
+      "Abu Bakr As-Siddiq"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي لُقب بجامع القرآن؟",
-    "q_en": "",
+    "q_en": "Which Companion was known as 'the Compiler of the Quran'?",
     "c": "زيد بن ثابت",
-    "c_en": "",
+    "c_en": "Zayd ibn Thabit",
     "w": [
       "أبي بن كعب",
       "عثمان بن عفان",
       "عبد الله بن مسعود"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ubayy ibn Ka'b",
+      "Uthman ibn Affan",
+      "Abdullah ibn Mas'ud"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي لُقب بالصادق الأمين؟",
-    "q_en": "",
+    "q_en": "Who was known as 'the Truthful and Trustworthy'?",
     "c": "محمد صلى الله عليه وسلم",
-    "c_en": "",
+    "c_en": "Muhammad (peace and blessings be upon him)",
     "w": [
       "أبو بكر الصديق",
       "عمر بن الخطاب",
       "علي بن أبي طالب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr As-Siddiq",
+      "Umar ibn al-Khattab",
+      "Ali ibn Abi Talib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي لُقب بصقر قريش؟",
-    "q_en": "",
+    "q_en": "Which Companion was given the title 'The Falcon of Quraysh'?",
     "c": "عبد الرحمن بن عوف",
-    "c_en": "",
+    "c_en": "Abd ar-Rahman ibn Awf",
     "w": [
       "خالد بن الوليد",
       "عمرو بن العاص",
       "أبو سفيان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Khalid ibn al-Walid",
+      "Amr ibn al-As",
+      "Abu Sufyan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هي أول زوجة تزوجها النبي صلى الله عليه وسلم بعد خديجة؟",
-    "q_en": "",
+    "q_en": "Who was the first woman the Prophet married after Khadijah?",
     "c": "سودة بنت زمعة",
-    "c_en": "",
+    "c_en": "Sawda bint Zam'ah",
     "w": [
       "عائشة بنت أبي بكر",
       "حفصة بنت عمر",
       "أم سلمة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Aishah bint Abi Bakr",
+      "Hafsah bint Umar",
+      "Umm Salamah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هي أصغر زوجات النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "Who was the youngest of the Prophet's wives?",
     "c": "عائشة بنت أبي بكر",
-    "c_en": "",
+    "c_en": "Aishah bint Abi Bakr",
     "w": [
       "حفصة بنت عمر",
       "زينب بنت جحش",
       "أم سلمة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Hafsah bint Umar",
+      "Zaynab bint Jahsh",
+      "Umm Salamah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هي التي لقبت بأم المساكين؟",
-    "q_en": "",
+    "q_en": "Who was given the title 'Mother of the Poor'?",
     "c": "زينب بنت خزيمة",
-    "c_en": "",
+    "c_en": "Zaynab bint Khuzaymah",
     "w": [
       "أم سلمة",
       "ميمونة",
       "صفية"
     ],
-    "w_en": [],
+    "w_en": [
+      "Umm Salamah",
+      "Maymunah",
+      "Safiyyah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد أبناء النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "How many children did the Prophet have?",
     "c": "7",
-    "c_en": "",
+    "c_en": "7",
     "w": [
       "5",
       "6",
       "8"
     ],
-    "w_en": [],
+    "w_en": [
+      "5",
+      "6",
+      "8"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
