@@ -4276,600 +4276,760 @@
   },
   {
     "q": "من القائل: عجزت النساء أن يلدن مثل خالد؟",
-    "q_en": "",
+    "q_en": "Who said, 'Women are unable to give birth to the likes of Khalid'?",
     "c": "أبو بكر الصديق",
-    "c_en": "",
+    "c_en": "Abu Bakr As-Siddiq",
     "w": [
       "عمر بن الخطاب",
       "علي بن أبي طالب",
       "معاوية بن أبي سفيان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Umar ibn al-Khattab",
+      "Ali ibn Abi Talib",
+      "Mu'awiyah ibn Abi Sufyan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من الذي لقب عمر بن الخطاب بأمير المؤمنين؟",
-    "q_en": "",
+    "q_en": "Who gave Umar ibn al-Khattab the title 'Commander of the Faithful'?",
     "c": "لبيد بن ربيعة",
-    "c_en": "",
+    "c_en": "Labid ibn Rabi'ah",
     "w": [
       "أبو بكر الصديق",
       "علي بن أبي طالب",
       "عبد الرحمن بن عوف"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr As-Siddiq",
+      "Ali ibn Abi Talib",
+      "Abd ar-Rahman ibn Awf"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "متى احتفل المسلمون بعيد الفطر؟",
-    "q_en": "",
+    "q_en": "When did Muslims first celebrate Eid al-Fitr?",
     "c": "بالسنة الثانية للهجرة",
-    "c_en": "",
+    "c_en": "In the second year AH",
     "w": [
       "بالسنة الأولى",
       "بالسنة الثالثة",
       "بالسنة الرابعة"
     ],
-    "w_en": [],
+    "w_en": [
+      "In the first year AH",
+      "In the third year AH",
+      "In the fourth year AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الذي قال له الرسول صلى الله عليه وسلم أعني على نفسك بكثرة السجود؟",
-    "q_en": "",
+    "q_en": "To whom did the Messenger of Allah say, 'Help yourself by performing many prostrations'?",
     "c": "ربيعة بن كعب الاسلمي",
-    "c_en": "",
+    "c_en": "Rabi'ah ibn Ka'b al-Aslami",
     "w": [
       "ثوبان",
       "أبو ذر الغفاري",
       "سلمان الفارسي"
     ],
-    "w_en": [],
+    "w_en": [
+      "Thawban",
+      "Abu Dharr al-Ghifari",
+      "Salman al-Farisi"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ماهي السورة التي حث الرسول صلى الله عليه وسلم فيها الناس على حفظها؟",
-    "q_en": "",
+    "q_en": "Which surah did the Messenger of Allah encourage people to memorize?",
     "c": "النور",
-    "c_en": "",
+    "c_en": "An-Nur",
     "w": [
       "البقرة",
       "آل عمران",
       "النساء"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Baqarah",
+      "Ali 'Imran",
+      "An-Nisa"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ماهي الغزوة التي جرح فيها الرسول صلى الله عليه وسلم وشج رأسه وكسرت سنه؟",
-    "q_en": "",
+    "q_en": "During which battle was the Messenger of Allah injured, his head wounded, and his tooth broken?",
     "c": "غزوة أحد",
-    "c_en": "",
+    "c_en": "The Battle of Uhud",
     "w": [
       "غزوة بدر",
       "غزوة الخندق",
       "غزوة خيبر"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Battle of Badr",
+      "The Battle of the Trench",
+      "The Battle of Khaybar"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد السرايا التي أرسلها الرسول صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "How many military expeditions (saraya) did the Messenger of Allah send?",
     "c": "60 سرية",
-    "c_en": "",
+    "c_en": "60 expeditions",
     "w": [
       "50 سرية",
       "70 سرية",
       "40 سرية"
     ],
-    "w_en": [],
+    "w_en": [
+      "50 expeditions",
+      "70 expeditions",
+      "40 expeditions"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أول معركة وقعت بين المسلمين والروم؟",
-    "q_en": "",
+    "q_en": "What was the first battle between the Muslims and the Byzantines?",
     "c": "أجنادين",
-    "c_en": "",
+    "c_en": "The Battle of Ajnadayn",
     "w": [
       "اليرموك",
       "داثن",
       "مرج الصفر"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Battle of Yarmouk",
+      "The Battle of Dathin",
+      "The Battle of Marj as-Saffar"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول يهودي أسلم؟",
-    "q_en": "",
+    "q_en": "Who was the first Jewish man to embrace Islam?",
     "c": "عبدالله بن سلام",
-    "c_en": "",
+    "c_en": "Abdullah ibn Salam",
     "w": [
       "كعب الأحبار",
       "وهب بن منبه",
       "ابن سبأ"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ka'b al-Ahbar",
+      "Wahb ibn Munabbih",
+      "Ibn Saba"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول شهيدة في الاسلام؟",
-    "q_en": "",
+    "q_en": "Who was the first female martyr in Islam?",
     "c": "سمية أم عمار بن ياسر",
-    "c_en": "",
+    "c_en": "Sumayyah, the mother of Ammar ibn Yasir",
     "w": [
       "خديجة بنت خويلد",
       "فاطمة الزهراء",
       "عائشة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Khadijah bint Khuwaylid",
+      "Fatimah az-Zahra",
+      "Aishah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول المسلمين؟",
-    "q_en": "",
+    "q_en": "Who was among the earliest Muslims, according to this question bank?",
     "c": "الأرقم بن عبد مناف",
-    "c_en": "",
+    "c_en": "Al-Arqam ibn Abi al-Arqam",
     "w": [
       "أبو بكر الصديق",
       "علي بن أبي طالب",
       "زيد بن حارثة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr As-Siddiq",
+      "Ali ibn Abi Talib",
+      "Zayd ibn Harithah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من كسى الكعبة بالقماش؟",
-    "q_en": "",
+    "q_en": "Who was the first to cover the Kaaba with cloth?",
     "c": "تبع ملك حمير",
-    "c_en": "",
+    "c_en": "Tubba', the king of Himyar",
     "w": [
       "قصي بن كلاب",
       "عبد المطلب",
       "هاشم بن عبد مناف"
     ],
-    "w_en": [],
+    "w_en": [
+      "Qusayy ibn Kilab",
+      "Abd al-Muttalib",
+      "Hashim ibn Abd Manaf"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أول مدينة بنيت خارج الجزيرة العربية؟",
-    "q_en": "",
+    "q_en": "What was the first city founded outside the Arabian Peninsula?",
     "c": "البصرة",
-    "c_en": "",
+    "c_en": "Basra",
     "w": [
       "الكوفة",
       "دمشق",
       "بغداد"
     ],
-    "w_en": [],
+    "w_en": [
+      "Kufa",
+      "Damascus",
+      "Baghdad"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من هاجر إلى المدينة من أصحاب الرسول صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "Who was the first of the Prophet's Companions to migrate to Madinah?",
     "c": "أبو سلمه عبدالله بن عبد الاسد",
-    "c_en": "",
+    "c_en": "Abu Salamah Abdullah ibn Abd al-Asad",
     "w": [
       "أبو بكر الصديق",
       "عمر بن الخطاب",
       "علي بن أبي طالب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr As-Siddiq",
+      "Umar ibn al-Khattab",
+      "Ali ibn Abi Talib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من اجلي من أهل الكتاب من جزيرة العرب؟",
-    "q_en": "",
+    "q_en": "Which People of the Book were the first to be expelled from the Arabian Peninsula?",
     "c": "بنو النضير",
-    "c_en": "",
+    "c_en": "Banu an-Nadir",
     "w": [
       "بنو قينقاع",
       "بنو قريظة",
       "يهود خيبر"
     ],
-    "w_en": [],
+    "w_en": [
+      "Banu Qaynuqa",
+      "Banu Qurayzah",
+      "The Jews of Khaybar"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من يشفع يوم القيامة؟",
-    "q_en": "",
+    "q_en": "Who will be the first to intercede on the Day of Resurrection?",
     "c": "الأنبياء ثم العلماء ثم الشهداء",
-    "c_en": "",
+    "c_en": "The prophets, then the scholars, then the martyrs",
     "w": [
       "الملائكة",
       "الصحابة",
       "الأولياء"
     ],
-    "w_en": [],
+    "w_en": [
+      "The angels",
+      "The Companions",
+      "The righteous saints"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد المشركين في غزوة بدر؟",
-    "q_en": "",
+    "q_en": "How many polytheists were at the Battle of Badr?",
     "c": "1000",
-    "c_en": "",
+    "c_en": "1,000",
     "w": [
       "300",
       "1500",
       "2000"
     ],
-    "w_en": [],
+    "w_en": [
+      "300",
+      "1,500",
+      "2,000"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "متى كانت وقعة بدر الكبرى؟",
-    "q_en": "",
+    "q_en": "When did the Great Battle of Badr take place?",
     "c": "17/9/2هـ",
-    "c_en": "",
+    "c_en": "17 Ramadan, 2 AH",
     "w": [
       "15/10/3هـ",
       "1/1/2هـ",
       "10/9/2هـ"
     ],
-    "w_en": [],
+    "w_en": [
+      "15 Shawwal, 3 AH",
+      "1 Muharram, 2 AH",
+      "10 Ramadan, 2 AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ماهي كتب الصحاح الست؟",
-    "q_en": "",
+    "q_en": "What are the six canonical Hadith collections?",
     "c": "صحيحي البخاري ومسلم وسنن الترمذي والنسائي وأبي داود وابن ماجه",
-    "c_en": "",
+    "c_en": "Sahih al-Bukhari, Sahih Muslim, and the Sunans of at-Tirmidhi, an-Nasa'i, Abu Dawud, and Ibn Majah",
     "w": [
       "صحيحي البخاري ومسلم والموطأ",
       "مسند أحمد وسنن الدارمي",
       "سنن البيهقي والطحاوي"
     ],
-    "w_en": [],
+    "w_en": [
+      "Sahih al-Bukhari, Sahih Muslim, and Al-Muwatta'",
+      "Musnad Ahmad and Sunan ad-Darimi",
+      "Sunan al-Bayhaqi and at-Tahawi"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما المقصود بالجبت؟",
-    "q_en": "",
+    "q_en": "What is meant by al-jibt?",
     "c": "الأصنام",
-    "c_en": "",
+    "c_en": "Idols",
     "w": [
       "السحر",
       "الكهانة",
       "الطاغوت"
     ],
-    "w_en": [],
+    "w_en": [
+      "Magic",
+      "Fortune-telling",
+      "False deities"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من اليهودية التي وضعت السم في طعام الرسول صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "Which Jewish woman put poison in the food of the Messenger of Allah?",
     "c": "زينب بنت الحارث",
-    "c_en": "",
+    "c_en": "Zaynab bint al-Harith",
     "w": [
       "صفية بنت حيي",
       "ريحانة بنت زيد",
       "مارية القبطية"
     ],
-    "w_en": [],
+    "w_en": [
+      "Safiyyah bint Huyayy",
+      "Rayhanah bint Zayd",
+      "Mariyah al-Qibtiyyah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من كان يشبه جبريل عليه السلام من الصحابة رضوان الله عليهم؟",
-    "q_en": "",
+    "q_en": "Which Companion resembled the angel Jibril (Gabriel)?",
     "c": "دحية بن خليفة الكلبي",
-    "c_en": "",
+    "c_en": "Dihyah ibn Khalifah al-Kalbi",
     "w": [
       "أبو بكر الصديق",
       "عمر بن الخطاب",
       "عثمان بن عفان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr As-Siddiq",
+      "Umar ibn al-Khattab",
+      "Uthman ibn Affan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "مسجد القبلتين لماذا سمي بهذا الاسم؟",
-    "q_en": "",
+    "q_en": "Why is the Mosque of the Two Qiblahs (Masjid al-Qiblatayn) called by this name?",
     "c": "لصلاة الناس فيه صلاة واحدة بقبلتين",
-    "c_en": "",
+    "c_en": "Because the people performed one prayer there facing two different qiblahs",
     "w": [
       "لأنه بني على قبلتين",
       "لأن فيه قبلتين",
       "لأنه يقع بين قبلتين"
     ],
-    "w_en": [],
+    "w_en": [
+      "Because it was built on two qiblahs",
+      "Because it contains two qiblahs",
+      "Because it lies between two qiblahs"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "زوجتين من زوجات الرسول صلى الله عليه وسلم لم تدفنا في بقيع الغرقد من هن؟",
-    "q_en": "",
+    "q_en": "Which two wives of the Prophet were not buried in Al-Baqi Cemetery?",
     "c": "خديجة وميمونة",
-    "c_en": "",
+    "c_en": "Khadijah and Maymunah",
     "w": [
       "عائشة وحفصة",
       "أم سلمة وزينب",
       "صفية وجويرية"
     ],
-    "w_en": [],
+    "w_en": [
+      "Aishah and Hafsah",
+      "Umm Salamah and Zaynab",
+      "Safiyyah and Juwayriyah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "أين رسا فلك نوح بعد الطوفان؟",
-    "q_en": "",
+    "q_en": "Where did Noah's Ark come to rest after the flood?",
     "c": "على الجودي",
-    "c_en": "",
+    "c_en": "On Mount Judi",
     "w": [
       "على أحد",
       "على الطور",
       "على أبي قبيس"
     ],
-    "w_en": [],
+    "w_en": [
+      "On Mount Uhud",
+      "On Mount Sinai",
+      "On Mount Abu Qubays"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد الأضلاع التي شيدت عليها قبة الصخرة المشرفة بالقدس؟",
-    "q_en": "",
+    "q_en": "How many sides does the Dome of the Rock in Jerusalem have?",
     "c": "8 أضلع",
-    "c_en": "",
+    "c_en": "8 sides",
     "w": [
       "6 أضلع",
       "10 أضلع",
       "12 ضلعاً"
     ],
-    "w_en": [],
+    "w_en": [
+      "6 sides",
+      "10 sides",
+      "12 sides"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "اين يوجد مسجد عمر بن الخطاب؟",
-    "q_en": "",
+    "q_en": "Where is the Mosque of Umar ibn al-Khattab located?",
     "c": "بدومة الجندل",
-    "c_en": "",
+    "c_en": "In Dumat al-Jandal",
     "w": [
       "في القدس",
       "في دمشق",
       "في بغداد"
     ],
-    "w_en": [],
+    "w_en": [
+      "In Jerusalem",
+      "In Damascus",
+      "In Baghdad"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم دام عام الرمادة؟",
-    "q_en": "",
+    "q_en": "How long did the Year of Ashes (the famine during Umar's caliphate) last?",
     "c": "تسعة أشهر",
-    "c_en": "",
+    "c_en": "Nine months",
     "w": [
       "سنة كاملة",
       "ستة أشهر",
       "ثلاثة أشهر"
     ],
-    "w_en": [],
+    "w_en": [
+      "A full year",
+      "Six months",
+      "Three months"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو مقام إبراهيم؟",
-    "q_en": "",
+    "q_en": "What is the Station of Ibrahim (Maqam Ibrahim)?",
     "c": "حجر أتى به إسماعيل لأبيه إبراهيم",
-    "c_en": "",
+    "c_en": "A stone brought by Isma'il for his father Ibrahim",
     "w": [
       "مقام النبي إبراهيم",
       "مسجد إبراهيم",
       "منبر إبراهيم"
     ],
-    "w_en": [],
+    "w_en": [
+      "The residence of Prophet Ibrahim",
+      "The Mosque of Ibrahim",
+      "The pulpit of Ibrahim"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما معنى حياك الله وبياك؟",
-    "q_en": "",
+    "q_en": "What does the phrase 'Hayyak Allah wa Bayyak' mean?",
     "c": "بؤاك مكاناً عالياً",
-    "c_en": "",
+    "c_en": "May Allah settle you in a lofty place",
     "w": [
       "أحياك الله",
       "جعل لك بيتاً",
       "بارك الله فيك"
     ],
-    "w_en": [],
+    "w_en": [
+      "May Allah give you life",
+      "May Allah provide you with a home",
+      "May Allah bless you"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "متى كانت معركة احد؟",
-    "q_en": "",
+    "q_en": "When did the Battle of Uhud take place?",
     "c": "15/10/3هـ",
-    "c_en": "",
+    "c_en": "15 Shawwal, 3 AH",
     "w": [
       "17/9/2هـ",
       "1/1/2هـ",
       "10/9/3هـ"
     ],
-    "w_en": [],
+    "w_en": [
+      "17 Ramadan, 2 AH",
+      "1 Muharram, 2 AH",
+      "10 Ramadan, 3 AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "متى تزوجت فاطمة بنت الرسول صلى الله عليه وسلم من علي رضي الله عنه؟",
-    "q_en": "",
+    "q_en": "When did Fatimah, the daughter of the Messenger of Allah, marry Ali, may Allah be pleased with him?",
     "c": "21/1/2هـ",
-    "c_en": "",
+    "c_en": "21 Muharram, 2 AH",
     "w": [
       "15/10/3هـ",
       "1/1/2هـ",
       "10/9/2هـ"
     ],
-    "w_en": [],
+    "w_en": [
+      "15 Shawwal, 3 AH",
+      "1 Muharram, 2 AH",
+      "10 Ramadan, 2 AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي المدينة المعروفة بمتجر قريش؟",
-    "q_en": "",
+    "q_en": "Which city was known as the trading center of Quraysh?",
     "c": "الحبشة",
-    "c_en": "",
+    "c_en": "Abyssinia",
     "w": [
       "اليمن",
       "الشام",
       "الطائف"
     ],
-    "w_en": [],
+    "w_en": [
+      "Yemen",
+      "The Levant",
+      "Ta'if"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم استغرقت رحلة نوح؟",
-    "q_en": "",
+    "q_en": "How long did Noah's voyage last?",
     "c": "150 يوماً",
-    "c_en": "",
+    "c_en": "150 days",
     "w": [
       "100 يوم",
       "200 يوم",
       "300 يوم"
     ],
-    "w_en": [],
+    "w_en": [
+      "100 days",
+      "200 days",
+      "300 days"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم مكث قبل الطوفان نوح عليه السلام بين قومه؟",
-    "q_en": "",
+    "q_en": "How long did Noah remain among his people before the flood?",
     "c": "ألف سنة إلا خمسين عام",
-    "c_en": "",
+    "c_en": "A thousand years minus fifty years",
     "w": [
       "ألف سنة",
       "خمسمائة عام",
       "ثلاثمائة عام"
     ],
-    "w_en": [],
+    "w_en": [
+      "A thousand years",
+      "Five hundred years",
+      "Three hundred years"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من قتل سمية بنت الخياط أم عمار بن ياسر؟",
-    "q_en": "",
+    "q_en": "Who killed Sumayyah bint Khayyat, the mother of Ammar ibn Yasir?",
     "c": "أبو جهل",
-    "c_en": "",
+    "c_en": "Abu Jahl",
     "w": [
       "أبو لهب",
       "عتبة",
       "شيبة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Lahab",
+      "Utbah",
+      "Shaybah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما اسم المعركة التي استشهدوا فيها أولاد الخنساء؟",
-    "q_en": "",
+    "q_en": "In which battle were the sons of Al-Khansa martyred?",
     "c": "القادسية",
-    "c_en": "",
+    "c_en": "The Battle of al-Qadisiyyah",
     "w": [
       "اليرموك",
       "بدر",
       "أحد"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Battle of Yarmouk",
+      "The Battle of Badr",
+      "The Battle of Uhud"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي أكلة الثريد؟",
-    "q_en": "",
+    "q_en": "What is the dish called tharid?",
     "c": "فتة الخبز بالمرق",
-    "c_en": "",
+    "c_en": "Bread pieces soaked in broth",
     "w": [
       "لحم مشوي",
       "أرز باللبن",
       "خبز بالزيت"
     ],
-    "w_en": [],
+    "w_en": [
+      "Grilled meat",
+      "Rice pudding",
+      "Bread with oil"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من الذي هزم الروم بحراً واستولى على أسطولهم؟",
-    "q_en": "",
+    "q_en": "Who defeated the Byzantines at sea and seized their fleet?",
     "c": "العباس بن فضل",
-    "c_en": "",
+    "c_en": "Al-Abbas ibn Fadl",
     "w": [
       "خالد بن الوليد",
       "عمرو بن العاص",
       "معاوية بن أبي سفيان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Khalid ibn al-Walid",
+      "Amr ibn al-As",
+      "Mu'awiyah ibn Abi Sufyan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أين أتى اسم الكعبة؟",
-    "q_en": "",
+    "q_en": "Where does the name 'Kaaba' come from?",
     "c": "من الكعوب وهي الارتفاع",
-    "c_en": "",
+    "c_en": "From the Arabic word ka'b, meaning elevation or prominence",
     "w": [
       "من التكعيب",
       "من الكعبة",
       "من مكة"
     ],
-    "w_en": [],
+    "w_en": [
+      "From the word 'cube'",
+      "From the word 'Kaaba'",
+      "From Makkah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
