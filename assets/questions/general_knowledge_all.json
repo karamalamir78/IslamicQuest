@@ -1331,525 +1331,665 @@
   },
   {
     "q": "من أول من اتخذ الدفاتر للدولة؟",
-    "q_en": "",
+    "q_en": "Who was the first to establish official state registers?",
     "c": "يوسف عليه السلام",
-    "c_en": "",
+    "c_en": "Prophet Yusuf (Joseph), peace be upon him",
     "w": [
       "موسى عليه السلام",
       "سليمان عليه السلام",
       "داود عليه السلام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Musa (Moses), peace be upon him",
+      "Sulayman (Solomon), peace be upon him",
+      "Dawud (David), peace be upon him"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من يفيق بعد النفخ في الصور؟",
-    "q_en": "",
+    "q_en": "Who will be the first to regain consciousness after the Trumpet is blown?",
     "c": "الرسول صلى الله عليه وسلم",
-    "c_en": "",
+    "c_en": "The Messenger of Allah (peace and blessings be upon him)",
     "w": [
       "جبريل عليه السلام",
       "إسرافيل عليه السلام",
       "آدم عليه السلام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Jibril (Gabriel), peace be upon him",
+      "Israfil, peace be upon him",
+      "Adam, peace be upon him"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول أمير في الإسلام؟",
-    "q_en": "",
+    "q_en": "Who was the first commander appointed in Islam?",
     "c": "عبد الله بن جحش الأسدي",
-    "c_en": "",
+    "c_en": "Abdullah ibn Jahsh al-Asadi",
     "w": [
       "خالد بن الوليد",
       "عمرو بن العاص",
       "أبو عبيدة الجراح"
     ],
-    "w_en": [],
+    "w_en": [
+      "Khalid ibn al-Walid",
+      "Amr ibn al-As",
+      "Abu Ubaydah ibn al-Jarrah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من نقض العهد مع الرسول صلى الله عليه وسلم من القبائل اليهودية؟",
-    "q_en": "",
+    "q_en": "Which Jewish tribe was the first to break its treaty with the Messenger of Allah?",
     "c": "يهود بني قينقاع",
-    "c_en": "",
+    "c_en": "The Jewish tribe of Banu Qaynuqa",
     "w": [
       "يهود بني النضير",
       "يهود بني قريظة",
       "يهود خيبر"
     ],
-    "w_en": [],
+    "w_en": [
+      "Banu an-Nadir",
+      "Banu Qurayzah",
+      "The Jews of Khaybar"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من كتب لا إله إلا الله محمد رسول الله على العملة؟",
-    "q_en": "",
+    "q_en": "Who was the first to inscribe 'There is no god but Allah; Muhammad is the Messenger of Allah' on currency?",
     "c": "الحجاج بن يوسف الثقفي",
-    "c_en": "",
+    "c_en": "Al-Hajjaj ibn Yusuf ath-Thaqafi",
     "w": [
       "عبد الملك بن مروان",
       "الوليد بن عبد الملك",
       "عمر بن عبد العزيز"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abd al-Malik ibn Marwan",
+      "Al-Walid ibn Abd al-Malik",
+      "Umar ibn Abd al-Aziz"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أول دار بنيت في مكة؟",
-    "q_en": "",
+    "q_en": "What was the first house built in Makkah?",
     "c": "دار الندوة",
-    "c_en": "",
+    "c_en": "Dar an-Nadwah",
     "w": [
       "دار الأرقم",
       "دار خديجة",
       "دار أبي سفيان"
     ],
-    "w_en": [],
+    "w_en": [
+      "The house of Al-Arqam",
+      "The house of Khadijah",
+      "The house of Abu Sufyan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من أدخل عبادة الأصنام؟",
-    "q_en": "",
+    "q_en": "Who was the first to introduce idol worship?",
     "c": "أبو خزاعة عمرو بن لحي",
-    "c_en": "",
+    "c_en": "Amr ibn Luhayy of the Khuza'ah tribe",
     "w": [
       "قصي بن كلاب",
       "عبد المطلب",
       "هاشم بن عبد مناف"
     ],
-    "w_en": [],
+    "w_en": [
+      "Qusayy ibn Kilab",
+      "Abd al-Muttalib",
+      "Hashim ibn Abd Manaf"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من سل سيف في سبيل الله؟",
-    "q_en": "",
+    "q_en": "Who was the first to draw a sword in the cause of Allah?",
     "c": "الزبير بن العوام",
-    "c_en": "",
+    "c_en": "Az-Zubayr ibn al-Awwam",
     "w": [
       "حمزة بن عبد المطلب",
       "علي بن أبي طالب",
       "خالد بن الوليد"
     ],
-    "w_en": [],
+    "w_en": [
+      "Hamzah ibn Abd al-Muttalib",
+      "Ali ibn Abi Talib",
+      "Khalid ibn al-Walid"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول ملك فرعوني آمن بالتوحيد؟",
-    "q_en": "",
+    "q_en": "Who was the first pharaoh to believe in monotheism?",
     "c": "اخناتون",
-    "c_en": "",
+    "c_en": "Akhenaten",
     "w": [
       "رمسيس الثاني",
       "تحتمس الثالث",
       "سنوسرت"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ramesses II",
+      "Thutmose III",
+      "Senusret"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول جبار في الأرض لعنه الله؟",
-    "q_en": "",
+    "q_en": "Who was the first tyrant on Earth, upon whom Allah's curse fell?",
     "c": "النمرود",
-    "c_en": "",
+    "c_en": "Nimrod",
     "w": [
       "فرعون",
       "هامان",
       "قارون"
     ],
-    "w_en": [],
+    "w_en": [
+      "Pharaoh",
+      "Haman",
+      "Qarun"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول مسلم ركب بحر الروم؟",
-    "q_en": "",
+    "q_en": "Who was the first Muslim to sail the Roman (Mediterranean) Sea?",
     "c": "معاوية بن أبي سفيان",
-    "c_en": "",
+    "c_en": "Mu'awiyah ibn Abi Sufyan",
     "w": [
       "عثمان بن عفان",
       "عمرو بن العاص",
       "خالد بن الوليد"
     ],
-    "w_en": [],
+    "w_en": [
+      "Uthman ibn Affan",
+      "Amr ibn al-As",
+      "Khalid ibn al-Walid"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من قال أما بعد؟",
-    "q_en": "",
+    "q_en": "Who was the first to say 'Amma ba'd' (to proceed)?",
     "c": "نبي الله داود عليه السلام",
-    "c_en": "",
+    "c_en": "Prophet Dawud (David), peace be upon him",
     "w": [
       "نبي الله سليمان عليه السلام",
       "لقمان الحكيم",
       "قس بن ساعدة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Prophet Sulayman (Solomon), peace be upon him",
+      "Luqman the Wise",
+      "Quss ibn Sa'idah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول قاضي في البصرة؟",
-    "q_en": "",
+    "q_en": "Who was the first judge in Basra?",
     "c": "أبو مريم الحنفي",
-    "c_en": "",
+    "c_en": "Abu Maryam al-Hanafi",
     "w": [
       "الحسن البصري",
       "ابن سيرين",
       "أبو موسى الأشعري"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Hasan al-Basri",
+      "Ibn Sirin",
+      "Abu Musa al-Ash'ari"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول قاضي في الكوفة؟",
-    "q_en": "",
+    "q_en": "Who was the first judge in Kufa?",
     "c": "جبير بن القشعم",
-    "c_en": "",
+    "c_en": "Jubayr ibn al-Qash'am",
     "w": [
       "شريح القاضي",
       "علي بن أبي طالب",
       "ابن مسعود"
     ],
-    "w_en": [],
+    "w_en": [
+      "Shurayh the Judge",
+      "Ali ibn Abi Talib",
+      "Ibn Mas'ud"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول قاضي في مصر؟",
-    "q_en": "",
+    "q_en": "Who was the first judge in Egypt?",
     "c": "قيس بن أبي العاص",
-    "c_en": "",
+    "c_en": "Qays ibn Abi al-As",
     "w": [
       "عمرو بن العاص",
       "أبو مريم الحنفي",
       "ابن لهيعة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Amr ibn al-As",
+      "Abu Maryam al-Hanafi",
+      "Ibn Lahi'ah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من عمل الأوزان؟",
-    "q_en": "",
+    "q_en": "Who was the first to establish standardized weights?",
     "c": "الحجاج بن يوسف",
-    "c_en": "",
+    "c_en": "Al-Hajjaj ibn Yusuf",
     "w": [
       "عبد الملك بن مروان",
       "عمر بن الخطاب",
       "عثمان بن عفان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abd al-Malik ibn Marwan",
+      "Umar ibn al-Khattab",
+      "Uthman ibn Affan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من أمر بتجويف المحاريب؟",
-    "q_en": "",
+    "q_en": "Who was the first to order the construction of recessed mihrabs?",
     "c": "الوليد بن عبد الملك",
-    "c_en": "",
+    "c_en": "Al-Walid ibn Abd al-Malik",
     "w": [
       "عمر بن عبد العزيز",
       "هشام بن عبد الملك",
       "عبد الملك بن مروان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Umar ibn Abd al-Aziz",
+      "Hisham ibn Abd al-Malik",
+      "Abd al-Malik ibn Marwan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من فرش المسجد بالحصبة؟",
-    "q_en": "",
+    "q_en": "Who was the first to cover a mosque floor with small pebbles?",
     "c": "عمر بن الخطاب",
-    "c_en": "",
+    "c_en": "Umar ibn al-Khattab",
     "w": [
       "عثمان بن عفان",
       "علي بن أبي طالب",
       "أبو بكر الصديق"
     ],
-    "w_en": [],
+    "w_en": [
+      "Uthman ibn Affan",
+      "Ali ibn Abi Talib",
+      "Abu Bakr As-Siddiq"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أول جيش خرج من المدينة بعد وفاة الرسول صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "What was the first army to depart from Madinah after the Prophet's death?",
     "c": "جيش سلمة بن الزبير",
-    "c_en": "",
+    "c_en": "The army of Salamah ibn az-Zubayr",
     "w": [
       "جيش أسامة بن زيد",
       "جيش خالد بن الوليد",
       "جيش عمرو بن العاص"
     ],
-    "w_en": [],
+    "w_en": [
+      "The army of Usamah ibn Zayd",
+      "The army of Khalid ibn al-Walid",
+      "The army of Amr ibn al-As"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من تمنى الموت؟",
-    "q_en": "",
+    "q_en": "Which prophet was the first to wish for death?",
     "c": "يوسف عليه السلام",
-    "c_en": "",
+    "c_en": "Yusuf (Joseph), peace be upon him",
     "w": [
       "أيوب عليه السلام",
       "يونس عليه السلام",
       "موسى عليه السلام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ayyub (Job), peace be upon him",
+      "Yunus (Jonah), peace be upon him",
+      "Musa (Moses), peace be upon him"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أول صلاة فرضت على الرسول صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "What was the first prayer made obligatory for the Messenger of Allah?",
     "c": "صلاة الظهر",
-    "c_en": "",
+    "c_en": "The Dhuhr prayer",
     "w": [
       "صلاة الفجر",
       "صلاة العصر",
       "صلاة المغرب"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Fajr prayer",
+      "The Asr prayer",
+      "The Maghrib prayer"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من أذن في السماء؟",
-    "q_en": "",
+    "q_en": "Who was the first to call the adhan in heaven?",
     "c": "جبريل عليه السلام",
-    "c_en": "",
+    "c_en": "Jibril (Gabriel), peace be upon him",
     "w": [
       "ميكائيل عليه السلام",
       "إسرافيل عليه السلام",
       "بلال بن رباح"
     ],
-    "w_en": [],
+    "w_en": [
+      "Mika'il (Michael), peace be upon him",
+      "Israfil, peace be upon him",
+      "Bilal ibn Rabah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من قدر الساعات الاثنى عشرة؟",
-    "q_en": "",
+    "q_en": "Who was the first to divide time into twelve hours?",
     "c": "نوح عليه السلام",
-    "c_en": "",
+    "c_en": "Nuh (Noah), peace be upon him",
     "w": [
       "إدريس عليه السلام",
       "إبراهيم عليه السلام",
       "موسى عليه السلام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Idris (Enoch), peace be upon him",
+      "Ibrahim (Abraham), peace be upon him",
+      "Musa (Moses), peace be upon him"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من قال سبحان ربي الأعلى؟",
-    "q_en": "",
+    "q_en": "Who was the first to say 'Glory be to my Lord, the Most High'?",
     "c": "إسرافيل عليه السلام",
-    "c_en": "",
+    "c_en": "Israfil, peace be upon him",
     "w": [
       "جبريل عليه السلام",
       "ميكائيل عليه السلام",
       "محمد صلى الله عليه وسلم"
     ],
-    "w_en": [],
+    "w_en": [
+      "Jibril (Gabriel), peace be upon him",
+      "Mika'il (Michael), peace be upon him",
+      "Muhammad (peace and blessings be upon him)"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من أظهر التوحيد بمكة؟",
-    "q_en": "",
+    "q_en": "Who were the first to publicly proclaim monotheism in Makkah?",
     "c": "قس بن ساعدة وورقة بن نوفل",
-    "c_en": "",
+    "c_en": "Quss ibn Sa'idah and Waraqah ibn Nawfal",
     "w": [
       "أبو بكر الصديق",
       "عمر بن الخطاب",
       "عثمان بن عفان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr As-Siddiq",
+      "Umar ibn al-Khattab",
+      "Uthman ibn Affan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أول شيء بناه الله؟",
-    "q_en": "",
+    "q_en": "What was the first thing Allah created?",
     "c": "السماء",
-    "c_en": "",
+    "c_en": "The heavens",
     "w": [
       "الأرض",
       "العرش",
       "القلم"
     ],
-    "w_en": [],
+    "w_en": [
+      "The earth",
+      "The Throne",
+      "The Pen"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أول ما كتب القلم؟",
-    "q_en": "",
+    "q_en": "What were the first words written by the Pen?",
     "c": "أنا التواب أتوب على من تاب",
-    "c_en": "",
+    "c_en": "'I am the Accepter of repentance; I accept the repentance of whoever repents.'",
     "w": [
       "بسم الله الرحمن الرحيم",
       "لا إله إلا الله",
       "الحمد لله"
     ],
-    "w_en": [],
+    "w_en": [
+      "'In the name of Allah, the Most Compassionate, the Most Merciful'",
+      "'There is no god but Allah'",
+      "'All praise is due to Allah'"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أول يوم خلقه الله؟",
-    "q_en": "",
+    "q_en": "What was the first day Allah created?",
     "c": "يوم الأحد",
-    "c_en": "",
+    "c_en": "Sunday",
     "w": [
       "يوم السبت",
       "يوم الجمعة",
       "يوم الاثنين"
     ],
-    "w_en": [],
+    "w_en": [
+      "Saturday",
+      "Friday",
+      "Monday"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من بنى السجون في الإسلام؟",
-    "q_en": "",
+    "q_en": "Who was the first to build prisons in Islam?",
     "c": "علي بن أبي طالب",
-    "c_en": "",
+    "c_en": "Ali ibn Abi Talib",
     "w": [
       "عمر بن الخطاب",
       "عثمان بن عفان",
       "معاوية بن أبي سفيان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Umar ibn al-Khattab",
+      "Uthman ibn Affan",
+      "Mu'awiyah ibn Abi Sufyan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هم القضاة العرب؟",
-    "q_en": "",
+    "q_en": "Who were the Arab judges?",
     "c": "أبو بكر، عمر، ابن مسعود، أبو موسى",
-    "c_en": "",
+    "c_en": "Abu Bakr, Umar, Ibn Mas'ud, and Abu Musa",
     "w": [
       "أبو حنيفة، مالك، الشافعي، أحمد",
       "الطبري، القرطبي، ابن كثير، البغوي",
       "البخاري، مسلم، الترمذي، النسائي"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Hanifah, Malik, al-Shafi'i, and Ahmad",
+      "At-Tabari, al-Qurtubi, Ibn Kathir, and al-Baghawi",
+      "Al-Bukhari, Muslim, at-Tirmidhi, and an-Nasa'i"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هم الدهاة الأربعة؟",
-    "q_en": "",
+    "q_en": "Who were the four renowned Arab strategists?",
     "c": "معاوية، عمرو، المغيرة، زياد",
-    "c_en": "",
+    "c_en": "Mu'awiyah, Amr, al-Mughirah, and Ziyad",
     "w": [
       "أبو بكر، عمر، عثمان، علي",
       "خالد، سعد، أبو عبيدة، عمرو",
       "ابن عباس، ابن عمر، ابن مسعود، ابن عمرو"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr, Umar, Uthman, and Ali",
+      "Khalid, Sa'd, Abu Ubaydah, and Amr",
+      "Ibn Abbas, Ibn Umar, Ibn Mas'ud, and Ibn Amr"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي كانت الملائكة تسلم عليه؟",
-    "q_en": "",
+    "q_en": "Which Companion was greeted by angels?",
     "c": "عمران بن حصين",
-    "c_en": "",
+    "c_en": "Imran ibn Husayn",
     "w": [
       "بلال بن رباح",
       "سعد بن أبي وقاص",
       "أبو ذر الغفاري"
     ],
-    "w_en": [],
+    "w_en": [
+      "Bilal ibn Rabah",
+      "Sa'd ibn Abi Waqqas",
+      "Abu Dharr al-Ghifari"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الذي كان تستحي منه ملائكة السماء؟",
-    "q_en": "",
+    "q_en": "Which Companion was so modest that the angels of heaven felt shy before him?",
     "c": "عثمان بن عفان",
-    "c_en": "",
+    "c_en": "Uthman ibn Affan",
     "w": [
       "عمر بن الخطاب",
       "علي بن أبي طالب",
       "أبو بكر الصديق"
     ],
-    "w_en": [],
+    "w_en": [
+      "Umar ibn al-Khattab",
+      "Ali ibn Abi Talib",
+      "Abu Bakr As-Siddiq"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو ثاني مسجد صلى النبي صلى الله عليه وسلم فيه الجمعة؟",
-    "q_en": "",
+    "q_en": "What was the second mosque where the Prophet performed the Friday prayer?",
     "c": "مسجد جواثا",
-    "c_en": "",
+    "c_en": "Juwatha Mosque",
     "w": [
       "مسجد قباء",
       "المسجد النبوي",
       "مسجد بني زريق"
     ],
-    "w_en": [],
+    "w_en": [
+      "Quba Mosque",
+      "The Prophet's Mosque",
+      "Banu Zurayq Mosque"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "أين ماتت أم الرسول صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "Where did the Prophet's mother pass away?",
     "c": "في الأبواء بين مكة والمدينة",
-    "c_en": "",
+    "c_en": "At Al-Abwa, between Makkah and Madinah",
     "w": [
       "في مكة",
       "في المدينة",
       "في الطائف"
     ],
-    "w_en": [],
+    "w_en": [
+      "In Makkah",
+      "In Madinah",
+      "In Ta'if"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
