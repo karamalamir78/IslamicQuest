@@ -21,5 +21,5 @@ class StageResult {
   final int durationSeconds;
   final int score;
 
-  bool get passed => correctCount >= GameConstants.passThreshold;
+  bool get passed => correctCount >= GameConstants.passThresholdForStage(stageNumber);
 }
