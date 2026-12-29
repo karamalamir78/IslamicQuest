@@ -8076,600 +8076,760 @@
   },
   {
     "q": "في أي عام هجري وقعت معركة النهروان؟",
-    "q_en": "",
+    "q_en": "In which Hijri year did the Battle of an-Nahrawan take place?",
     "c": "38 هـ",
-    "c_en": "",
+    "c_en": "38 AH",
     "w": [
       "37 هـ",
       "39 هـ",
       "36 هـ"
     ],
-    "w_en": [],
+    "w_en": [
+      "37 AH",
+      "39 AH",
+      "36 AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو مؤسس الدولة الأموية؟",
-    "q_en": "",
+    "q_en": "Who founded the Umayyad Caliphate?",
     "c": "معاوية بن أبي سفيان",
-    "c_en": "",
+    "c_en": "Mu'awiyah ibn Abi Sufyan",
     "w": [
       "عبد الملك بن مروان",
       "يزيد بن معاوية",
       "مروان بن الحكم"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abd al-Malik ibn Marwan",
+      "Yazid ibn Mu'awiyah",
+      "Marwan ibn al-Hakam"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي عاصمة الدولة الأموية؟",
-    "q_en": "",
+    "q_en": "What was the capital of the Umayyad Caliphate?",
     "c": "دمشق",
-    "c_en": "",
+    "c_en": "Damascus",
     "w": [
       "بغداد",
       "مكة",
       "المدينة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Baghdad",
+      "Makkah",
+      "Madinah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو مؤسس الدولة العباسية؟",
-    "q_en": "",
+    "q_en": "Who founded the Abbasid Caliphate?",
     "c": "أبو العباس السفاح",
-    "c_en": "",
+    "c_en": "Abu al-Abbas as-Saffah",
     "w": [
       "أبو جعفر المنصور",
       "هارون الرشيد",
       "المأمون"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Ja'far al-Mansur",
+      "Harun ar-Rashid",
+      "Al-Ma'mun"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي عاصمة الدولة العباسية؟",
-    "q_en": "",
+    "q_en": "What was the capital of the Abbasid Caliphate?",
     "c": "بغداد",
-    "c_en": "",
+    "c_en": "Baghdad",
     "w": [
       "دمشق",
       "سامراء",
       "القاهرة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Damascus",
+      "Samarra",
+      "Cairo"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الخليفة العباسي الذي بنى بغداد؟",
-    "q_en": "",
+    "q_en": "Which Abbasid caliph built Baghdad?",
     "c": "أبو جعفر المنصور",
-    "c_en": "",
+    "c_en": "Abu Ja'far al-Mansur",
     "w": [
       "هارون الرشيد",
       "المأمون",
       "المعتصم"
     ],
-    "w_en": [],
+    "w_en": [
+      "Harun ar-Rashid",
+      "Al-Ma'mun",
+      "Al-Mu'tasim"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي عام هجري بنيت بغداد؟",
-    "q_en": "",
+    "q_en": "In which Hijri year was Baghdad founded?",
     "c": "145 هـ",
-    "c_en": "",
+    "c_en": "145 AH",
     "w": [
       "132 هـ",
       "150 هـ",
       "160 هـ"
     ],
-    "w_en": [],
+    "w_en": [
+      "132 AH",
+      "150 AH",
+      "160 AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الخليفة العباسي الذي عصر الازدهار؟",
-    "q_en": "",
+    "q_en": "Which Abbasid caliph ruled during an era of prosperity?",
     "c": "هارون الرشيد",
-    "c_en": "",
+    "c_en": "Harun ar-Rashid",
     "w": [
       "أبو جعفر المنصور",
       "المأمون",
       "المعتصم"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Ja'far al-Mansur",
+      "Al-Ma'mun",
+      "Al-Mu'tasim"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الخليفة العباسي الذي أسس بيت الحكمة؟",
-    "q_en": "",
+    "q_en": "Which Abbasid caliph established the House of Wisdom (Bayt al-Hikmah)?",
     "c": "المأمون",
-    "c_en": "",
+    "c_en": "Al-Ma'mun",
     "w": [
       "هارون الرشيد",
       "أبو جعفر المنصور",
       "المعتصم"
     ],
-    "w_en": [],
+    "w_en": [
+      "Harun ar-Rashid",
+      "Abu Ja'far al-Mansur",
+      "Al-Mu'tasim"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو القائد الذي فتح الأندلس؟",
-    "q_en": "",
+    "q_en": "Which commander led the conquest of al-Andalus?",
     "c": "طارق بن زياد",
-    "c_en": "",
+    "c_en": "Tariq ibn Ziyad",
     "w": [
       "موسى بن نصير",
       "عقبة بن نافع",
       "خالد بن الوليد"
     ],
-    "w_en": [],
+    "w_en": [
+      "Musa ibn Nusayr",
+      "Uqbah ibn Nafi",
+      "Khalid ibn al-Walid"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي عام ميلادي فتحت الأندلس؟",
-    "q_en": "",
+    "q_en": "In which year CE was al-Andalus conquered?",
     "c": "711 م",
-    "c_en": "",
+    "c_en": "711 CE",
     "w": [
       "700 م",
       "720 م",
       "730 م"
     ],
-    "w_en": [],
+    "w_en": [
+      "700 CE",
+      "720 CE",
+      "730 CE"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو الجبل الذي سمي باسم طارق بن زياد؟",
-    "q_en": "",
+    "q_en": "Which mountain was named after Tariq ibn Ziyad?",
     "c": "جبل طارق",
-    "c_en": "",
+    "c_en": "The Rock of Gibraltar",
     "w": [
       "جبل أحد",
       "جبل الطور",
       "جبل النور"
     ],
-    "w_en": [],
+    "w_en": [
+      "Mount Uhud",
+      "Mount Sinai",
+      "Mount Hira"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو القائد الذي أكمل فتح الأندلس؟",
-    "q_en": "",
+    "q_en": "Which commander continued the conquest of al-Andalus?",
     "c": "موسى بن نصير",
-    "c_en": "",
+    "c_en": "Musa ibn Nusayr",
     "w": [
       "طارق بن زياد",
       "عقبة بن نافع",
       "عبد الرحمن الداخل"
     ],
-    "w_en": [],
+    "w_en": [
+      "Tariq ibn Ziyad",
+      "Uqbah ibn Nafi",
+      "Abd ar-Rahman ad-Dakhil"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو مؤسس دولة الأندلس الأموية؟",
-    "q_en": "",
+    "q_en": "Who founded the Umayyad state in al-Andalus?",
     "c": "عبد الرحمن الداخل",
-    "c_en": "",
+    "c_en": "Abd ar-Rahman ad-Dakhil",
     "w": [
       "طارق بن زياد",
       "موسى بن نصير",
       "عبد الرحمن الناصر"
     ],
-    "w_en": [],
+    "w_en": [
+      "Tariq ibn Ziyad",
+      "Musa ibn Nusayr",
+      "Abd ar-Rahman an-Nasir"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو اللقب الذي أطلق على عبد الرحمن الداخل؟",
-    "q_en": "",
+    "q_en": "What title was given to Abd ar-Rahman ad-Dakhil?",
     "c": "صقر قريش",
-    "c_en": "",
+    "c_en": "The Falcon of Quraysh",
     "w": [
       "أسد الأندلس",
       "فاتح الأندلس",
       "أمير المؤمنين"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Lion of al-Andalus",
+      "The Conqueror of al-Andalus",
+      "Commander of the Faithful"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي المدينة التي بناها عبد الرحمن الداخل؟",
-    "q_en": "",
+    "q_en": "Which city was built by Abd ar-Rahman ad-Dakhil?",
     "c": "قرطبة",
-    "c_en": "",
+    "c_en": "Cordoba",
     "w": [
       "غرناطة",
       "إشبيلية",
       "طليطلة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Granada",
+      "Seville",
+      "Toledo"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الخليفة الأموي في الأندلس الذي بلغت الدولة في عهده أوج قوتها؟",
-    "q_en": "",
+    "q_en": "Which Umayyad caliph in al-Andalus ruled when the state reached the height of its power?",
     "c": "عبد الرحمن الناصر",
-    "c_en": "",
+    "c_en": "Abd ar-Rahman an-Nasir",
     "w": [
       "عبد الرحمن الداخل",
       "الحكم المستنصر",
       "هشام المؤيد"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abd ar-Rahman ad-Dakhil",
+      "Al-Hakam al-Mustansir",
+      "Hisham al-Mu'ayyad"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو المسجد الشهير في قرطبة؟",
-    "q_en": "",
+    "q_en": "What is the famous mosque in Cordoba?",
     "c": "مسجد قرطبة",
-    "c_en": "",
+    "c_en": "The Mosque-Cathedral of Cordoba",
     "w": [
       "مسجد غرناطة",
       "مسجد إشبيلية",
       "مسجد طليطلة"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Mosque of Granada",
+      "The Mosque of Seville",
+      "The Mosque of Toledo"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو القائد المسلم الذي انتصر في معركة الزلاقة؟",
-    "q_en": "",
+    "q_en": "Which Muslim commander won the Battle of Sagrajas (az-Zallaqah)?",
     "c": "يوسف بن تاشفين",
-    "c_en": "",
+    "c_en": "Yusuf ibn Tashfin",
     "w": [
       "طارق بن زياد",
       "عبد الرحمن الداخل",
       "صلاح الدين الأيوبي"
     ],
-    "w_en": [],
+    "w_en": [
+      "Tariq ibn Ziyad",
+      "Abd ar-Rahman ad-Dakhil",
+      "Saladin"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي عام ميلادي وقعت معركة الزلاقة؟",
-    "q_en": "",
+    "q_en": "In which year CE did the Battle of Sagrajas take place?",
     "c": "1086 م",
-    "c_en": "",
+    "c_en": "1086 CE",
     "w": [
       "1090 م",
       "1080 م",
       "1100 م"
     ],
-    "w_en": [],
+    "w_en": [
+      "1090 CE",
+      "1080 CE",
+      "1100 CE"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو القائد المسلم الذي انتصر في معركة حطين؟",
-    "q_en": "",
+    "q_en": "Which Muslim commander won the Battle of Hattin?",
     "c": "صلاح الدين الأيوبي",
-    "c_en": "",
+    "c_en": "Saladin (Salah ad-Din al-Ayyubi)",
     "w": [
       "نور الدين محمود",
       "يوسف بن تاشفين",
       "قطز"
     ],
-    "w_en": [],
+    "w_en": [
+      "Nur ad-Din Mahmud",
+      "Yusuf ibn Tashfin",
+      "Qutuz"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي عام ميلادي وقعت معركة حطين؟",
-    "q_en": "",
+    "q_en": "In which year CE did the Battle of Hattin take place?",
     "c": "1187 م",
-    "c_en": "",
+    "c_en": "1187 CE",
     "w": [
       "1180 م",
       "1190 م",
       "1200 م"
     ],
-    "w_en": [],
+    "w_en": [
+      "1180 CE",
+      "1190 CE",
+      "1200 CE"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي المدينة التي حررها صلاح الدين الأيوبي بعد حطين؟",
-    "q_en": "",
+    "q_en": "Which city did Saladin liberate after the Battle of Hattin?",
     "c": "القدس",
-    "c_en": "",
+    "c_en": "Jerusalem",
     "w": [
       "عكا",
       "دمشق",
       "حلب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Acre",
+      "Damascus",
+      "Aleppo"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو القائد المسلم الذي هزم المغول في معركة عين جالوت؟",
-    "q_en": "",
+    "q_en": "Which Muslim commander defeated the Mongols at the Battle of Ain Jalut?",
     "c": "سيف الدين قطز",
-    "c_en": "",
+    "c_en": "Saif ad-Din Qutuz",
     "w": [
       "بيبرس",
       "صلاح الدين",
       "نور الدين"
     ],
-    "w_en": [],
+    "w_en": [
+      "Baybars",
+      "Saladin",
+      "Nur ad-Din"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي عام ميلادي وقعت معركة عين جالوت؟",
-    "q_en": "",
+    "q_en": "In which year CE did the Battle of Ain Jalut take place?",
     "c": "1260 م",
-    "c_en": "",
+    "c_en": "1260 CE",
     "w": [
       "1250 م",
       "1270 م",
       "1280 م"
     ],
-    "w_en": [],
+    "w_en": [
+      "1250 CE",
+      "1270 CE",
+      "1280 CE"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو القائد المسلم الذي هزم الصليبيين في معركة المنصورة؟",
-    "q_en": "",
+    "q_en": "Which Muslim commander defeated the Crusaders at the Battle of al-Mansurah?",
     "c": "بيبرس",
-    "c_en": "",
+    "c_en": "Baybars",
     "w": [
       "قطز",
       "صلاح الدين",
       "نور الدين"
     ],
-    "w_en": [],
+    "w_en": [
+      "Qutuz",
+      "Saladin",
+      "Nur ad-Din"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو مؤسس الدولة العثمانية؟",
-    "q_en": "",
+    "q_en": "Who founded the Ottoman state?",
     "c": "عثمان بن أرطغرل",
-    "c_en": "",
+    "c_en": "Osman I, son of Ertugrul",
     "w": [
       "أورخان",
       "محمد الفاتح",
       "سليمان القانوني"
     ],
-    "w_en": [],
+    "w_en": [
+      "Orhan",
+      "Mehmed the Conqueror",
+      "Suleiman the Magnificent"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو السلطان العثماني الذي فتح القسطنطينية؟",
-    "q_en": "",
+    "q_en": "Which Ottoman sultan conquered Constantinople?",
     "c": "محمد الفاتح",
-    "c_en": "",
+    "c_en": "Mehmed the Conqueror",
     "w": [
       "سليمان القانوني",
       "سليم الأول",
       "أورخان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Suleiman the Magnificent",
+      "Selim I",
+      "Orhan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي عام ميلادي فتحت القسطنطينية؟",
-    "q_en": "",
+    "q_en": "In which year CE was Constantinople conquered?",
     "c": "1453 م",
-    "c_en": "",
+    "c_en": "1453 CE",
     "w": [
       "1450 م",
       "1460 م",
       "1440 م"
     ],
-    "w_en": [],
+    "w_en": [
+      "1450 CE",
+      "1460 CE",
+      "1440 CE"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم كان عمر محمد الفاتح عندما فتح القسطنطينية؟",
-    "q_en": "",
+    "q_en": "How old was Mehmed the Conqueror when he conquered Constantinople?",
     "c": "21 سنة",
-    "c_en": "",
+    "c_en": "21 years old",
     "w": [
       "25 سنة",
       "19 سنة",
       "23 سنة"
     ],
-    "w_en": [],
+    "w_en": [
+      "25 years old",
+      "19 years old",
+      "23 years old"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو اللقب الذي أطلق على محمد الفاتح بعد فتح القسطنطينية؟",
-    "q_en": "",
+    "q_en": "What title was given to Mehmed after the conquest of Constantinople?",
     "c": "الفاتح",
-    "c_en": "",
+    "c_en": "The Conqueror (Fatih)",
     "w": [
       "القانوني",
       "العظيم",
       "الغازي"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Lawgiver",
+      "The Magnificent",
+      "The Warrior"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو السلطان العثماني الذي بلغت الدولة في عهده أقصى اتساعها؟",
-    "q_en": "",
+    "q_en": "Which Ottoman sultan ruled when the empire reached its greatest territorial extent?",
     "c": "سليمان القانوني",
-    "c_en": "",
+    "c_en": "Suleiman the Magnificent (Kanuni)",
     "w": [
       "محمد الفاتح",
       "سليم الأول",
       "عبد الحميد الثاني"
     ],
-    "w_en": [],
+    "w_en": [
+      "Mehmed the Conqueror",
+      "Selim I",
+      "Abdulhamid II"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم سنة حكم سليمان القانوني؟",
-    "q_en": "",
+    "q_en": "How many years did Suleiman the Magnificent rule?",
     "c": "46 سنة",
-    "c_en": "",
+    "c_en": "46 years",
     "w": [
       "40 سنة",
       "50 سنة",
       "35 سنة"
     ],
-    "w_en": [],
+    "w_en": [
+      "40 years",
+      "50 years",
+      "35 years"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو آخر سلاطين الدولة العثمانية؟",
-    "q_en": "",
+    "q_en": "Who was the last sultan of the Ottoman Empire?",
     "c": "عبد المجيد الثاني",
-    "c_en": "",
+    "c_en": "Mehmed VI",
     "w": [
       "عبد الحميد الثاني",
       "محمد السادس",
       "محمود الثاني"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abdulhamid II",
+      "Abdulmejid II",
+      "Mahmud II"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي عام ميلادي ألغيت الخلافة العثمانية؟",
-    "q_en": "",
+    "q_en": "In which year CE was the Ottoman Caliphate abolished?",
     "c": "1924 م",
-    "c_en": "",
+    "c_en": "1924 CE",
     "w": [
       "1920 م",
       "1922 م",
       "1926 م"
     ],
-    "w_en": [],
+    "w_en": [
+      "1920 CE",
+      "1922 CE",
+      "1926 CE"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الذي ألغى الخلافة العثمانية؟",
-    "q_en": "",
+    "q_en": "Who abolished the Ottoman Caliphate?",
     "c": "مصطفى كمال أتاتورك",
-    "c_en": "",
+    "c_en": "Mustafa Kemal Atatürk",
     "w": [
       "عبد الحميد الثاني",
       "محمد السادس",
       "أنور باشا"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abdulhamid II",
+      "Mehmed VI",
+      "Enver Pasha"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد أركان الإيمان؟",
-    "q_en": "",
+    "q_en": "How many pillars of faith (Iman) are there?",
     "c": "6",
-    "c_en": "",
+    "c_en": "6",
     "w": [
       "5",
       "4",
       "7"
     ],
-    "w_en": [],
+    "w_en": [
+      "5",
+      "4",
+      "7"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو أول أركان الإسلام؟",
-    "q_en": "",
+    "q_en": "What is the first pillar of Islam?",
     "c": "الشهادتان",
-    "c_en": "",
+    "c_en": "The two testimonies of faith (Shahadatan)",
     "w": [
       "الصلاة",
       "الزكاة",
       "الصوم"
     ],
-    "w_en": [],
+    "w_en": [
+      "Prayer",
+      "Zakah",
+      "Fasting"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد ركعات صلاة الظهر؟",
-    "q_en": "",
+    "q_en": "How many rak'ahs are there in the Dhuhr prayer?",
     "c": "4",
-    "c_en": "",
+    "c_en": "4",
     "w": [
       "3",
       "2",
       "5"
     ],
-    "w_en": [],
+    "w_en": [
+      "3",
+      "2",
+      "5"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد ركعات صلاة العصر؟",
-    "q_en": "",
+    "q_en": "How many rak'ahs are there in the Asr prayer?",
     "c": "4",
-    "c_en": "",
+    "c_en": "4",
     "w": [
       "3",
       "2",
       "5"
     ],
-    "w_en": [],
+    "w_en": [
+      "3",
+      "2",
+      "5"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
