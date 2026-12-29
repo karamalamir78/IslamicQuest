@@ -6556,600 +6556,760 @@
   },
   {
     "q": "كم عدد بنات النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "How many daughters did the Prophet have?",
     "c": "4",
-    "c_en": "",
+    "c_en": "4",
     "w": [
       "3",
       "5",
       "2"
     ],
-    "w_en": [],
+    "w_en": [
+      "3",
+      "5",
+      "2"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هي أصغر بنات النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "Who was the youngest daughter of the Prophet?",
     "c": "فاطمة الزهراء",
-    "c_en": "",
+    "c_en": "Fatimah az-Zahra",
     "w": [
       "رقية",
       "أم كلثوم",
       "زينب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ruqayyah",
+      "Umm Kulthum",
+      "Zaynab"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو أول أبناء النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "Who was the first son of the Prophet?",
     "c": "القاسم",
-    "c_en": "",
+    "c_en": "Al-Qasim",
     "w": [
       "عبد الله",
       "إبراهيم",
       "الطاهر"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abdullah",
+      "Ibrahim",
+      "At-Tahir"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو آخر أبناء النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "Who was the last son of the Prophet?",
     "c": "إبراهيم",
-    "c_en": "",
+    "c_en": "Ibrahim",
     "w": [
       "القاسم",
       "عبد الله",
       "الطيب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Qasim",
+      "Abdullah",
+      "At-Tayyib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هي أم إبراهيم ابن النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "Who was the mother of Ibrahim, the son of the Prophet?",
     "c": "مارية القبطية",
-    "c_en": "",
+    "c_en": "Mariyah al-Qibtiyyah",
     "w": [
       "خديجة بنت خويلد",
       "عائشة",
       "حفصة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Khadijah bint Khuwaylid",
+      "Aishah",
+      "Hafsah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو اسم حاضنة النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "What was the name of the woman who cared for the Prophet in his childhood?",
     "c": "أم أيمن",
-    "c_en": "",
+    "c_en": "Umm Ayman",
     "w": [
       "حليمة السعدية",
       "ثويبة",
       "آمنة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Halimah as-Sa'diyyah",
+      "Thuwaybah",
+      "Aminah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو أول من أسلم من الرجال؟",
-    "q_en": "",
+    "q_en": "Who was the first man to embrace Islam?",
     "c": "أبو بكر الصديق",
-    "c_en": "",
+    "c_en": "Abu Bakr As-Siddiq",
     "w": [
       "عمر بن الخطاب",
       "علي بن أبي طالب",
       "عثمان بن عفان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Umar ibn al-Khattab",
+      "Ali ibn Abi Talib",
+      "Uthman ibn Affan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو أول من أسلم من النساء؟",
-    "q_en": "",
+    "q_en": "Who was the first woman to embrace Islam?",
     "c": "خديجة بنت خويلد",
-    "c_en": "",
+    "c_en": "Khadijah bint Khuwaylid",
     "w": [
       "عائشة",
       "فاطمة",
       "أم سلمة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Aishah",
+      "Fatimah",
+      "Umm Salamah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو أول من أسلم من الصبيان؟",
-    "q_en": "",
+    "q_en": "Who was the first boy to embrace Islam?",
     "c": "علي بن أبي طالب",
-    "c_en": "",
+    "c_en": "Ali ibn Abi Talib",
     "w": [
       "زيد بن حارثة",
       "عبد الله بن مسعود",
       "أسامة بن زيد"
     ],
-    "w_en": [],
+    "w_en": [
+      "Zayd ibn Harithah",
+      "Abdullah ibn Mas'ud",
+      "Usamah ibn Zayd"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو أول من أسلم من الموالي؟",
-    "q_en": "",
+    "q_en": "Who was the first freedman (mawla) to embrace Islam?",
     "c": "زيد بن حارثة",
-    "c_en": "",
+    "c_en": "Zayd ibn Harithah",
     "w": [
       "بلال بن رباح",
       "سلمان الفارسي",
       "صهيب الرومي"
     ],
-    "w_en": [],
+    "w_en": [
+      "Bilal ibn Rabah",
+      "Salman al-Farisi",
+      "Suhayb ar-Rumi"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد الذين أسلموا على يد أبي بكر الصديق؟",
-    "q_en": "",
+    "q_en": "How many people embraced Islam through Abu Bakr As-Siddiq?",
     "c": "5",
-    "c_en": "",
+    "c_en": "5",
     "w": [
       "4",
       "6",
       "7"
     ],
-    "w_en": [],
+    "w_en": [
+      "4",
+      "6",
+      "7"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هم الخمسة الذين أسلموا على يد أبي بكر الصديق؟",
-    "q_en": "",
+    "q_en": "Who were the five people who embraced Islam through Abu Bakr As-Siddiq?",
     "c": "عثمان، الزبير، عبد الرحمن، سعد، طلحة",
-    "c_en": "",
+    "c_en": "Uthman, az-Zubayr, Abd ar-Rahman, Sa'd, and Talhah",
     "w": [
       "عمر، علي، حمزة، العباس، جعفر",
       "خالد، عمرو، أبو عبيدة، معاذ، سعد",
       "بلال، صهيب، سلمان، عمار، مقداد"
     ],
-    "w_en": [],
+    "w_en": [
+      "Umar, Ali, Hamzah, al-Abbas, and Ja'far",
+      "Khalid, Amr, Abu Ubaydah, Mu'adh, and Sa'd",
+      "Bilal, Suhayb, Salman, Ammar, and al-Miqdad"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي دار كان النبي صلى الله عليه وسلم يجتمع بأصحابه سراً في مكة؟",
-    "q_en": "",
+    "q_en": "In whose house did the Prophet secretly meet his Companions in Makkah?",
     "c": "دار الأرقم",
-    "c_en": "",
+    "c_en": "Dar al-Arqam",
     "w": [
       "دار الندوة",
       "دار خديجة",
       "دار أبي سفيان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Dar an-Nadwah",
+      "The house of Khadijah",
+      "The house of Abu Sufyan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو صاحب دار الأرقم؟",
-    "q_en": "",
+    "q_en": "Who owned Dar al-Arqam?",
     "c": "الأرقم بن أبي الأرقم",
-    "c_en": "",
+    "c_en": "Al-Arqam ibn Abi al-Arqam",
     "w": [
       "أبو سلمة",
       "عثمان بن مظعون",
       "جعفر بن أبي طالب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Salamah",
+      "Uthman ibn Maz'un",
+      "Ja'far ibn Abi Talib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي أول هجرة في الإسلام؟",
-    "q_en": "",
+    "q_en": "What was the first migration in Islam?",
     "c": "الهجرة إلى الحبشة",
-    "c_en": "",
+    "c_en": "The migration to Abyssinia",
     "w": [
       "الهجرة إلى المدينة",
       "الهجرة إلى الطائف",
       "الهجرة إلى الشام"
     ],
-    "w_en": [],
+    "w_en": [
+      "The migration to Madinah",
+      "The migration to Ta'if",
+      "The migration to the Levant"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد المهاجرين إلى الحبشة في الهجرة الأولى؟",
-    "q_en": "",
+    "q_en": "How many migrants traveled to Abyssinia in the first migration?",
     "c": "11 رجلاً و4 نساء",
-    "c_en": "",
+    "c_en": "11 men and 4 women",
     "w": [
       "10 رجال",
       "12 رجلاً",
       "15 رجلاً"
     ],
-    "w_en": [],
+    "w_en": [
+      "10 men",
+      "12 men",
+      "15 men"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو قائد المهاجرين إلى الحبشة في الهجرة الثانية؟",
-    "q_en": "",
+    "q_en": "Who led the migrants to Abyssinia during the second migration?",
     "c": "جعفر بن أبي طالب",
-    "c_en": "",
+    "c_en": "Ja'far ibn Abi Talib",
     "w": [
       "عثمان بن عفان",
       "أبو بكر الصديق",
       "عمر بن الخطاب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Uthman ibn Affan",
+      "Abu Bakr As-Siddiq",
+      "Umar ibn al-Khattab"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو ملك الحبشة الذي آوى المسلمين؟",
-    "q_en": "",
+    "q_en": "Who was the king of Abyssinia who gave the Muslims refuge?",
     "c": "النجاشي",
-    "c_en": "",
+    "c_en": "An-Najashi (the Negus)",
     "w": [
       "كسرى",
       "قيصر",
       "المقوقس"
     ],
-    "w_en": [],
+    "w_en": [
+      "Khosrow",
+      "Caesar",
+      "Al-Muqawqis"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السنة التي ولد فيها النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "In which year was the Prophet born?",
     "c": "عام الفيل",
-    "c_en": "",
+    "c_en": "The Year of the Elephant",
     "w": [
       "عام الحزن",
       "عام الهجرة",
       "عام الفتح"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Year of Sorrow",
+      "The Year of the Hijrah",
+      "The Year of the Conquest"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما اسم مرضعة النبي صلى الله عليه وسلم من بني سعد؟",
-    "q_en": "",
+    "q_en": "What was the name of the Prophet's wet nurse from Banu Sa'd?",
     "c": "حليمة السعدية",
-    "c_en": "",
+    "c_en": "Halimah as-Sa'diyyah",
     "w": [
       "ثويبة",
       "أم أيمن",
       "آمنة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Thuwaybah",
+      "Umm Ayman",
+      "Aminah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم كان عمر النبي صلى الله عليه وسلم عندما توفيت أمه؟",
-    "q_en": "",
+    "q_en": "How old was the Prophet when his mother passed away?",
     "c": "6 سنوات",
-    "c_en": "",
+    "c_en": "6 years old",
     "w": [
       "4 سنوات",
       "8 سنوات",
       "10 سنوات"
     ],
-    "w_en": [],
+    "w_en": [
+      "4 years old",
+      "8 years old",
+      "10 years old"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم كان عمر النبي صلى الله عليه وسلم عندما توفي جده عبد المطلب؟",
-    "q_en": "",
+    "q_en": "How old was the Prophet when his grandfather Abd al-Muttalib passed away?",
     "c": "8 سنوات",
-    "c_en": "",
+    "c_en": "8 years old",
     "w": [
       "6 سنوات",
       "10 سنوات",
       "12 سنة"
     ],
-    "w_en": [],
+    "w_en": [
+      "6 years old",
+      "10 years old",
+      "12 years old"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الذي كفل النبي صلى الله عليه وسلم بعد وفاة جده؟",
-    "q_en": "",
+    "q_en": "Who took care of the Prophet after his grandfather's death?",
     "c": "أبو طالب",
-    "c_en": "",
+    "c_en": "Abu Talib",
     "w": [
       "العباس",
       "حمزة",
       "أبو لهب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Abbas",
+      "Hamzah",
+      "Abu Lahab"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم كان عمر النبي صلى الله عليه وسلم عندما تزوج خديجة؟",
-    "q_en": "",
+    "q_en": "How old was the Prophet when he married Khadijah?",
     "c": "25 سنة",
-    "c_en": "",
+    "c_en": "25 years old",
     "w": [
       "20 سنة",
       "30 سنة",
       "35 سنة"
     ],
-    "w_en": [],
+    "w_en": [
+      "20 years old",
+      "30 years old",
+      "35 years old"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم كان عمر خديجة عندما تزوجت النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "How old was Khadijah when she married the Prophet?",
     "c": "40 سنة",
-    "c_en": "",
+    "c_en": "40 years old",
     "w": [
       "35 سنة",
       "45 سنة",
       "50 سنة"
     ],
-    "w_en": [],
+    "w_en": [
+      "35 years old",
+      "45 years old",
+      "50 years old"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الذي كان يتعبد في غار حراء قبل البعثة؟",
-    "q_en": "",
+    "q_en": "Who used to worship in the Cave of Hira before the beginning of the Prophethood?",
     "c": "محمد صلى الله عليه وسلم",
-    "c_en": "",
+    "c_en": "Muhammad (peace and blessings be upon him)",
     "w": [
       "أبو بكر الصديق",
       "عمر بن الخطاب",
       "علي بن أبي طالب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr As-Siddiq",
+      "Umar ibn al-Khattab",
+      "Ali ibn Abi Talib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو أول ما نزل من القرآن الكريم؟",
-    "q_en": "",
+    "q_en": "What was the first passage of the Quran to be revealed?",
     "c": "اقرأ باسم ربك الذي خلق",
-    "c_en": "",
+    "c_en": "'Read in the name of your Lord who created.'",
     "w": [
       "يا أيها المدثر",
       "يا أيها المزمل",
       "الفاتحة"
     ],
-    "w_en": [],
+    "w_en": [
+      "'O you who covers himself'",
+      "'O you who wraps himself'",
+      "Al-Fatihah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي شهر نزل الوحي على النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "In which month did the revelation begin to come to the Prophet?",
     "c": "رمضان",
-    "c_en": "",
+    "c_en": "Ramadan",
     "w": [
       "شعبان",
       "رجب",
       "محرم"
     ],
-    "w_en": [],
+    "w_en": [
+      "Sha'ban",
+      "Rajab",
+      "Muharram"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم كان عمر النبي صلى الله عليه وسلم عند البعثة؟",
-    "q_en": "",
+    "q_en": "How old was the Prophet when he received the first revelation?",
     "c": "40 سنة",
-    "c_en": "",
+    "c_en": "40 years old",
     "w": [
       "35 سنة",
       "45 سنة",
       "50 سنة"
     ],
-    "w_en": [],
+    "w_en": [
+      "35 years old",
+      "45 years old",
+      "50 years old"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو أول من آمن بالنبي صلى الله عليه وسلم من الأطفال؟",
-    "q_en": "",
+    "q_en": "Who was the first child to believe in the Prophet?",
     "c": "علي بن أبي طالب",
-    "c_en": "",
+    "c_en": "Ali ibn Abi Talib",
     "w": [
       "أسامة بن زيد",
       "الحسن بن علي",
       "عبد الله بن الزبير"
     ],
-    "w_en": [],
+    "w_en": [
+      "Usamah ibn Zayd",
+      "Al-Hasan ibn Ali",
+      "Abdullah ibn az-Zubayr"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي أول سورة نزلت كاملة؟",
-    "q_en": "",
+    "q_en": "Which was the first surah to be revealed in its entirety?",
     "c": "الفاتحة",
-    "c_en": "",
+    "c_en": "Al-Fatihah",
     "w": [
       "العلق",
       "المدثر",
       "البقرة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-'Alaq",
+      "Al-Muddaththir",
+      "Al-Baqarah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي أسلم على يد النبي صلى الله عليه وسلم بعد أن كان من أشد أعدائه؟",
-    "q_en": "",
+    "q_en": "Which Companion accepted Islam through the Prophet after having been one of his fiercest opponents?",
     "c": "عمر بن الخطاب",
-    "c_en": "",
+    "c_en": "Umar ibn al-Khattab",
     "w": [
       "خالد بن الوليد",
       "عمرو بن العاص",
       "أبو سفيان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Khalid ibn al-Walid",
+      "Amr ibn al-As",
+      "Abu Sufyan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي الغزوة التي سميت بغزوة العسرة؟",
-    "q_en": "",
+    "q_en": "Which battle was known as the Battle of Hardship?",
     "c": "تبوك",
-    "c_en": "",
+    "c_en": "Tabuk",
     "w": [
       "بدر",
       "أحد",
       "الخندق"
     ],
-    "w_en": [],
+    "w_en": [
+      "Badr",
+      "Uhud",
+      "The Trench"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي عام هجري كانت غزوة تبوك؟",
-    "q_en": "",
+    "q_en": "In which Hijri year did the Battle of Tabuk take place?",
     "c": "9 هـ",
-    "c_en": "",
+    "c_en": "9 AH",
     "w": [
       "8 هـ",
       "7 هـ",
       "10 هـ"
     ],
-    "w_en": [],
+    "w_en": [
+      "8 AH",
+      "7 AH",
+      "10 AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي آخر غزوة غزاها النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "What was the last military expedition led by the Prophet?",
     "c": "تبوك",
-    "c_en": "",
+    "c_en": "Tabuk",
     "w": [
       "حنين",
       "خيبر",
       "الطائف"
     ],
-    "w_en": [],
+    "w_en": [
+      "Hunayn",
+      "Khaybar",
+      "Ta'if"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد الغزوات التي قادها النبي صلى الله عليه وسلم بنفسه؟",
-    "q_en": "",
+    "q_en": "How many battles did the Prophet personally lead?",
     "c": "27 غزوة",
-    "c_en": "",
+    "c_en": "27 battles",
     "w": [
       "25 غزوة",
       "30 غزوة",
       "20 غزوة"
     ],
-    "w_en": [],
+    "w_en": [
+      "25 battles",
+      "30 battles",
+      "20 battles"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي غزوة قاتلت الملائكة مع المسلمين؟",
-    "q_en": "",
+    "q_en": "In which battle did the angels fight alongside the Muslims?",
     "c": "بدر",
-    "c_en": "",
+    "c_en": "Badr",
     "w": [
       "أحد",
       "الخندق",
       "خيبر"
     ],
-    "w_en": [],
+    "w_en": [
+      "Uhud",
+      "The Trench",
+      "Khaybar"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم كان عدد المسلمين في غزوة بدر؟",
-    "q_en": "",
+    "q_en": "How many Muslims took part in the Battle of Badr?",
     "c": "313",
-    "c_en": "",
+    "c_en": "313",
     "w": [
       "300",
       "350",
       "400"
     ],
-    "w_en": [],
+    "w_en": [
+      "300",
+      "350",
+      "400"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم كان عدد المشركين في غزوة بدر؟",
-    "q_en": "",
+    "q_en": "How many polytheists took part in the Battle of Badr?",
     "c": "1000",
-    "c_en": "",
+    "c_en": "1,000",
     "w": [
       "900",
       "1100",
       "1200"
     ],
-    "w_en": [],
+    "w_en": [
+      "900",
+      "1,100",
+      "1,200"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الذي قتل أبا جهل في غزوة بدر؟",
-    "q_en": "",
+    "q_en": "Who killed Abu Jahl at the Battle of Badr?",
     "c": "معاذ بن عمرو بن الجموح",
-    "c_en": "",
+    "c_en": "Mu'adh ibn Amr ibn al-Jamuh",
     "w": [
       "حمزة بن عبد المطلب",
       "علي بن أبي طالب",
       "الزبير بن العوام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Hamzah ibn Abd al-Muttalib",
+      "Ali ibn Abi Talib",
+      "Az-Zubayr ibn al-Awwam"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
