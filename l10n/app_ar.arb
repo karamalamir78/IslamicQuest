@@ -88,5 +88,14 @@
   "categoryPillars": "أركان الإسلام",
   "errorLoadingQuestions": "تعذر تحميل أسئلة هذه المرحلة. تحقق من توفر ملف الأسئلة ثم حاول مجدداً.",
   "retry": "إعادة المحاولة",
-  "backToHome": "العودة إلى الرئيسية"
+  "backToHome": "العودة إلى الرئيسية",
+  "shareApp": "مشاركة التطبيق",
+  "shareAppMessage": "جرّب تطبيق نور الإسلام وشارك الخير.",
+  "contactUs": "اتصل بنا",
+  "aboutApp": "حول التطبيق",
+  "rateApp": "أعجبني",
+  "buyMeCoffee": "اشتري لي قهوة",
+  "allRightsReserved": "جميع الحقوق محفوظة ©",
+  "developerCredit": "المطور: PointTech",
+  "actionUnavailable": "تعذر تنفيذ هذا الإجراء على الجهاز."
 }
