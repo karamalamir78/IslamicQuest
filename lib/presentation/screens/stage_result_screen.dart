@@ -148,7 +148,7 @@ class _StageResultScreenState extends State<StageResultScreen> {
                       ),
                     ),
                   ),
-                  const Spacer(),
+                  const SizedBox(height: 16),
                   ElevatedButton(
                     onPressed: () {
                       if (completedAll) {
