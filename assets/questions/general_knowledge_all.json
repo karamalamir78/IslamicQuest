@@ -5036,600 +5036,760 @@
   },
   {
     "q": "ما هو عام الحزن؟",
-    "q_en": "",
+    "q_en": "What was the Year of Sorrow?",
     "c": "الذي توفى فيه أبي طالب وخديجة",
-    "c_en": "",
+    "c_en": "The year in which Abu Talib and Khadijah passed away",
     "w": [
       "عام الهجرة",
       "عام الفتح",
       "عام الرمادة"
     ],
-    "w_en": [],
+    "w_en": [
+      "The year of the Hijrah",
+      "The year of the Conquest",
+      "The Year of Ashes"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من ثالث أبناء أدم وحواء؟",
-    "q_en": "",
+    "q_en": "Who was the third son of Adam and Eve?",
     "c": "شيت",
-    "c_en": "",
+    "c_en": "Seth (Shith)",
     "w": [
       "قابيل",
       "هابيل",
       "يافث"
     ],
-    "w_en": [],
+    "w_en": [
+      "Cain",
+      "Abel",
+      "Japheth"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هي المرأة التي أدعت النبوة من بني تميم؟",
-    "q_en": "",
+    "q_en": "Who was the woman from Banu Tamim who claimed prophethood?",
     "c": "سجاح",
-    "c_en": "",
+    "c_en": "Sajah",
     "w": [
       "الخنساء",
       "ليلى الأخيلية",
       "أم سلمة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Khansa",
+      "Layla al-Akhyaliyyah",
+      "Umm Salamah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من دل على تركيب الأفلاك وعلومها؟",
-    "q_en": "",
+    "q_en": "Who was the first to explain the structure of the celestial spheres and their sciences?",
     "c": "سيدنا ادريس عليه السلام",
-    "c_en": "",
+    "c_en": "Prophet Idris (Enoch), peace be upon him",
     "w": [
       "سيدنا نوح",
       "سيدنا إبراهيم",
       "سيدنا موسى"
     ],
-    "w_en": [],
+    "w_en": [
+      "Prophet Nuh (Noah)",
+      "Prophet Ibrahim (Abraham)",
+      "Prophet Musa (Moses)"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أول أحاديث صحيح البخاري وما أخرها؟",
-    "q_en": "",
+    "q_en": "What are the opening and closing hadiths of Sahih al-Bukhari?",
     "c": "أولها ( إنما الأعمال بالنيات ) أخرها ( كلمتان خفيفتان على اللسان ثقيلتان بالميزان )",
-    "c_en": "",
+    "c_en": "It begins with 'Actions are judged by intentions' and ends with 'Two words are light on the tongue and heavy on the scales.'",
     "w": [
       "أولها ( الحمد لله ) أخرها ( الصلاة )",
       "أولها ( العلم ) أخرها ( الجهاد )",
       "أولها ( الوحي ) أخرها ( التوحيد )"
     ],
-    "w_en": [],
+    "w_en": [
+      "It begins with 'All praise is due to Allah' and ends with 'The prayer'",
+      "It begins with 'Knowledge' and ends with 'Jihad'",
+      "It begins with 'Revelation' and ends with 'Monotheism'"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول مرضعة للرسول صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "Who was the first woman to nurse the Messenger of Allah?",
     "c": "ثويبة",
-    "c_en": "",
+    "c_en": "Thuwaybah",
     "w": [
       "حليمة السعدية",
       "آمنة",
       "سمية"
     ],
-    "w_en": [],
+    "w_en": [
+      "Halimah as-Sa'diyyah",
+      "Aminah",
+      "Sumayyah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أول مسجد بني في الإسلام بمآذنه؟",
-    "q_en": "",
+    "q_en": "What was the first mosque built in Islam with minarets?",
     "c": "الجامع الأموي",
-    "c_en": "",
+    "c_en": "The Umayyad Mosque",
     "w": [
       "المسجد النبوي",
       "مسجد قباء",
       "المسجد الحرام"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Prophet's Mosque",
+      "Quba Mosque",
+      "Al-Masjid al-Haram"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أول سورة نزلت بعد الهجرة؟",
-    "q_en": "",
+    "q_en": "Which was the first surah revealed after the Hijrah?",
     "c": "البقرة",
-    "c_en": "",
+    "c_en": "Al-Baqarah",
     "w": [
       "العلق",
       "المدثر",
       "النصر"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-'Alaq",
+      "Al-Muddaththir",
+      "An-Nasr"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من سن رحلتا الشتاء والصيف؟",
-    "q_en": "",
+    "q_en": "Who first established the winter and summer trade journeys?",
     "c": "هاشم بن عبد مناف",
-    "c_en": "",
+    "c_en": "Hashim ibn Abd Manaf",
     "w": [
       "قصي بن كلاب",
       "عبد المطلب",
       "أبو طالب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Qusayy ibn Kilab",
+      "Abd al-Muttalib",
+      "Abu Talib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من كسى الكعبة؟",
-    "q_en": "",
+    "q_en": "Who was the first to cover the Kaaba?",
     "c": "أسعد الحميري",
-    "c_en": "",
+    "c_en": "As'ad al-Himyari",
     "w": [
       "تبع ملك حمير",
       "قصي بن كلاب",
       "عبد المطلب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Tubba', the king of Himyar",
+      "Qusayy ibn Kilab",
+      "Abd al-Muttalib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من استشهد يوم بدر؟ ومن قتله؟",
-    "q_en": "",
+    "q_en": "Who was the first martyr at Badr, and who killed him?",
     "c": "مهجع مولى عمر بن الخطاب، قتله عامر بن الحضرمي",
-    "c_en": "",
+    "c_en": "Muhja', the freedman of Umar ibn al-Khattab; he was killed by Amir ibn al-Hadrami",
     "w": [
       "حمزة، قتله وحشي",
       "مصعب، قتله ابن قمئة",
       "عمار، قتله أبو جهل"
     ],
-    "w_en": [],
+    "w_en": [
+      "Hamzah, killed by Wahshi",
+      "Mus'ab, killed by Ibn Qami'ah",
+      "Ammar, killed by Abu Jahl"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من أفتى من الصحابة رضي الله عنهم؟",
-    "q_en": "",
+    "q_en": "Who was the first of the Companions to issue a legal opinion (fatwa)?",
     "c": "أبو بكر الصديق",
-    "c_en": "",
+    "c_en": "Abu Bakr As-Siddiq",
     "w": [
       "عمر بن الخطاب",
       "علي بن أبي طالب",
       "ابن مسعود"
     ],
-    "w_en": [],
+    "w_en": [
+      "Umar ibn al-Khattab",
+      "Ali ibn Abi Talib",
+      "Ibn Mas'ud"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من أذن في بلاد الروم؟",
-    "q_en": "",
+    "q_en": "Who was the first to call the adhan in the lands of the Romans?",
     "c": "عبد الله بن طيب",
-    "c_en": "",
+    "c_en": "Abdullah ibn Tayyib",
     "w": [
       "بلال بن رباح",
       "عبد الله بن زيد",
       "أبو محذورة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Bilal ibn Rabah",
+      "Abdullah ibn Zayd",
+      "Abu Mahdhurah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من قسم الميراث في الجاهلية للذكر مثل حظ الأنثيين؟",
-    "q_en": "",
+    "q_en": "Who was the first in pre-Islamic times to divide inheritance so that a male received the share of two females?",
     "c": "عامر بن جثم اليشكري",
-    "c_en": "",
+    "c_en": "Amir ibn Juthum al-Yashkuri",
     "w": [
       "قصي بن كلاب",
       "هاشم بن عبد مناف",
       "عبد المطلب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Qusayy ibn Kilab",
+      "Hashim ibn Abd Manaf",
+      "Abd al-Muttalib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما الاسم الذي يعرف به مسجد القبلتين بالمدينة المنورة؟",
-    "q_en": "",
+    "q_en": "What is another name for the Mosque of the Two Qiblahs in Madinah?",
     "c": "مسجد بني سلمه",
-    "c_en": "",
+    "c_en": "The Mosque of Banu Salimah",
     "w": [
       "مسجد بني زريق",
       "مسجد جواثا",
       "مسجد قباء"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Mosque of Banu Zurayq",
+      "Juwatha Mosque",
+      "Quba Mosque"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أصحاب الأيكة وأين كان سكنهم؟",
-    "q_en": "",
+    "q_en": "Who were the People of the Thicket, and where did they live?",
     "c": "هم قوم شعيب وكانوا يسكنون مدين",
-    "c_en": "",
+    "c_en": "The people of Prophet Shu'ayb; they lived in Midian",
     "w": [
       "قوم هود",
       "قوم صالح",
       "قوم لوط"
     ],
-    "w_en": [],
+    "w_en": [
+      "The people of Hud",
+      "The people of Salih",
+      "The people of Lut"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "قوم هود أين كان سكنهم؟",
-    "q_en": "",
+    "q_en": "Where did the people of Prophet Hud live?",
     "c": "بالأحقاف باليمن",
-    "c_en": "",
+    "c_en": "In Al-Ahqaf in Yemen",
     "w": [
       "بمدين",
       "بالحجر",
       "بسدوم"
     ],
-    "w_en": [],
+    "w_en": [
+      "In Midian",
+      "In Al-Hijr",
+      "In Sodom"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم كان عمر الرسول صلى الله عليه وسلم حين بعث للرسالة؟",
-    "q_en": "",
+    "q_en": "How old was the Messenger of Allah when he was commissioned as a prophet?",
     "c": "40 عاماً",
-    "c_en": "",
+    "c_en": "40 years old",
     "w": [
       "35 عاماً",
       "45 عاماً",
       "50 عاماً"
     ],
-    "w_en": [],
+    "w_en": [
+      "35 years old",
+      "45 years old",
+      "50 years old"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "متى طبع القرآن الكريم لأول مرة؟",
-    "q_en": "",
+    "q_en": "When was the Quran first printed?",
     "c": "عام 1113 في هامبورج بألمانيا",
-    "c_en": "",
+    "c_en": "In 1113 CE in Hamburg, Germany",
     "w": [
       "عام 1000 في مصر",
       "عام 1200 في تركيا",
       "عام 1300 في الهند"
     ],
-    "w_en": [],
+    "w_en": [
+      "In 1000 CE in Egypt",
+      "In 1200 CE in Turkey",
+      "In 1300 CE in India"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "متى كانت بيعة العقبة الأولى؟",
-    "q_en": "",
+    "q_en": "When did the First Pledge of Aqabah take place?",
     "c": "سنة 12 للبعثة",
-    "c_en": "",
+    "c_en": "In the twelfth year of the Prophethood",
     "w": [
       "سنة 10 للبعثة",
       "سنة 13 للبعثة",
       "سنة 11 للبعثة"
     ],
-    "w_en": [],
+    "w_en": [
+      "In the tenth year",
+      "In the thirteenth year",
+      "In the eleventh year"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أول ما يقضي بين الناس يوم القيامة؟",
-    "q_en": "",
+    "q_en": "What is the first matter to be judged among people on the Day of Resurrection?",
     "c": "الدماء",
-    "c_en": "",
+    "c_en": "Bloodshed (cases involving blood)",
     "w": [
       "الصلاة",
       "الزكاة",
       "الأموال"
     ],
-    "w_en": [],
+    "w_en": [
+      "Prayer",
+      "Zakah",
+      "Wealth"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ذكر في القرآن الكريم للريح اسم فما هو هذا الاسم؟",
-    "q_en": "",
+    "q_en": "The Quran mentions a name for the wind. What is it?",
     "c": "الذاريات",
-    "c_en": "",
+    "c_en": "Adh-Dhariyat (The Scattering Winds)",
     "w": [
       "المرسلات",
       "النازعات",
       "الصافات"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Mursalat (Those Sent Forth)",
+      "An-Nazi'at (Those Who Pull Out)",
+      "As-Saffat (Those Ranged in Rows)"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو حواري الرسول صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "Who was the close disciple (hawari) of the Messenger of Allah?",
     "c": "الزبير بن العوام",
-    "c_en": "",
+    "c_en": "Az-Zubayr ibn al-Awwam",
     "w": [
       "أبو بكر الصديق",
       "عمر بن الخطاب",
       "عثمان بن عفان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr As-Siddiq",
+      "Umar ibn al-Khattab",
+      "Uthman ibn Affan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي صاحب الرسول عند خروجه إلى الطائف؟",
-    "q_en": "",
+    "q_en": "Which Companion accompanied the Messenger of Allah when he traveled to Ta'if?",
     "c": "زيد بن الحارثة",
-    "c_en": "",
+    "c_en": "Zayd ibn Harithah",
     "w": [
       "أبو بكر الصديق",
       "علي بن أبي طالب",
       "عمر بن الخطاب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr As-Siddiq",
+      "Ali ibn Abi Talib",
+      "Umar ibn al-Khattab"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أسماء ملائكة العذاب التي ذكرت في سورة العلق؟",
-    "q_en": "",
+    "q_en": "What is the name of the angels of punishment mentioned in Surah Al-'Alaq?",
     "c": "الزبانية",
-    "c_en": "",
+    "c_en": "Az-Zabaniyah",
     "w": [
       "خزنة جهنم",
       "مالك",
       "رضوان"
     ],
-    "w_en": [],
+    "w_en": [
+      "The keepers of Hell",
+      "Malik",
+      "Ridwan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من اسلم من الموالي؟",
-    "q_en": "",
+    "q_en": "Who was the first of the freedmen (mawali) to embrace Islam?",
     "c": "زيد بن الحارثة",
-    "c_en": "",
+    "c_en": "Zayd ibn Harithah",
     "w": [
       "بلال بن رباح",
       "سلمان الفارسي",
       "صهيب الرومي"
     ],
-    "w_en": [],
+    "w_en": [
+      "Bilal ibn Rabah",
+      "Salman al-Farisi",
+      "Suhayb ar-Rumi"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "بما ذا كان يلقب على بن الحسين بن على بن أبي طالب؟",
-    "q_en": "",
+    "q_en": "What was Ali ibn al-Husayn ibn Ali ibn Abi Talib known as?",
     "c": "زين العابدين",
-    "c_en": "",
+    "c_en": "Zayn al-Abidin",
     "w": [
       "المرتضى",
       "ذو النورين",
       "الفاروق"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Murtada",
+      "Dhu an-Nurayn",
+      "Al-Faruq"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أشر الناس عند الله منزلة يوم القيامة؟",
-    "q_en": "",
+    "q_en": "Who will have the worst standing before Allah on the Day of Resurrection?",
     "c": "رجل يفضي إلى امرأته وتفضي اليه ثم ينشر سرها",
-    "c_en": "",
+    "c_en": "A man who shares intimate secrets with his wife and then spreads her secrets",
     "w": [
       "الكذاب",
       "الظالم",
       "القاتل"
     ],
-    "w_en": [],
+    "w_en": [
+      "A liar",
+      "An oppressor",
+      "A murderer"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي أشار بحفر الخندق؟",
-    "q_en": "",
+    "q_en": "Which Companion suggested digging the trench?",
     "c": "سلمان الفارسي",
-    "c_en": "",
+    "c_en": "Salman al-Farisi",
     "w": [
       "أبو بكر الصديق",
       "عمر بن الخطاب",
       "علي بن أبي طالب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr As-Siddiq",
+      "Umar ibn al-Khattab",
+      "Ali ibn Abi Talib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي اهتز لموته عرش الرحمن؟",
-    "q_en": "",
+    "q_en": "Which Companion's death caused the Throne of the Most Merciful to shake?",
     "c": "سعد بن معاذ",
-    "c_en": "",
+    "c_en": "Sa'd ibn Mu'adh",
     "w": [
       "سعد بن عبادة",
       "أسيد بن حضير",
       "عبادة بن الصامت"
     ],
-    "w_en": [],
+    "w_en": [
+      "Sa'd ibn Ubadah",
+      "Usayd ibn Hudayr",
+      "Ubadah ibn as-Samit"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو أول من رمى سهم في سبيل الله والملقب بذي العمامة؟",
-    "q_en": "",
+    "q_en": "Who was the first to shoot an arrow in the cause of Allah and was known as 'the man of the turban'?",
     "c": "سعد بن أبي وقاص",
-    "c_en": "",
+    "c_en": "Sa'd ibn Abi Waqqas",
     "w": [
       "طلحة بن عبيد الله",
       "الزبير بن العوام",
       "عبد الرحمن بن عوف"
     ],
-    "w_en": [],
+    "w_en": [
+      "Talhah ibn Ubaydullah",
+      "Az-Zubayr ibn al-Awwam",
+      "Abd ar-Rahman ibn Awf"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما عدد المصاحف التي كتبت في عهد عثمان بن عفان رضي الله عنه؟",
-    "q_en": "",
+    "q_en": "How many copies of the Quran were prepared during the caliphate of Uthman ibn Affan?",
     "c": "سبع",
-    "c_en": "",
+    "c_en": "Seven",
     "w": [
       "خمس",
       "ست",
       "ثمان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Five",
+      "Six",
+      "Eight"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "الصحراء الذي أقام فيها موسي مع قومه بعد أن نجاهم الله من فرعون؟",
-    "q_en": "",
+    "q_en": "In which desert did Musa (Moses) and his people remain after Allah saved them from Pharaoh?",
     "c": "سيناء",
-    "c_en": "",
+    "c_en": "Sinai",
     "w": [
       "التيه",
       "عرفات",
       "الأحقاف"
     ],
-    "w_en": [],
+    "w_en": [
+      "The wilderness of wandering",
+      "Arafat",
+      "Al-Ahqaf"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هي زوجة إبراهيم وأم إسحاق عليهما السلام؟",
-    "q_en": "",
+    "q_en": "Who was Ibrahim's wife and the mother of Ishaq (Isaac), peace be upon them?",
     "c": "سارة",
-    "c_en": "",
+    "c_en": "Sarah",
     "w": [
       "هاجر",
       "حنة",
       "رحيل"
     ],
-    "w_en": [],
+    "w_en": [
+      "Hajar (Hagar)",
+      "Hannah",
+      "Rahil"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "صحابي جليل لقب الباحث عن الحقيقة فمن هو؟",
-    "q_en": "",
+    "q_en": "Which eminent Companion was known as 'the seeker of truth'?",
     "c": "سلمان الفارسي",
-    "c_en": "",
+    "c_en": "Salman al-Farisi",
     "w": [
       "أبو ذر الغفاري",
       "بلال بن رباح",
       "صهيب الرومي"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Dharr al-Ghifari",
+      "Bilal ibn Rabah",
+      "Suhayb ar-Rumi"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "إلي أين كانت رحلة الصيف لأهل مكة؟",
-    "q_en": "",
+    "q_en": "Where did the people of Makkah travel during the summer?",
     "c": "الشام",
-    "c_en": "",
+    "c_en": "The Levant",
     "w": [
       "اليمن",
       "الحبشة",
       "الطائف"
     ],
-    "w_en": [],
+    "w_en": [
+      "Yemen",
+      "Abyssinia",
+      "Ta'if"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "إلى أين كانت رحلة الشتاء لأهل مكة؟",
-    "q_en": "",
+    "q_en": "Where did the people of Makkah travel during the winter?",
     "c": "اليمن",
-    "c_en": "",
+    "c_en": "Yemen",
     "w": [
       "الشام",
       "الحبشة",
       "الطائف"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Levant",
+      "Abyssinia",
+      "Ta'if"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "بما ذا لقب حسان بن ثابت الأنصاري رضي الله عنه؟",
-    "q_en": "",
+    "q_en": "What title was given to Hassan ibn Thabit al-Ansari?",
     "c": "شاعر الرسول",
-    "c_en": "",
+    "c_en": "The Poet of the Messenger of Allah",
     "w": [
       "خطيب الرسول",
       "كاتب الرسول",
       "حارس الرسول"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Orator of the Messenger",
+      "The Scribe of the Messenger",
+      "The Guardian of the Messenger"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ماهو الاسم الحقيقي لابن قيم الجوزية رحمة الله؟",
-    "q_en": "",
+    "q_en": "What was the full name of Ibn Qayyim al-Jawziyyah?",
     "c": "شمس الدين محمد بن أبي بكر",
-    "c_en": "",
+    "c_en": "Shams ad-Din Muhammad ibn Abi Bakr",
     "w": [
       "ابن تيمية",
       "ابن كثير",
       "الذهبي"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ibn Taymiyyah",
+      "Ibn Kathir",
+      "Adh-Dhahabi"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "بماذا لقب الإمام العلامة أحمد بن تيميه؟",
-    "q_en": "",
+    "q_en": "What title was given to the eminent scholar Ahmad ibn Taymiyyah?",
     "c": "شيخ الإسلام",
-    "c_en": "",
+    "c_en": "Shaykh al-Islam",
     "w": [
       "ابن تيمية",
       "تقى الدين",
       "الحافظ"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ibn Taymiyyah",
+      "Taqi ad-Din",
+      "Al-Hafiz"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
