@@ -1,525 +1,665 @@
 [
   {
     "q": "كم عدد سور القرآن الكريم؟",
-    "q_en": "",
+    "q_en": "How many surahs are there in the Quran?",
     "c": "114",
-    "c_en": "",
+    "c_en": "114",
     "w": [
       "113",
       "115",
       "116"
     ],
-    "w_en": [],
+    "w_en": [
+      "113",
+      "115",
+      "116"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي أطول سورة في القرآن الكريم؟",
-    "q_en": "",
+    "q_en": "Which is the longest surah in the Quran?",
     "c": "البقرة",
-    "c_en": "",
+    "c_en": "Al-Baqarah",
     "w": [
       "آل عمران",
       "النساء",
       "المائدة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ali 'Imran",
+      "An-Nisa",
+      "Al-Ma'idah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي عام هجري وقعت غزوة بدر الكبرى؟",
-    "q_en": "",
+    "q_en": "In which Hijri year did the Battle of Badr take place?",
     "c": "2 هـ",
-    "c_en": "",
+    "c_en": "2 AH",
     "w": [
       "3 هـ",
       "4 هـ",
       "5 هـ"
     ],
-    "w_en": [],
+    "w_en": [
+      "3 AH",
+      "4 AH",
+      "5 AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو أول الأنبياء؟",
-    "q_en": "",
+    "q_en": "Who was the first prophet?",
     "c": "آدم عليه السلام",
-    "c_en": "",
+    "c_en": "Adam (peace be upon him)",
     "w": [
       "نوح عليه السلام",
       "إبراهيم عليه السلام",
       "موسى عليه السلام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Nuh (peace be upon him)",
+      "Ibrahim (peace be upon him)",
+      "Musa (peace be upon him)"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد أركان الإسلام؟",
-    "q_en": "",
+    "q_en": "How many pillars of Islam are there?",
     "c": "5",
-    "c_en": "",
+    "c_en": "5",
     "w": [
       "4",
       "6",
       "3"
     ],
-    "w_en": [],
+    "w_en": [
+      "4",
+      "6",
+      "3"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو خاتم الأنبياء والمرسلين؟",
-    "q_en": "",
+    "q_en": "Who is the final Prophet and Messenger?",
     "c": "محمد صلى الله عليه وسلم",
-    "c_en": "",
+    "c_en": "Muhammad (peace and blessings be upon him)",
     "w": [
       "عيسى عليه السلام",
       "موسى عليه السلام",
       "إبراهيم عليه السلام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Isa (peace be upon him)",
+      "Musa (peace be upon him)",
+      "Ibrahim (peace be upon him)"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو أول شهر في السنة الهجرية؟",
-    "q_en": "",
+    "q_en": "What is the first month of the Hijri calendar?",
     "c": "محرم",
-    "c_en": "",
+    "c_en": "Muharram",
     "w": [
       "صفر",
       "ربيع الأول",
       "رمضان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Safar",
+      "Rabi' al-Awwal",
+      "Ramadan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هي أول زوجات النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "Who was the first wife of Prophet Muhammad (peace and blessings be upon him)?",
     "c": "خديجة بنت خويلد",
-    "c_en": "",
+    "c_en": "Khadijah bint Khuwaylid",
     "w": [
       "عائشة بنت أبي بكر",
       "حفصة بنت عمر",
       "أم سلمة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Aishah bint Abi Bakr",
+      "Hafsah bint Umar",
+      "Umm Salamah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي ليلة نزل القرآن الكريم؟",
-    "q_en": "",
+    "q_en": "On which night was the Quran revealed?",
     "c": "ليلة القدر",
-    "c_en": "",
+    "c_en": "Laylat al-Qadr (the Night of Decree)",
     "w": [
       "ليلة الإسراء",
       "ليلة النصف من شعبان",
       "ليلة عرفة"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Night of Isra",
+      "The middle night of Sha'ban",
+      "The Day of Arafah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الملقب بـ 'الصديق'؟",
-    "q_en": "",
+    "q_en": "Which Companion was given the title 'As-Siddiq' (the Truthful)?",
     "c": "أبو بكر الصديق",
-    "c_en": "",
+    "c_en": "Abu Bakr As-Siddiq",
     "w": [
       "عمر بن الخطاب",
       "عثمان بن عفان",
       "علي بن أبي طالب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Umar ibn al-Khattab",
+      "Uthman ibn Affan",
+      "Ali ibn Abi Talib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي أول سورة نزلت في مكة؟",
-    "q_en": "",
+    "q_en": "Which surah was first revealed in Makkah?",
     "c": "العلق",
-    "c_en": "",
+    "c_en": "Al-'Alaq",
     "w": [
       "الفاتحة",
       "البقرة",
       "الناس"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Fatihah",
+      "Al-Baqarah",
+      "An-Nas"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد الأنبياء المذكورين في القرآن الكريم؟",
-    "q_en": "",
+    "q_en": "How many prophets are mentioned by name in the Quran?",
     "c": "25",
-    "c_en": "",
+    "c_en": "25",
     "w": [
       "24",
       "26",
       "27"
     ],
-    "w_en": [],
+    "w_en": [
+      "24",
+      "26",
+      "27"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو النبي الذي ابتلعه الحوت؟",
-    "q_en": "",
+    "q_en": "Which prophet was swallowed by a great fish?",
     "c": "يونس عليه السلام",
-    "c_en": "",
+    "c_en": "Yunus (peace be upon him)",
     "w": [
       "موسى عليه السلام",
       "عيسى عليه السلام",
       "أيوب عليه السلام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Musa (peace be upon him)",
+      "Isa (peace be upon him)",
+      "Ayyub (peace be upon him)"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي تعدل ثلث القرآن؟",
-    "q_en": "",
+    "q_en": "Which surah is described as equivalent to one-third of the Quran?",
     "c": "الإخلاص",
-    "c_en": "",
+    "c_en": "Al-Ikhlas",
     "w": [
       "الفاتحة",
       "الكوثر",
       "الناس"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Fatihah",
+      "Al-Kawthar",
+      "An-Nas"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو أول خليفة في الإسلام؟",
-    "q_en": "",
+    "q_en": "Who was the first Caliph in Islam?",
     "c": "أبو بكر الصديق",
-    "c_en": "",
+    "c_en": "Abu Bakr As-Siddiq",
     "w": [
       "عمر بن الخطاب",
       "عثمان بن عفان",
       "علي بن أبي طالب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Umar ibn al-Khattab",
+      "Uthman ibn Affan",
+      "Ali ibn Abi Talib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي سنة هجرية توفي النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "In which Hijri year did Prophet Muhammad (peace and blessings be upon him) pass away?",
     "c": "11 هـ",
-    "c_en": "",
+    "c_en": "11 AH",
     "w": [
       "10 هـ",
       "12 هـ",
       "13 هـ"
     ],
-    "w_en": [],
+    "w_en": [
+      "10 AH",
+      "12 AH",
+      "13 AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو الكتاب الذي أنزل على موسى عليه السلام؟",
-    "q_en": "",
+    "q_en": "Which scripture was revealed to Musa (Moses), peace be upon him?",
     "c": "التوراة",
-    "c_en": "",
+    "c_en": "The Torah",
     "w": [
       "الإنجيل",
       "الزبور",
       "القرآن"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Gospel",
+      "The Psalms",
+      "The Quran"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هي الملكة التي ورد ذكرها في القرآن الكريم؟",
-    "q_en": "",
+    "q_en": "Which queen is mentioned in the Quran?",
     "c": "ملكة سبأ",
-    "c_en": "",
+    "c_en": "The Queen of Sheba",
     "w": [
       "ملكة مصر",
       "ملكة بابل",
       "ملكة الروم"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Queen of Egypt",
+      "The Queen of Babylon",
+      "The Queen of the Romans"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد الصلوات المفروضة في اليوم والليلة؟",
-    "q_en": "",
+    "q_en": "How many obligatory prayers are there each day and night?",
     "c": "5",
-    "c_en": "",
+    "c_en": "5",
     "w": [
       "4",
       "6",
       "3"
     ],
-    "w_en": [],
+    "w_en": [
+      "4",
+      "6",
+      "3"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو أول مسجد بني في الإسلام؟",
-    "q_en": "",
+    "q_en": "What was the first mosque built in Islam?",
     "c": "مسجد قباء",
-    "c_en": "",
+    "c_en": "Quba Mosque",
     "w": [
       "المسجد النبوي",
       "المسجد الحرام",
       "المسجد الأقصى"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Prophet's Mosque",
+      "Al-Masjid al-Haram",
+      "Al-Aqsa Mosque"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي لقب بـ 'الفاروق'؟",
-    "q_en": "",
+    "q_en": "Which Companion was given the title 'Al-Faruq' (the Criterion)?",
     "c": "عمر بن الخطاب",
-    "c_en": "",
+    "c_en": "Umar ibn al-Khattab",
     "w": [
       "أبو بكر الصديق",
       "عثمان بن عفان",
       "علي بن أبي طالب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr As-Siddiq",
+      "Uthman ibn Affan",
+      "Ali ibn Abi Talib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي تبدأ بـ 'الحمد لله'؟",
-    "q_en": "",
+    "q_en": "Which surah begins with the words 'All praise is due to Allah'?",
     "c": "الفاتحة",
-    "c_en": "",
+    "c_en": "Al-Fatihah",
     "w": [
       "البقرة",
       "آل عمران",
       "النساء"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Baqarah",
+      "Ali 'Imran",
+      "An-Nisa"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو النبي الذي كلمه الله مباشرة؟",
-    "q_en": "",
+    "q_en": "Which prophet did Allah speak to directly?",
     "c": "موسى عليه السلام",
-    "c_en": "",
+    "c_en": "Musa (Moses), peace be upon him",
     "w": [
       "محمد صلى الله عليه وسلم",
       "عيسى عليه السلام",
       "إبراهيم عليه السلام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Muhammad (peace and blessings be upon him)",
+      "Isa (Jesus), peace be upon him",
+      "Ibrahim (Abraham), peace be upon him"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد أيام شهر رمضان؟",
-    "q_en": "",
+    "q_en": "How many days are there in the month of Ramadan?",
     "c": "29 أو 30 يومًا",
-    "c_en": "",
+    "c_en": "29 or 30 days",
     "w": [
       "28 يومًا",
       "31 يومًا",
       "27 يومًا"
     ],
-    "w_en": [],
+    "w_en": [
+      "28 days",
+      "31 days",
+      "27 days"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو اسم أم النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "What was the name of Prophet Muhammad's mother?",
     "c": "آمنة بنت وهب",
-    "c_en": "",
+    "c_en": "Aminah bint Wahb",
     "w": [
       "خديجة بنت خويلد",
       "فاطمة بنت أسد",
       "حليمة السعدية"
     ],
-    "w_en": [],
+    "w_en": [
+      "Khadijah bint Khuwaylid",
+      "Fatimah bint Asad",
+      "Halimah As-Sa'diyyah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي كان مؤذن الرسول صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "Which Companion served as the Prophet's muezzin (caller to prayer)?",
     "c": "بلال بن رباح",
-    "c_en": "",
+    "c_en": "Bilal ibn Rabah",
     "w": [
       "زيد بن ثابت",
       "مصعب بن عمير",
       "سعد بن أبي وقاص"
     ],
-    "w_en": [],
+    "w_en": [
+      "Zayd ibn Thabit",
+      "Mus'ab ibn Umayr",
+      "Sa'd ibn Abi Waqqas"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي يطلق عليها 'قلب القرآن'؟",
-    "q_en": "",
+    "q_en": "Which surah is commonly known as 'the Heart of the Quran'?",
     "c": "يس",
-    "c_en": "",
+    "c_en": "Ya-Sin",
     "w": [
       "الرحمن",
       "الواقعة",
       "الملك"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ar-Rahman",
+      "Al-Waqi'ah",
+      "Al-Mulk"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي غزوة استشهد حمزة بن عبد المطلب؟",
-    "q_en": "",
+    "q_en": "In which battle was Hamzah ibn Abd al-Muttalib martyred?",
     "c": "غزوة أحد",
-    "c_en": "",
+    "c_en": "The Battle of Uhud",
     "w": [
       "غزوة بدر",
       "غزوة الخندق",
       "غزوة خيبر"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Battle of Badr",
+      "The Battle of the Trench",
+      "The Battle of Khaybar"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد الخلفاء الراشدين؟",
-    "q_en": "",
+    "q_en": "How many Rightly Guided Caliphs were there?",
     "c": "4",
-    "c_en": "",
+    "c_en": "4",
     "w": [
       "3",
       "5",
       "6"
     ],
-    "w_en": [],
+    "w_en": [
+      "3",
+      "5",
+      "6"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو أول ما نزل من الوحي على النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "What were the first words revealed to the Prophet?",
     "c": "اقرأ باسم ربك الذي خلق",
-    "c_en": "",
+    "c_en": "'Read in the name of your Lord who created.'",
     "w": [
       "يا أيها المدثر",
       "يا أيها المزمل",
       "الحمد لله رب العالمين"
     ],
-    "w_en": [],
+    "w_en": [
+      "'O you who covers himself'",
+      "'O you who wraps himself'",
+      "'All praise is due to Allah, Lord of the worlds.'"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو النبي الذي بنى الكعبة مع ابنه إسماعيل؟",
-    "q_en": "",
+    "q_en": "Which prophet built the Kaaba with his son Isma'il (Ishmael)?",
     "c": "إبراهيم عليه السلام",
-    "c_en": "",
+    "c_en": "Ibrahim (Abraham), peace be upon him",
     "w": [
       "نوح عليه السلام",
       "موسى عليه السلام",
       "داود عليه السلام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Nuh (Noah), peace be upon him",
+      "Musa (Moses), peace be upon him",
+      "Dawud (David), peace be upon him"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي ورد فيها ذكر 'أصحاب الفيل'؟",
-    "q_en": "",
+    "q_en": "Which surah mentions the People of the Elephant?",
     "c": "الفيل",
-    "c_en": "",
+    "c_en": "Al-Fil",
     "w": [
       "قريش",
       "الماعون",
       "الكوثر"
     ],
-    "w_en": [],
+    "w_en": [
+      "Quraysh",
+      "Al-Ma'un",
+      "Al-Kawthar"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هي أول شهيدة في الإسلام؟",
-    "q_en": "",
+    "q_en": "Who was the first martyr in Islam?",
     "c": "سمية بنت خياط",
-    "c_en": "",
+    "c_en": "Sumayyah bint Khayyat",
     "w": [
       "خديجة بنت خويلد",
       "فاطمة الزهراء",
       "عائشة بنت أبي بكر"
     ],
-    "w_en": [],
+    "w_en": [
+      "Khadijah bint Khuwaylid",
+      "Fatimah az-Zahra",
+      "Aishah bint Abi Bakr"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو الشهر الذي فرض فيه الصيام؟",
-    "q_en": "",
+    "q_en": "In which month was fasting made obligatory?",
     "c": "رمضان",
-    "c_en": "",
+    "c_en": "Ramadan",
     "w": [
       "شعبان",
       "رجب",
       "محرم"
     ],
-    "w_en": [],
+    "w_en": [
+      "Sha'ban",
+      "Rajab",
+      "Muharram"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي جمع القرآن في عهد أبي بكر؟",
-    "q_en": "",
+    "q_en": "Which Companion compiled the Quran during the caliphate of Abu Bakr?",
     "c": "زيد بن ثابت",
-    "c_en": "",
+    "c_en": "Zayd ibn Thabit",
     "w": [
       "أبي بن كعب",
       "عبد الله بن مسعود",
       "معاذ بن جبل"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ubayy ibn Ka'b",
+      "Abdullah ibn Mas'ud",
+      "Mu'adh ibn Jabal"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
