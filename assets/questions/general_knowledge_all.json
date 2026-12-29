@@ -666,525 +666,665 @@
   },
   {
     "q": "ما هي القبلة الأولى للمسلمين؟",
-    "q_en": "",
+    "q_en": "What was the first qiblah (direction of prayer) for Muslims?",
     "c": "المسجد الأقصى",
-    "c_en": "",
+    "c_en": "Al-Aqsa Mosque",
     "w": [
       "المسجد الحرام",
       "المسجد النبوي",
       "مسجد قباء"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Masjid al-Haram",
+      "The Prophet's Mosque",
+      "Quba Mosque"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو النبي الذي أُلقي في النار ولم تحرقه؟",
-    "q_en": "",
+    "q_en": "Which prophet was thrown into a fire that did not burn him?",
     "c": "إبراهيم عليه السلام",
-    "c_en": "",
+    "c_en": "Ibrahim (Abraham), peace be upon him",
     "w": [
       "موسى عليه السلام",
       "عيسى عليه السلام",
       "يونس عليه السلام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Musa (Moses), peace be upon him",
+      "Isa (Jesus), peace be upon him",
+      "Yunus (Jonah), peace be upon him"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد ركعات صلاة المغرب؟",
-    "q_en": "",
+    "q_en": "How many rak'ahs are there in the Maghrib prayer?",
     "c": "3",
-    "c_en": "",
+    "c_en": "3",
     "w": [
       "2",
       "4",
       "5"
     ],
-    "w_en": [],
+    "w_en": [
+      "2",
+      "4",
+      "5"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو اسم الجبل الذي نزل فيه الوحي على النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "What is the name of the mountain where the Prophet received the first revelation?",
     "c": "جبل النور (حراء)",
-    "c_en": "",
+    "c_en": "Jabal al-Nour (Mount Hira)",
     "w": [
       "جبل أحد",
       "جبل ثور",
       "جبل أبي قبيس"
     ],
-    "w_en": [],
+    "w_en": [
+      "Mount Uhud",
+      "Mount Thawr",
+      "Mount Abu Qubays"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي لقب بـ 'سيف الله المسلول'؟",
-    "q_en": "",
+    "q_en": "Which Companion was known as 'The Drawn Sword of Allah'?",
     "c": "خالد بن الوليد",
-    "c_en": "",
+    "c_en": "Khalid ibn al-Walid",
     "w": [
       "سعد بن أبي وقاص",
       "أبو عبيدة بن الجراح",
       "عمرو بن العاص"
     ],
-    "w_en": [],
+    "w_en": [
+      "Sa'd ibn Abi Waqqas",
+      "Abu Ubaydah ibn al-Jarrah",
+      "Amr ibn al-As"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي تبدأ بـ 'تبارك'؟",
-    "q_en": "",
+    "q_en": "Which surah begins with the word 'Tabarak'?",
     "c": "الملك",
-    "c_en": "",
+    "c_en": "Al-Mulk",
     "w": [
       "الفرقان",
       "المؤمنون",
       "السجدة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Furqan",
+      "Al-Mu'minun",
+      "As-Sajdah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي عام هجري فُتحت مكة؟",
-    "q_en": "",
+    "q_en": "In which Hijri year was Makkah conquered?",
     "c": "8 هـ",
-    "c_en": "",
+    "c_en": "8 AH",
     "w": [
       "7 هـ",
       "9 هـ",
       "10 هـ"
     ],
-    "w_en": [],
+    "w_en": [
+      "7 AH",
+      "9 AH",
+      "10 AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو النبي الذي كان أبوه آزر؟",
-    "q_en": "",
+    "q_en": "Which prophet's father is named Azar in the Quran?",
     "c": "إبراهيم عليه السلام",
-    "c_en": "",
+    "c_en": "Ibrahim (Abraham), peace be upon him",
     "w": [
       "نوح عليه السلام",
       "موسى عليه السلام",
       "لوط عليه السلام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Nuh (Noah), peace be upon him",
+      "Musa (Moses), peace be upon him",
+      "Lut (Lot), peace be upon him"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد ركعات صلاة الفجر؟",
-    "q_en": "",
+    "q_en": "How many rak'ahs are there in the Fajr prayer?",
     "c": "2",
-    "c_en": "",
+    "c_en": "2",
     "w": [
       "3",
       "4",
       "1"
     ],
-    "w_en": [],
+    "w_en": [
+      "3",
+      "4",
+      "1"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو اللقب الذي أُطلق على عثمان بن عفان؟",
-    "q_en": "",
+    "q_en": "What title was given to Uthman ibn Affan?",
     "c": "ذو النورين",
-    "c_en": "",
+    "c_en": "Dhu al-Nurayn (The Possessor of Two Lights)",
     "w": [
       "الفاروق",
       "الصديق",
       "المرتضى"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Faruq",
+      "As-Siddiq",
+      "Al-Murtada"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي ورد فيها ذكر 'مريم'؟",
-    "q_en": "",
+    "q_en": "Which surah bears the name 'Maryam'?",
     "c": "مريم",
-    "c_en": "",
+    "c_en": "Maryam",
     "w": [
       "آل عمران",
       "النساء",
       "الأنبياء"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ali 'Imran",
+      "An-Nisa",
+      "Al-Anbiya"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي كان أول من أسلم من الصبيان؟",
-    "q_en": "",
+    "q_en": "Who was the first boy to accept Islam?",
     "c": "علي بن أبي طالب",
-    "c_en": "",
+    "c_en": "Ali ibn Abi Talib",
     "w": [
       "زيد بن حارثة",
       "عبد الله بن مسعود",
       "أسامة بن زيد"
     ],
-    "w_en": [],
+    "w_en": [
+      "Zayd ibn Harithah",
+      "Abdullah ibn Mas'ud",
+      "Usamah ibn Zayd"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو اسم الناقة التي كانت معجزة للنبي صالح؟",
-    "q_en": "",
+    "q_en": "What was the name given to the she-camel that was a sign from Allah for Prophet Salih?",
     "c": "ناقة الله",
-    "c_en": "",
+    "c_en": "The She-Camel of Allah",
     "w": [
       "ناقة القصواء",
       "ناقة البيداء",
       "ناقة العضباء"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Qaswa",
+      "Al-Bayda",
+      "Al-Adba"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد ركعات صلاة العشاء؟",
-    "q_en": "",
+    "q_en": "How many rak'ahs are there in the Isha prayer?",
     "c": "4",
-    "c_en": "",
+    "c_en": "4",
     "w": [
       "3",
       "2",
       "5"
     ],
-    "w_en": [],
+    "w_en": [
+      "3",
+      "2",
+      "5"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو النبي الذي كان يُحيي الموتى بإذن الله؟",
-    "q_en": "",
+    "q_en": "Which prophet, by Allah's permission, brought the dead back to life?",
     "c": "عيسى عليه السلام",
-    "c_en": "",
+    "c_en": "Isa (Jesus), peace be upon him",
     "w": [
       "موسى عليه السلام",
       "إبراهيم عليه السلام",
       "داود عليه السلام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Musa (Moses), peace be upon him",
+      "Ibrahim (Abraham), peace be upon him",
+      "Dawud (David), peace be upon him"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أول ما نزل من التوراة؟",
-    "q_en": "",
+    "q_en": "What was the first thing revealed in the Torah?",
     "c": "بسم الله الرحمن الرحيم",
-    "c_en": "",
+    "c_en": "'In the name of Allah, the Most Compassionate, the Most Merciful.'",
     "w": [
       "الحمد لله",
       "لا إله إلا الله",
       "اقرأ"
     ],
-    "w_en": [],
+    "w_en": [
+      "'All praise is due to Allah'",
+      "'There is no god but Allah'",
+      "'Read'"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أول هدية أهديت إلى الرسول صلى الله عليه وسلم بالمدينة؟",
-    "q_en": "",
+    "q_en": "What was the first gift presented to the Messenger of Allah in Madinah?",
     "c": "قصعة خبزاً وسمناً ولبناً",
-    "c_en": "",
+    "c_en": "A bowl containing bread, clarified butter, and milk",
     "w": [
       "سيفاً",
       "فرساً",
       "كتاباً"
     ],
-    "w_en": [],
+    "w_en": [
+      "A sword",
+      "A horse",
+      "A book"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من قُتل من المشركين في غزوة بدر الكبرى؟",
-    "q_en": "",
+    "q_en": "Who was the first polytheist killed in the Battle of Badr?",
     "c": "الأسود بن عبد الأسد المخزومي",
-    "c_en": "",
+    "c_en": "Al-Aswad ibn Abd al-Asad al-Makhzumi",
     "w": [
       "أبو جهل",
       "عتبة بن ربيعة",
       "أمية بن خلف"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Jahl",
+      "Utbah ibn Rabi'ah",
+      "Umayyah ibn Khalaf"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هي أول امرأة بكر هاجرت؟",
-    "q_en": "",
+    "q_en": "Who was the first unmarried woman to migrate?",
     "c": "أم كلثوم بنت عقبة بن أبي معيط",
-    "c_en": "",
+    "c_en": "Umm Kulthum bint Uqbah ibn Abi Mu'ayt",
     "w": [
       "خديجة بنت خويلد",
       "فاطمة الزهراء",
       "أسماء بنت أبي بكر"
     ],
-    "w_en": [],
+    "w_en": [
+      "Khadijah bint Khuwaylid",
+      "Fatimah az-Zahra",
+      "Asma bint Abi Bakr"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من صام؟",
-    "q_en": "",
+    "q_en": "Who was the first to fast?",
     "c": "آدم عليه السلام",
-    "c_en": "",
+    "c_en": "Adam, peace be upon him",
     "w": [
       "نوح عليه السلام",
       "إبراهيم عليه السلام",
       "محمد صلى الله عليه وسلم"
     ],
-    "w_en": [],
+    "w_en": [
+      "Nuh (Noah), peace be upon him",
+      "Ibrahim (Abraham), peace be upon him",
+      "Muhammad (peace and blessings be upon him)"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أول ما تكلم به رسول الله صلى الله عليه وسلم حين قدم المدينة؟",
-    "q_en": "",
+    "q_en": "What were the first words spoken by the Messenger of Allah upon arriving in Madinah?",
     "c": "صلوا الأرحام، وصلوا والناس نيام تدخلوا الجنة بسلام",
-    "c_en": "",
+    "c_en": "'Maintain family ties, pray while people are asleep, and you will enter Paradise in peace.'",
     "w": [
       "الحمد لله",
       "لا إله إلا الله",
       "السلام عليكم"
     ],
-    "w_en": [],
+    "w_en": [
+      "'All praise is due to Allah'",
+      "'There is no god but Allah'",
+      "'Peace be upon you'"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من صنف تفسير القرآن الكريم بالإسناد؟",
-    "q_en": "",
+    "q_en": "Who was the first to compile a Quranic commentary with chains of transmission?",
     "c": "مالك بن أنس",
-    "c_en": "",
+    "c_en": "Malik ibn Anas",
     "w": [
       "الطبري",
       "القرطبي",
       "ابن كثير"
     ],
-    "w_en": [],
+    "w_en": [
+      "At-Tabari",
+      "Al-Qurtubi",
+      "Ibn Kathir"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من هاجر من المسلمين إلى الحبشة؟",
-    "q_en": "",
+    "q_en": "Who was the first Muslim to migrate to Abyssinia?",
     "c": "حاطب بن عمرو",
-    "c_en": "",
+    "c_en": "Hatib ibn Amr",
     "w": [
       "جعفر بن أبي طالب",
       "أبو بكر الصديق",
       "عثمان بن عفان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ja'far ibn Abi Talib",
+      "Abu Bakr As-Siddiq",
+      "Uthman ibn Affan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من سمي أحمد؟",
-    "q_en": "",
+    "q_en": "Who was the first person to be named Ahmad?",
     "c": "رسول الله صلى الله عليه وسلم",
-    "c_en": "",
+    "c_en": "The Messenger of Allah (peace and blessings be upon him)",
     "w": [
       "أبو بكر الصديق",
       "عمر بن الخطاب",
       "علي بن أبي طالب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr As-Siddiq",
+      "Umar ibn al-Khattab",
+      "Ali ibn Abi Talib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من قاتل بالسيف؟",
-    "q_en": "",
+    "q_en": "Who was the first to fight with a sword?",
     "c": "إبراهيم الخليل عليه السلام",
-    "c_en": "",
+    "c_en": "Ibrahim (Abraham), the close friend of Allah, peace be upon him",
     "w": [
       "داود عليه السلام",
       "موسى عليه السلام",
       "محمد صلى الله عليه وسلم"
     ],
-    "w_en": [],
+    "w_en": [
+      "Dawud (David), peace be upon him",
+      "Musa (Moses), peace be upon him",
+      "Muhammad (peace and blessings be upon him)"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من لبس السروال؟",
-    "q_en": "",
+    "q_en": "Who was the first to wear trousers?",
     "c": "إبراهيم عليه السلام",
-    "c_en": "",
+    "c_en": "Ibrahim (Abraham), peace be upon him",
     "w": [
       "نوح عليه السلام",
       "آدم عليه السلام",
       "إسماعيل عليه السلام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Nuh (Noah), peace be upon him",
+      "Adam, peace be upon him",
+      "Isma'il (Ishmael), peace be upon him"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من ولي بيت المال؟",
-    "q_en": "",
+    "q_en": "Who was the first person appointed over the public treasury (Bayt al-Mal)?",
     "c": "أبو عبيدة الجراح",
-    "c_en": "",
+    "c_en": "Abu Ubaydah ibn al-Jarrah",
     "w": [
       "عمر بن الخطاب",
       "علي بن أبي طالب",
       "معاذ بن جبل"
     ],
-    "w_en": [],
+    "w_en": [
+      "Umar ibn al-Khattab",
+      "Ali ibn Abi Talib",
+      "Mu'adh ibn Jabal"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أول جبل وضع في الأرض؟",
-    "q_en": "",
+    "q_en": "What was the first mountain placed on Earth?",
     "c": "جبل أبي قبيس بمكة",
-    "c_en": "",
+    "c_en": "Mount Abu Qubays in Makkah",
     "w": [
       "جبل أحد",
       "جبل الطور",
       "جبل الجودي"
     ],
-    "w_en": [],
+    "w_en": [
+      "Mount Uhud",
+      "Mount Sinai",
+      "Mount Judi"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من ألف في أحكام القرآن؟",
-    "q_en": "",
+    "q_en": "Who was the first to write on the rulings of the Quran?",
     "c": "الإمام الشافعي",
-    "c_en": "",
+    "c_en": "Imam al-Shafi'i",
     "w": [
       "الإمام أبو حنيفة",
       "الإمام مالك",
       "الإمام أحمد"
     ],
-    "w_en": [],
+    "w_en": [
+      "Imam Abu Hanifah",
+      "Imam Malik",
+      "Imam Ahmad"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول داعية إسلامي؟",
-    "q_en": "",
+    "q_en": "Who was the first Islamic missionary sent to teach Islam?",
     "c": "مصعب بن عمير",
-    "c_en": "",
+    "c_en": "Mus'ab ibn Umayr",
     "w": [
       "بلال بن رباح",
       "خالد بن الوليد",
       "سعد بن أبي وقاص"
     ],
-    "w_en": [],
+    "w_en": [
+      "Bilal ibn Rabah",
+      "Khalid ibn al-Walid",
+      "Sa'd ibn Abi Waqqas"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من أضاف اسم الله إلى اسمه من الخلفاء؟",
-    "q_en": "",
+    "q_en": "Who was the first caliph to add a phrase invoking Allah to his regnal name?",
     "c": "المعتصم بالله",
-    "c_en": "",
+    "c_en": "Al-Mu'tasim Billah",
     "w": [
       "المتوكل على الله",
       "المستعصم بالله",
       "القادر بالله"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Mutawakkil 'ala Allah",
+      "Al-Musta'sim Billah",
+      "Al-Qadir Billah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من فتق لسانه بالعربية؟",
-    "q_en": "",
+    "q_en": "Who was the first to speak Arabic fluently?",
     "c": "إسماعيل عليه السلام",
-    "c_en": "",
+    "c_en": "Isma'il (Ishmael), peace be upon him",
     "w": [
       "إبراهيم عليه السلام",
       "نوح عليه السلام",
       "هود عليه السلام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ibrahim (Abraham), peace be upon him",
+      "Nuh (Noah), peace be upon him",
+      "Hud, peace be upon him"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من طاف بالبيت العتيق؟",
-    "q_en": "",
+    "q_en": "Who were the first to circumambulate the Ancient House (the Kaaba)?",
     "c": "الملائكة",
-    "c_en": "",
+    "c_en": "The angels",
     "w": [
       "آدم عليه السلام",
       "إبراهيم عليه السلام",
       "نوح عليه السلام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Adam, peace be upon him",
+      "Ibrahim (Abraham), peace be upon him",
+      "Nuh (Noah), peace be upon him"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من قال الشعر؟",
-    "q_en": "",
+    "q_en": "Who was the first to compose poetry?",
     "c": "آدم عليه السلام",
-    "c_en": "",
+    "c_en": "Adam, peace be upon him",
     "w": [
       "داود عليه السلام",
       "امرؤ القيس",
       "النابغة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Dawud (David), peace be upon him",
+      "Imru' al-Qays",
+      "An-Nabighah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من استلم الحجر الأسود من الأئمة؟",
-    "q_en": "",
+    "q_en": "Which imam was the first to touch and receive the Black Stone?",
     "c": "ابن الزبير",
-    "c_en": "",
+    "c_en": "Ibn al-Zubayr",
     "w": [
       "عبد الله بن عمر",
       "عمر بن الخطاب",
       "علي بن أبي طالب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abdullah ibn Umar",
+      "Umar ibn al-Khattab",
+      "Ali ibn Abi Talib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
