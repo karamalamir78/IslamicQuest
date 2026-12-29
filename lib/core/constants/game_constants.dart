@@ -7,7 +7,16 @@ class CategoryMeta {
 class GameConstants {
   GameConstants._();
   static const int questionsPerStage = 20;
-  static const int passThreshold = 15;
+  static const int passThreshold = 12;
+
+  static int passThresholdForStage(int stageNumber) {
+    if (stageNumber <= 5) return 12;
+    if (stageNumber <= 10) return 14;
+    if (stageNumber <= 20) return 16;
+    if (stageNumber <= 30) return 18;
+    if (stageNumber <= 40) return 19;
+    return 20;
+  }
   static const int questionTimeSeconds = 20;
   static const int pointsPerCorrectAnswer = 10;
   static const Duration feedbackAdvanceDelay = Duration(milliseconds: 1500);
