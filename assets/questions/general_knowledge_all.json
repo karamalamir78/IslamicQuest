@@ -2756,600 +2756,760 @@
   },
   {
     "q": "ما هما المدينتان اللتان أطلق عليهما القريتان؟",
-    "q_en": "",
+    "q_en": "Which two cities were referred to as 'the two towns'?",
     "c": "مكة والطائف",
-    "c_en": "",
+    "c_en": "Makkah and Ta'if",
     "w": [
       "مكة والمدينة",
       "المدينة والطائف",
       "مكة وجدة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Makkah and Madinah",
+      "Madinah and Ta'if",
+      "Makkah and Jeddah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "أين توفي بلال؟",
-    "q_en": "",
+    "q_en": "Where did Bilal pass away?",
     "c": "في دمشق",
-    "c_en": "",
+    "c_en": "Damascus",
     "w": [
       "في المدينة",
       "في مكة",
       "في القدس"
     ],
-    "w_en": [],
+    "w_en": [
+      "Madinah",
+      "Makkah",
+      "Jerusalem"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من قاتل أمية بن خلف؟",
-    "q_en": "",
+    "q_en": "Who fought against Umayyah ibn Khalaf?",
     "c": "بلال بن رباح",
-    "c_en": "",
+    "c_en": "Bilal ibn Rabah",
     "w": [
       "حمزة بن عبد المطلب",
       "علي بن أبي طالب",
       "الزبير بن العوام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Hamzah ibn Abd al-Muttalib",
+      "Ali ibn Abi Talib",
+      "Az-Zubayr ibn al-Awwam"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من التي أشارت على الرسول صلى الله عليه وسلم بأن يحلف يوم الحديبية؟",
-    "q_en": "",
+    "q_en": "Which Mother of the Believers advised the Prophet to proceed with the sacrifice at Hudaybiyyah?",
     "c": "أم المؤمنين أم سلمة",
-    "c_en": "",
+    "c_en": "Umm Salamah",
     "w": [
       "عائشة",
       "حفصة",
       "خديجة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Aishah",
+      "Hafsah",
+      "Khadijah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي جهة يقع باب الكعبة المشرفة؟",
-    "q_en": "",
+    "q_en": "On which side of the Kaaba is its door located?",
     "c": "في الجهة الشرقية",
-    "c_en": "",
+    "c_en": "The eastern side",
     "w": [
       "في الجهة الغربية",
       "في الجهة الشمالية",
       "في الجهة الجنوبية"
     ],
-    "w_en": [],
+    "w_en": [
+      "The western side",
+      "The northern side",
+      "The southern side"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هم الفقراء؟",
-    "q_en": "",
+    "q_en": "Who are the poor (al-fuqara) according to this question bank?",
     "c": "أبناء المسلمين",
-    "c_en": "",
+    "c_en": "The children of Muslims",
     "w": [
       "أبناء أهل الكتاب",
       "اليهود والنصارى",
       "المساكين"
     ],
-    "w_en": [],
+    "w_en": [
+      "The children of the People of the Book",
+      "Jews and Christians",
+      "The needy"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هم المساكين؟",
-    "q_en": "",
+    "q_en": "Who are the needy (al-masakin) according to this question bank?",
     "c": "أبناء أهل الكتاب (اليهود النصارى)",
-    "c_en": "",
+    "c_en": "The children of the People of the Book (Jews and Christians)",
     "w": [
       "أبناء المسلمين",
       "الفقراء",
       "ابن السبيل"
     ],
-    "w_en": [],
+    "w_en": [
+      "The children of Muslims",
+      "The poor",
+      "The wayfarer"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من كان صاحب بيت المقدس أيام الصليبيين؟",
-    "q_en": "",
+    "q_en": "Who controlled Jerusalem during the Crusader period, according to this question?",
     "c": "بغتوين",
-    "c_en": "",
+    "c_en": "Baldwin",
     "w": [
       "صلاح الدين",
       "نور الدين",
       "ريتشارد"
     ],
-    "w_en": [],
+    "w_en": [
+      "Saladin",
+      "Nur ad-Din",
+      "Richard"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من المقصود بأهل القليب؟",
-    "q_en": "",
+    "q_en": "Who is meant by 'the people of the well' (Ahl al-Qalib)?",
     "c": "قتلى المشركين ببدر",
-    "c_en": "",
+    "c_en": "The polytheists killed at Badr",
     "w": [
       "قتلى المسلمين بأحد",
       "قتلى الخندق",
       "قتلى حنين"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Muslims killed at Uhud",
+      "Those killed at the Battle of the Trench",
+      "Those killed at Hunayn"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي صلاة المسايفة؟",
-    "q_en": "",
+    "q_en": "What is Salat al-Musayafah?",
     "c": "صلاة الخوف",
-    "c_en": "",
+    "c_en": "The prayer of fear (Salat al-Khawf)",
     "w": [
       "صلاة الاستسقاء",
       "صلاة الكسوف",
       "صلاة العيد"
     ],
-    "w_en": [],
+    "w_en": [
+      "The prayer for rain",
+      "The eclipse prayer",
+      "The Eid prayer"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي أول قرية بنيت على سطح الأرض؟",
-    "q_en": "",
+    "q_en": "What was the first village built on the surface of the Earth?",
     "c": "قرية الثمانين",
-    "c_en": "",
+    "c_en": "The village of al-Thamanin",
     "w": [
       "مكة",
       "المدينة",
       "بابل"
     ],
-    "w_en": [],
+    "w_en": [
+      "Makkah",
+      "Madinah",
+      "Babylon"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أخر سورة نزلت على الرسول صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "Which was the last surah revealed to the Messenger of Allah?",
     "c": "النصر",
-    "c_en": "",
+    "c_en": "An-Nasr",
     "w": [
       "المدثر",
       "الفاتحة",
       "البقرة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Muddaththir",
+      "Al-Fatihah",
+      "Al-Baqarah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من القادة الذين أوكل إليهم أبو بكر الصديق فتوح الشام؟",
-    "q_en": "",
+    "q_en": "Which commanders did Abu Bakr As-Siddiq assign to the conquest of the Levant?",
     "c": "عمرو بن العاص، أبو عبيدة، يزيد بن أبي سفيان، شرحبيل",
-    "c_en": "",
+    "c_en": "Amr ibn al-As, Abu Ubaydah, Yazid ibn Abi Sufyan, and Shurahbil",
     "w": [
       "خالد، سعد، أبو عبيدة، عمرو",
       "المثنى، سعد، خالد، عمرو",
       "عكرمة، خالد، يزيد، شرحبيل"
     ],
-    "w_en": [],
+    "w_en": [
+      "Khalid, Sa'd, Abu Ubaydah, and Amr",
+      "Al-Muthanna, Sa'd, Khalid, and Amr",
+      "Ikrimah, Khalid, Yazid, and Shurahbil"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من القائل: الخير بالخير والبادي أكرم والشر بالشر والبادي اظلم؟",
-    "q_en": "",
+    "q_en": "Who said: 'Good is repaid with good, and the initiator is more noble; evil is repaid with evil, and the initiator is more unjust'?",
     "c": "علي بن أبي طالب",
-    "c_en": "",
+    "c_en": "Ali ibn Abi Talib",
     "w": [
       "أبو بكر الصديق",
       "عمر بن الخطاب",
       "معاوية بن أبي سفيان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr As-Siddiq",
+      "Umar ibn al-Khattab",
+      "Mu'awiyah ibn Abi Sufyan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من الذي عدلت شهادته شهادة رجلين؟",
-    "q_en": "",
+    "q_en": "Whose testimony was considered equal to that of two men?",
     "c": "خزيمة بن ثابت",
-    "c_en": "",
+    "c_en": "Khuzaimah ibn Thabit",
     "w": [
       "أبو أيوب الأنصاري",
       "عاصم بن ثابت",
       "زيد بن ثابت"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Ayyub al-Ansari",
+      "Asim ibn Thabit",
+      "Zayd ibn Thabit"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول من عرف بقاضي القضاء في الإسلام؟",
-    "q_en": "",
+    "q_en": "Who was the first person known by the title Chief Judge (Qadi al-Qudah) in Islam?",
     "c": "يعقوب الإبراهيمي",
-    "c_en": "",
+    "c_en": "Yaqub al-Ibrahimi",
     "w": [
       "شريح القاضي",
       "أبو يوسف",
       "محمد بن الحسن"
     ],
-    "w_en": [],
+    "w_en": [
+      "Shurayh the Judge",
+      "Abu Yusuf",
+      "Muhammad ibn al-Hasan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي سنة توفي الرسول صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "In which year AH did the Messenger of Allah pass away?",
     "c": "السنة الحادية عشرة للهجرة",
-    "c_en": "",
+    "c_en": "The eleventh year AH",
     "w": [
       "السنة العاشرة",
       "السنة الثانية عشرة",
       "السنة الثالثة عشرة"
     ],
-    "w_en": [],
+    "w_en": [
+      "The tenth year AH",
+      "The twelfth year AH",
+      "The thirteenth year AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أول مولود في الإسلام بعد الهجرة؟",
-    "q_en": "",
+    "q_en": "Who was the first child born to the Muslims after the Hijrah?",
     "c": "عبدالله بن الزبير",
-    "c_en": "",
+    "c_en": "Abdullah ibn az-Zubayr",
     "w": [
       "الحسن بن علي",
       "الحسين بن علي",
       "عبدالله بن جعفر"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Hasan ibn Ali",
+      "Al-Husayn ibn Ali",
+      "Abdullah ibn Ja'far"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من الملقب بذو الرياستين؟",
-    "q_en": "",
+    "q_en": "Who was given the title 'Dhu ar-Ri'asatayn' (the Holder of Two Offices)?",
     "c": "الفضل بن سهل",
-    "c_en": "",
+    "c_en": "Al-Fadl ibn Sahl",
     "w": [
       "الحسن بن سهل",
       "المأمون",
       "الفضل بن يحيى"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Hasan ibn Sahl",
+      "Al-Ma'mun",
+      "Al-Fadl ibn Yahya"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي كفارة البزاق في المسجد؟",
-    "q_en": "",
+    "q_en": "What is the expiation for spitting in a mosque?",
     "c": "دفنها",
-    "c_en": "",
+    "c_en": "Burying it",
     "w": [
       "إخراجها",
       "تركها",
       "الاستغفار"
     ],
-    "w_en": [],
+    "w_en": [
+      "Removing it",
+      "Leaving it",
+      "Seeking forgiveness"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من القائل: أفضل الناس من تواضع عن رفعة وعفا عن قدرة وانصف عن قوة؟",
-    "q_en": "",
+    "q_en": "Who said: 'The best of people is one who is humble despite high rank, forgives despite having power, and is fair despite having strength'?",
     "c": "عبد الملك بن مروان",
-    "c_en": "",
+    "c_en": "Abd al-Malik ibn Marwan",
     "w": [
       "عمر بن عبد العزيز",
       "معاوية بن أبي سفيان",
       "علي بن أبي طالب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Umar ibn Abd al-Aziz",
+      "Mu'awiyah ibn Abi Sufyan",
+      "Ali ibn Abi Talib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من الذي رتب سور القرآن وآياتها بهذا الشكل؟",
-    "q_en": "",
+    "q_en": "Who arranged the surahs and verses of the Quran in this order?",
     "c": "الرسول صلى الله عليه وسلم",
-    "c_en": "",
+    "c_en": "The Messenger of Allah (peace and blessings be upon him)",
     "w": [
       "أبو بكر الصديق",
       "عثمان بن عفان",
       "زيد بن ثابت"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr As-Siddiq",
+      "Uthman ibn Affan",
+      "Zayd ibn Thabit"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد الرسل الذين ذكروا بالقرآن؟",
-    "q_en": "",
+    "q_en": "How many messengers are mentioned in the Quran?",
     "c": "25 رسول",
-    "c_en": "",
+    "c_en": "25 messengers",
     "w": [
       "313 رسول",
       "124000 رسول",
       "5 رسل"
     ],
-    "w_en": [],
+    "w_en": [
+      "313 messengers",
+      "124,000 messengers",
+      "5 messengers"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "متى وضع حجر الأساس لطباعة المصحف الشريف بالمدينة المنورة؟",
-    "q_en": "",
+    "q_en": "In which Hijri year was the foundation stone laid for printing the Noble Quran in Madinah?",
     "c": "1403هـ",
-    "c_en": "",
+    "c_en": "1403 AH",
     "w": [
       "1400هـ",
       "1405هـ",
       "1410هـ"
     ],
-    "w_en": [],
+    "w_en": [
+      "1400 AH",
+      "1405 AH",
+      "1410 AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من جد المسيح ووالد النبي داود؟",
-    "q_en": "",
+    "q_en": "Who was the grandfather of Christ and the father of Prophet Dawud, according to this question?",
     "c": "يس",
-    "c_en": "",
+    "c_en": "Yas",
     "w": [
       "إبراهيم",
       "إسحاق",
       "يعقوب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ibrahim",
+      "Ishaq",
+      "Yaqub"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ماذا تسمى حجة الرسول صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "What type of Hajj did the Messenger of Allah perform?",
     "c": "حج قران",
-    "c_en": "",
+    "c_en": "Hajj Qiran (combining Hajj and Umrah)",
     "w": [
       "حج إفراد",
       "حج تمتع",
       "حج وداع"
     ],
-    "w_en": [],
+    "w_en": [
+      "Hajj Ifrad",
+      "Hajj Tamattu'",
+      "The Farewell Hajj"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من مؤلف كتاب الجامع الصحيح؟",
-    "q_en": "",
+    "q_en": "Who authored the book Al-Jami' as-Sahih?",
     "c": "الإمام البخاري",
-    "c_en": "",
+    "c_en": "Imam al-Bukhari",
     "w": [
       "الإمام مسلم",
       "الإمام الترمذي",
       "الإمام النسائي"
     ],
-    "w_en": [],
+    "w_en": [
+      "Imam Muslim",
+      "Imam at-Tirmidhi",
+      "Imam an-Nasa'i"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما المقصود بالأصغران؟",
-    "q_en": "",
+    "q_en": "What is meant by 'the two smaller ones' (al-asgharan)?",
     "c": "القلب واللسان",
-    "c_en": "",
+    "c_en": "The heart and the tongue",
     "w": [
       "العين والأذن",
       "اليد والرجل",
       "الروح والجسد"
     ],
-    "w_en": [],
+    "w_en": [
+      "The eye and the ear",
+      "The hand and the foot",
+      "The soul and the body"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي عام ميلادي بدأ التقويم الهجري؟",
-    "q_en": "",
+    "q_en": "In which Gregorian year did the Hijri calendar begin?",
     "c": "عام 622",
-    "c_en": "",
+    "c_en": "622 CE",
     "w": [
       "عام 610",
       "عام 630",
       "عام 632"
     ],
-    "w_en": [],
+    "w_en": [
+      "610 CE",
+      "630 CE",
+      "632 CE"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد الذين شهدوا بيعة العقبة الثانية؟",
-    "q_en": "",
+    "q_en": "How many people attended the Second Pledge of Aqabah?",
     "c": "ثلاثة وسبعون رجلاً وامرأتان",
-    "c_en": "",
+    "c_en": "Seventy-three men and two women",
     "w": [
       "سبعون رجلاً",
       "ثمانون رجلاً",
       "خمسة وسبعون رجلاً"
     ],
-    "w_en": [],
+    "w_en": [
+      "Seventy men",
+      "Eighty men",
+      "Seventy-five men"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ماهي أسماء حجة الوداع؟",
-    "q_en": "",
+    "q_en": "What are the other names given to the Farewell Hajj?",
     "c": "حجة الإسلام وحجة البلاغ",
-    "c_en": "",
+    "c_en": "The Hajj of Islam and the Hajj of Conveying the Message",
     "w": [
       "حجة القران",
       "حجة التمتع",
       "حجة الإفراد"
     ],
-    "w_en": [],
+    "w_en": [
+      "Hajj Qiran",
+      "Hajj Tamattu'",
+      "Hajj Ifrad"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هي خطيبة النساء؟",
-    "q_en": "",
+    "q_en": "Who was known as the eloquent spokeswoman of women?",
     "c": "أسماء بنت يزيد بن سكن الأنصارية",
-    "c_en": "",
+    "c_en": "Asma bint Yazid ibn as-Sakan al-Ansariyyah",
     "w": [
       "أم سلمة",
       "عائشة",
       "خولة بنت الأزور"
     ],
-    "w_en": [],
+    "w_en": [
+      "Umm Salamah",
+      "Aishah",
+      "Khawlah bint al-Azwar"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما اسم القمة التي صلب عليها شبيه عيسى عليه السلام في أورشليم؟",
-    "q_en": "",
+    "q_en": "What is the name of the hill on which the one who resembled Isa (Jesus) was crucified in Jerusalem?",
     "c": "الجلجلة أو الجمجمة",
-    "c_en": "",
+    "c_en": "Golgotha, or the Place of the Skull",
     "w": [
       "جبل الطور",
       "جبل الزيتون",
       "جبل صهيون"
     ],
-    "w_en": [],
+    "w_en": [
+      "Mount Sinai",
+      "The Mount of Olives",
+      "Mount Zion"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الطارق؟",
-    "q_en": "",
+    "q_en": "What is 'At-Tariq' (the Night Visitor)?",
     "c": "كوكب الصبح",
-    "c_en": "",
+    "c_en": "The morning star",
     "w": [
       "كوكب الزهرة",
       "كوكب المريخ",
       "كوكب المشتري"
     ],
-    "w_en": [],
+    "w_en": [
+      "Venus",
+      "Mars",
+      "Jupiter"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من القائل: البحر من ورائكم والعدو من أمامكم؟",
-    "q_en": "",
+    "q_en": "Who said: 'The sea is behind you and the enemy is before you'?",
     "c": "طارق بن زياد",
-    "c_en": "",
+    "c_en": "Tariq ibn Ziyad",
     "w": [
       "موسى بن نصير",
       "عقبة بن نافع",
       "خالد بن الوليد"
     ],
-    "w_en": [],
+    "w_en": [
+      "Musa ibn Nusayr",
+      "Uqbah ibn Nafi",
+      "Khalid ibn al-Walid"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ممن تأخذ الجزية؟",
-    "q_en": "",
+    "q_en": "From whom was jizyah (the poll tax) collected?",
     "c": "من أهل الكتاب والمجوس",
-    "c_en": "",
+    "c_en": "The People of the Book and the Magians",
     "w": [
       "من المسلمين",
       "من المشركين",
       "من جميع الناس"
     ],
-    "w_en": [],
+    "w_en": [
+      "Muslims",
+      "Polytheists",
+      "All people"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "اسم فرس من أفراس النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "What was the name of one of the Prophet's horses?",
     "c": "السكب",
-    "c_en": "",
+    "c_en": "As-Sakb",
     "w": [
       "العضباء",
       "القصواء",
       "الجدعاء"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Adba",
+      "Al-Qaswa",
+      "Al-Jad'a"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "أين يقع الأخدود؟",
-    "q_en": "",
+    "q_en": "Where is Al-Ukhdud (the Ditch) located?",
     "c": "في نجران",
-    "c_en": "",
+    "c_en": "In Najran",
     "w": [
       "في اليمن",
       "في الشام",
       "في العراق"
     ],
-    "w_en": [],
+    "w_en": [
+      "In Yemen",
+      "In the Levant",
+      "In Iraq"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما قرابة لوط لإبراهيم عليه السلام؟",
-    "q_en": "",
+    "q_en": "What was Lut's relationship to Ibrahim, peace be upon him?",
     "c": "ابن أخيه",
-    "c_en": "",
+    "c_en": "He was his nephew",
     "w": [
       "ابن عمه",
       "أخوه",
       "ابن خالته"
     ],
-    "w_en": [],
+    "w_en": [
+      "His cousin",
+      "His brother",
+      "His sister's son"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي عهد أنشئ الأسطول البحري العربي؟",
-    "q_en": "",
+    "q_en": "During whose caliphate was the Arab naval fleet established?",
     "c": "في عهد عثمان بن عفان",
-    "c_en": "",
+    "c_en": "During the caliphate of Uthman ibn Affan",
     "w": [
       "في عهد عمر بن الخطاب",
       "في عهد معاوية بن أبي سفيان",
       "في عهد علي بن أبي طالب"
     ],
-    "w_en": [],
+    "w_en": [
+      "During the caliphate of Umar ibn al-Khattab",
+      "During the rule of Mu'awiyah ibn Abi Sufyan",
+      "During the caliphate of Ali ibn Abi Talib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
