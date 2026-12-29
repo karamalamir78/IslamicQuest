@@ -72,7 +72,7 @@ void main() {
     repository = QuestionRepository(bundle: _FakeAssetBundle());
   });
 
-  test('retries the same stage pool on failure (< 15/20)', () async {
+  test('retries the same stage pool on failure (< 12/20)', () async {
     final QuizController controller = QuizController(
       storageService: storageService,
       audioService: _SilentAudioService(storageService),
@@ -84,7 +84,7 @@ void main() {
     await controller.startStage(stageNumber: 1);
     expect(controller.activePoolIndex, 0);
     for (int i = 0; i < GameConstants.questionsPerStage; i++) {
-      final String chosenOption = i < 14
+      final String chosenOption = i < 9
           ? controller.currentQuestion!.wrongEn.first
           : controller.currentQuestion!.correctEn;
       controller.submitAnswer(chosenOption, isArabic: false);
@@ -97,7 +97,7 @@ void main() {
     controller.dispose();
   });
 
-  test('advances stage and banks score on pass (>= 15/20)', () async {
+  test('advances stage and banks score on pass (>= 12/20)', () async {
     final QuizController controller = QuizController(
       storageService: storageService,
       audioService: _SilentAudioService(storageService),
@@ -108,7 +108,7 @@ void main() {
     );
     await controller.startStage(stageNumber: 1);
     for (int i = 0; i < GameConstants.questionsPerStage; i++) {
-      final String chosenOption = i < 15
+      final String chosenOption = i < 12
           ? controller.currentQuestion!.correctEn
           : controller.currentQuestion!.wrongEn.first;
       controller.submitAnswer(chosenOption, isArabic: false);
@@ -117,7 +117,7 @@ void main() {
     expect(controller.stageCompleted, isTrue);
     expect(controller.lastStageResult?.passed, isTrue);
     expect(controller.progress.currentStage, 2);
-    expect(controller.progress.totalScore, 15 * GameConstants.pointsPerCorrectAnswer);
+    expect(controller.progress.totalScore, 12 * GameConstants.pointsPerCorrectAnswer);
     controller.dispose();
   });
 
@@ -135,6 +135,20 @@ void main() {
     expect(controller.currentQuestion!.questionAr, contains('سؤال 20'));
     expect(controller.questions, hasLength(GameConstants.questionsPerStage));
     controller.dispose();
+  });
+
+  test('uses the requested pass threshold for each stage range', () {
+    expect(GameConstants.passThresholdForStage(1), 12);
+    expect(GameConstants.passThresholdForStage(5), 12);
+    expect(GameConstants.passThresholdForStage(6), 14);
+    expect(GameConstants.passThresholdForStage(10), 14);
+    expect(GameConstants.passThresholdForStage(11), 16);
+    expect(GameConstants.passThresholdForStage(20), 16);
+    expect(GameConstants.passThresholdForStage(21), 18);
+    expect(GameConstants.passThresholdForStage(30), 18);
+    expect(GameConstants.passThresholdForStage(31), 19);
+    expect(GameConstants.passThresholdForStage(40), 19);
+    expect(GameConstants.passThresholdForStage(41), 20);
   });
 
   test('verifies initial progress and score evaluator tiers', () {
