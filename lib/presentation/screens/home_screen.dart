@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import 'package:url_launcher/url_launcher.dart';
 import '../../core/constants/app_constants.dart';
 import '../../core/constants/game_constants.dart';
 import '../../core/localization/app_localizations.dart';
@@ -137,6 +138,13 @@ class _HomeScreenState extends State<HomeScreen> {
                       ? l10n.continueGame
                       : l10n.startGame,
                 ),
+              ),
+              const SizedBox(height: 10),
+              OutlinedButton.icon(
+                onPressed: () => launchUrl(Uri.parse('https://www.buymeacoffee.com/'), mode: LaunchMode.externalApplication),
+                icon: const Icon(Icons.coffee),
+                label: Text(localeController.isArabic ? 'اشتري لي قهوة' : 'Buy me a coffee'),
+                style: OutlinedButton.styleFrom(foregroundColor: AppColors.deepGreen, side: const BorderSide(color: AppColors.gold), minimumSize: const Size.fromHeight(48)),
               ),
               const SizedBox(height: 12),
               OutlinedButton.icon(
