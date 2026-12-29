@@ -3516,600 +3516,760 @@
   },
   {
     "q": "في أي عام توفي عمر بن الخطاب؟",
-    "q_en": "",
+    "q_en": "In which year did Umar ibn al-Khattab pass away?",
     "c": "عام 23هـ",
-    "c_en": "",
+    "c_en": "23 AH",
     "w": [
       "عام 24هـ",
       "عام 22هـ",
       "عام 25هـ"
     ],
-    "w_en": [],
+    "w_en": [
+      "24 AH",
+      "22 AH",
+      "25 AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من مؤسس المدرسة الأولى في الإسلام؟",
-    "q_en": "",
+    "q_en": "Who founded the first school in Islam, according to this question bank?",
     "c": "علي بن أبي طالب",
-    "c_en": "",
+    "c_en": "Ali ibn Abi Talib",
     "w": [
       "عمر بن الخطاب",
       "أبو بكر الصديق",
       "عثمان بن عفان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Umar ibn al-Khattab",
+      "Abu Bakr As-Siddiq",
+      "Uthman ibn Affan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "لمن العقد الفريد؟",
-    "q_en": "",
+    "q_en": "Who wrote the book Al-'Iqd al-Farid?",
     "c": "لابن عبد ربه",
-    "c_en": "",
+    "c_en": "Ibn Abd Rabbih",
     "w": [
       "للجاحظ",
       "لابن قتيبة",
       "للأصفهاني"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Jahiz",
+      "Ibn Qutaybah",
+      "Al-Isfahani"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هم العرب المستعربة؟",
-    "q_en": "",
+    "q_en": "Who are the 'Arabized Arabs' (al-Arab al-Musta'ribah)?",
     "c": "العرب العدنانية وهم ذرية إسماعيل",
-    "c_en": "",
+    "c_en": "The Adnanite Arabs, descendants of Isma'il (Ishmael)",
     "w": [
       "العرب القحطانية",
       "الجرهميون",
       "العماليق"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Qahtanite Arabs",
+      "The Jurhumites",
+      "The Amalekites"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هن الأيامى؟",
-    "q_en": "",
+    "q_en": "Who are described as al-ayama?",
     "c": "لا أزواج لهن",
-    "c_en": "",
+    "c_en": "Women who have no husbands",
     "w": [
       "المطلقات",
       "الأرامل",
       "البنات"
     ],
-    "w_en": [],
+    "w_en": [
+      "Divorced women",
+      "Widows",
+      "Girls"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما اسم زوجة كسرى؟",
-    "q_en": "",
+    "q_en": "What was the name of the wife of Khosrow?",
     "c": "شيرين",
-    "c_en": "",
+    "c_en": "Shirin",
     "w": [
       "والهة",
       "والغة",
       "رحيل"
     ],
-    "w_en": [],
+    "w_en": [
+      "Waliha",
+      "Waliqah",
+      "Rahil"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من مؤلف كتاب 'أم القرى'؟",
-    "q_en": "",
+    "q_en": "Who authored the book Umm al-Qura?",
     "c": "عبد الرحمن الكواكبي",
-    "c_en": "",
+    "c_en": "Abd al-Rahman al-Kawakibi",
     "w": [
       "محمد عبده",
       "رشيد رضا",
       "جمال الدين الأفغاني"
     ],
-    "w_en": [],
+    "w_en": [
+      "Muhammad Abduh",
+      "Rashid Rida",
+      "Jamal ad-Din al-Afghani"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد الرسل؟",
-    "q_en": "",
+    "q_en": "How many messengers were there?",
     "c": "313",
-    "c_en": "",
+    "c_en": "313",
     "w": [
       "25",
       "124000",
       "1000"
     ],
-    "w_en": [],
+    "w_en": [
+      "25",
+      "124,000",
+      "1,000"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي الأرض التي لم تطلع عليها الشمس إلا مرة واحدة؟",
-    "q_en": "",
+    "q_en": "What land did the sun shine upon only once?",
     "c": "أرض البحر الأحمر",
-    "c_en": "",
+    "c_en": "The land of the Red Sea",
     "w": [
       "أرض بابل",
       "أرض مصر",
       "أرض الشام"
     ],
-    "w_en": [],
+    "w_en": [
+      "The land of Babylon",
+      "The land of Egypt",
+      "The land of the Levant"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما الاسم الآخر لبلقيس؟",
-    "q_en": "",
+    "q_en": "What is another name given to Bilqis?",
     "c": "تلقمه",
-    "c_en": "",
+    "c_en": "Talqamah",
     "w": [
       "شيرين",
       "والهة",
       "حنة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Shirin",
+      "Waliha",
+      "Hannah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "على ماذا يطلق الأسودان؟",
-    "q_en": "",
+    "q_en": "What does the term 'the two black things' (al-aswadan) refer to?",
     "c": "التمر والماء",
-    "c_en": "",
+    "c_en": "Dates and water",
     "w": [
       "الليل والنهار",
       "الحجر الأسود",
       "العين والأذن"
     ],
-    "w_en": [],
+    "w_en": [
+      "Night and day",
+      "The Black Stone",
+      "The eye and the ear"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أطول رحلة في تاريخ البشر؟",
-    "q_en": "",
+    "q_en": "What is considered the longest journey in human history?",
     "c": "رحلة الإسراء والمعراج",
-    "c_en": "",
+    "c_en": "The Night Journey and Ascension (Al-Isra' wal-Mi'raj)",
     "w": [
       "رحلة الهجرة",
       "رحلة الشتاء والصيف",
       "رحلة الفتح"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Hijrah",
+      "The winter and summer journeys",
+      "The journey of the Conquest"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "الخطبة التي لا تبدأ بالبسملة وحمد الله ماذا تسمى؟",
-    "q_en": "",
+    "q_en": "What is a sermon that does not begin with the basmalah and praise of Allah called?",
     "c": "بتراء",
-    "c_en": "",
+    "c_en": "Batara' (an abruptly cut-off sermon)",
     "w": [
       "شقية",
       "جلجلة",
       "جمجمة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Shaqiyyah",
+      "Jaljalah",
+      "Jumjumah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من الصحابي الذي أرسله الرسول صلى الله عليه وسلم إلى كسرى؟",
-    "q_en": "",
+    "q_en": "Which Companion did the Messenger of Allah send to Khosrow?",
     "c": "عبدالله بن حذافة",
-    "c_en": "",
+    "c_en": "Abdullah ibn Hudhafah",
     "w": [
       "دحية الكلبي",
       "عمرو بن أمية",
       "المغيرة بن شعبة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Dihyah al-Kalbi",
+      "Amr ibn Umayyah",
+      "Al-Mughirah ibn Shu'bah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من صاحب كتاب أدب الدين والدنيا؟",
-    "q_en": "",
+    "q_en": "Who authored Adab ad-Din wa ad-Dunya?",
     "c": "أبو الحسن الماوردي",
-    "c_en": "",
+    "c_en": "Abu al-Hasan al-Mawardi",
     "w": [
       "الغزالي",
       "ابن خلدون",
       "ابن المقفع"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Ghazali",
+      "Ibn Khaldun",
+      "Ibn al-Muqaffa'"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم دامت خلافة علي رضي الله عنه؟",
-    "q_en": "",
+    "q_en": "How long did the caliphate of Ali, may Allah be pleased with him, last?",
     "c": "6 سنوات",
-    "c_en": "",
+    "c_en": "Six years",
     "w": [
       "4 سنوات",
       "5 سنوات",
       "7 سنوات"
     ],
-    "w_en": [],
+    "w_en": [
+      "Four years",
+      "Five years",
+      "Seven years"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو أول إمام لمشيخة المقارئ؟",
-    "q_en": "",
+    "q_en": "Who was the first imam of the school of Quran reciters?",
     "c": "أبي بن كعب",
-    "c_en": "",
+    "c_en": "Ubayy ibn Ka'b",
     "w": [
       "زيد بن ثابت",
       "عبد الله بن مسعود",
       "عثمان بن عفان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Zayd ibn Thabit",
+      "Abdullah ibn Mas'ud",
+      "Uthman ibn Affan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو المخضرم؟",
-    "q_en": "",
+    "q_en": "Who is a mukhadram?",
     "c": "من عاش بين عصرين الجاهلية والإسلام",
-    "c_en": "",
+    "c_en": "Someone who lived during both the pre-Islamic era and the Islamic era",
     "w": [
       "من أسلم قديماً",
       "من هاجر إلى الحبشة",
       "من شهد بدراً"
     ],
-    "w_en": [],
+    "w_en": [
+      "Someone who accepted Islam early",
+      "Someone who migrated to Abyssinia",
+      "Someone who witnessed Badr"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم دامت خلافة أبو بكر الصديق رضي الله عنه؟",
-    "q_en": "",
+    "q_en": "How long did the caliphate of Abu Bakr As-Siddiq, may Allah be pleased with him, last?",
     "c": "2",
-    "c_en": "",
+    "c_en": "2 years",
     "w": [
       "10",
       "12",
       "6"
     ],
-    "w_en": [],
+    "w_en": [
+      "10 years",
+      "12 years",
+      "6 years"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم دامت خلافة عمر بن الخطاب رضي الله عنه؟",
-    "q_en": "",
+    "q_en": "How long did the caliphate of Umar ibn al-Khattab, may Allah be pleased with him, last?",
     "c": "10",
-    "c_en": "",
+    "c_en": "10 years",
     "w": [
       "2",
       "12",
       "6"
     ],
-    "w_en": [],
+    "w_en": [
+      "2 years",
+      "12 years",
+      "6 years"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم دامت خلافة عثمان بن عفان رضي الله عنه؟",
-    "q_en": "",
+    "q_en": "How long did the caliphate of Uthman ibn Affan, may Allah be pleased with him, last?",
     "c": "12",
-    "c_en": "",
+    "c_en": "12 years",
     "w": [
       "10",
       "2",
       "6"
     ],
-    "w_en": [],
+    "w_en": [
+      "10 years",
+      "2 years",
+      "6 years"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "لمن كتاب الطب النبوي؟",
-    "q_en": "",
+    "q_en": "Who authored the book At-Tibb an-Nabawi (Prophetic Medicine)?",
     "c": "ابن قيم الجوزية",
-    "c_en": "",
+    "c_en": "Ibn Qayyim al-Jawziyyah",
     "w": [
       "ابن سينا",
       "الرازي",
       "ابن النفيس"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ibn Sina",
+      "Ar-Razi",
+      "Ibn an-Nafis"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "لماذا أطلق العرب على مدينة الكوفة هذا الاسم؟",
-    "q_en": "",
+    "q_en": "Why did the Arabs give the city of Kufa this name?",
     "c": "لأن الجنود تجمعوا فيها",
-    "c_en": "",
+    "c_en": "Because the soldiers gathered there",
     "w": [
       "لأنها كانت سوقاً",
       "لأنها كانت ميناءً",
       "لأنها كانت حصناً"
     ],
-    "w_en": [],
+    "w_en": [
+      "Because it was a marketplace",
+      "Because it was a port",
+      "Because it was a fortress"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "لمن كتاب الرسالة والأم؟",
-    "q_en": "",
+    "q_en": "Who authored the books Ar-Risalah and Al-Umm?",
     "c": "للشافعي",
-    "c_en": "",
+    "c_en": "Imam ash-Shafi'i",
     "w": [
       "لأبي حنيفة",
       "لمالك",
       "لأحمد بن حنبل"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Hanifah",
+      "Malik",
+      "Ahmad ibn Hanbal"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أسماء ناقة الرسول صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "What were the names of the Messenger's camels?",
     "c": "العضباء والجدعاء",
-    "c_en": "",
+    "c_en": "Al-Adba and Al-Jad'a",
     "w": [
       "القصواء",
       "السكب",
       "البراق"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Qaswa",
+      "As-Sakb",
+      "Al-Buraq"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما المقصود بالمكوس؟",
-    "q_en": "",
+    "q_en": "What does the term mukus refer to?",
     "c": "دراهم كانت تؤخذ من بائع السلع في الجاهلية",
-    "c_en": "",
+    "c_en": "Payments collected from merchants selling goods in pre-Islamic times",
     "w": [
       "الضرائب على المسلمين",
       "الغنائم",
       "الجزية"
     ],
-    "w_en": [],
+    "w_en": [
+      "Taxes on Muslims",
+      "War booty",
+      "The jizyah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما إسم زوجة يعقوب أم يوسف عليه السلام؟",
-    "q_en": "",
+    "q_en": "What was the name of Yaqub's wife, the mother of Yusuf, peace be upon him?",
     "c": "رحيل",
-    "c_en": "",
+    "c_en": "Rahil",
     "w": [
       "حنة",
       "والهة",
       "والغة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Hannah",
+      "Waliha",
+      "Waliqah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد أبواب سور القدس الشريف؟",
-    "q_en": "",
+    "q_en": "How many gates are there in the walls of Jerusalem?",
     "c": "ثمانية أبواب",
-    "c_en": "",
+    "c_en": "Eight gates",
     "w": [
       "سبعة أبواب",
       "ستة أبواب",
       "تسعة أبواب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Seven gates",
+      "Six gates",
+      "Nine gates"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي دعى له الرسول الكريم بأن يلقى الله ضاحكاً؟",
-    "q_en": "",
+    "q_en": "Which Companion did the Noble Messenger pray would meet Allah smiling?",
     "c": "طلحة بن البراء",
-    "c_en": "",
+    "c_en": "Talhah ibn al-Bara",
     "w": [
       "طلحة بن عبيد الله",
       "سعد بن أبي وقاص",
       "الزبير بن العوام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Talhah ibn Ubaydullah",
+      "Sa'd ibn Abi Waqqas",
+      "Az-Zubayr ibn al-Awwam"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "بماذا يعرف كتابة خط المصحف الشريف؟",
-    "q_en": "",
+    "q_en": "What is the script style used for writing the Quran known as?",
     "c": "بالرسم العثماني",
-    "c_en": "",
+    "c_en": "The Uthmanic script (Rasm Uthmani)",
     "w": [
       "بالخط الكوفي",
       "بالخط النسخ",
       "بالخط الثلث"
     ],
-    "w_en": [],
+    "w_en": [
+      "Kufic script",
+      "Naskh script",
+      "Thuluth script"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أول حركة صدرت عن آدم عليه السلام؟",
-    "q_en": "",
+    "q_en": "What was the first action performed by Adam, peace be upon him?",
     "c": "العطاس",
-    "c_en": "",
+    "c_en": "Sneezing",
     "w": [
       "الكلام",
       "المشي",
       "الأكل"
     ],
-    "w_en": [],
+    "w_en": [
+      "Speaking",
+      "Walking",
+      "Eating"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما اسم الملك الذي أمر بحرق سيدنا إبراهيم عليه السلام؟",
-    "q_en": "",
+    "q_en": "What was the name of the king who ordered Ibrahim to be burned?",
     "c": "النمرود",
-    "c_en": "",
+    "c_en": "Nimrod",
     "w": [
       "فرعون",
       "هامان",
       "قارون"
     ],
-    "w_en": [],
+    "w_en": [
+      "Pharaoh",
+      "Haman",
+      "Qarun"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من حامل لواء المسلمين ببدر وأحد؟",
-    "q_en": "",
+    "q_en": "Who carried the Muslim standard at Badr and Uhud?",
     "c": "مصعب بن عمير",
-    "c_en": "",
+    "c_en": "Mus'ab ibn Umayr",
     "w": [
       "علي بن أبي طالب",
       "حمزة بن عبد المطلب",
       "خالد بن الوليد"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ali ibn Abi Talib",
+      "Hamzah ibn Abd al-Muttalib",
+      "Khalid ibn al-Walid"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من الخليفة الذي أمر بترجمة الكتب إلى العربية؟",
-    "q_en": "",
+    "q_en": "Which caliph ordered books to be translated into Arabic?",
     "c": "أبو جعفر المنصور",
-    "c_en": "",
+    "c_en": "Abu Ja'far al-Mansur",
     "w": [
       "المأمون",
       "هارون الرشيد",
       "عبد الملك بن مروان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Ma'mun",
+      "Harun ar-Rashid",
+      "Abd al-Malik ibn Marwan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما اسم المنظمة الإسلامية للتربية والثقافة والعلوم؟",
-    "q_en": "",
+    "q_en": "What is the name of the Islamic educational, scientific, and cultural organization?",
     "c": "الاسيسكو",
-    "c_en": "",
+    "c_en": "ICESCO",
     "w": [
       "اليونسكو",
       "الإيسيسكو",
       "رابطة العالم الإسلامي"
     ],
-    "w_en": [],
+    "w_en": [
+      "UNESCO",
+      "ICESCO",
+      "The Muslim World League"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي عهد بنيت أول مآذنة في الإسلام؟",
-    "q_en": "",
+    "q_en": "During whose rule was the first minaret in Islam built?",
     "c": "في عهد معاوية بن أبي سفيان",
-    "c_en": "",
+    "c_en": "During the rule of Mu'awiyah ibn Abi Sufyan",
     "w": [
       "في عهد عمر بن الخطاب",
       "في عهد عثمان بن عفان",
       "في عهد الوليد بن عبد الملك"
     ],
-    "w_en": [],
+    "w_en": [
+      "During the rule of Umar ibn al-Khattab",
+      "During the rule of Uthman ibn Affan",
+      "During the rule of al-Walid ibn Abd al-Malik"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "لمن الفقه الكبير؟",
-    "q_en": "",
+    "q_en": "Who authored Al-Fiqh al-Akbar?",
     "c": "للإمام أبو حنيفة",
-    "c_en": "",
+    "c_en": "Imam Abu Hanifah",
     "w": [
       "للإمام مالك",
       "للإمام الشافعي",
       "للإمام أحمد"
     ],
-    "w_en": [],
+    "w_en": [
+      "Imam Malik",
+      "Imam ash-Shafi'i",
+      "Imam Ahmad"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "مادة عطرية تستعمل للتخدير ذكرت في القرآن؟",
-    "q_en": "",
+    "q_en": "Which aromatic substance used for sedation is mentioned in the Quran?",
     "c": "الكافور",
-    "c_en": "",
+    "c_en": "Camphor",
     "w": [
       "المسك",
       "العنبر",
       "الصندل"
     ],
-    "w_en": [],
+    "w_en": [
+      "Musk",
+      "Ambergris",
+      "Sandalwood"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم تعادل الصلاة في المسجد الحرام؟",
-    "q_en": "",
+    "q_en": "How many times greater is the reward for a prayer in Al-Masjid al-Haram?",
     "c": "100 ألف صلاة",
-    "c_en": "",
+    "c_en": "100,000 prayers",
     "w": [
       "1000 صلاة",
       "50 ألف صلاة",
       "10 آلاف صلاة"
     ],
-    "w_en": [],
+    "w_en": [
+      "1,000 prayers",
+      "50,000 prayers",
+      "10,000 prayers"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "لماذا يطلق على مكة بكة؟",
-    "q_en": "",
+    "q_en": "Why is Makkah also called Bakkah?",
     "c": "لأنها كانت تبك أعناق الجبابرة",
-    "c_en": "",
+    "c_en": "Because it was said to crush the necks of tyrants",
     "w": [
       "لأنها وسط الأرض",
       "لأنها مباركة",
       "لأنها قبلة المسلمين"
     ],
-    "w_en": [],
+    "w_en": [
+      "Because it is at the center of the Earth",
+      "Because it is blessed",
+      "Because it is the direction Muslims face in prayer"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
