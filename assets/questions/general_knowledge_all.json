@@ -8836,450 +8836,570 @@
   },
   {
     "q": "ما هي نسبة الزكاة في المال؟",
-    "q_en": "",
+    "q_en": "What is the zakah rate on monetary wealth?",
     "c": "2.5%",
-    "c_en": "",
+    "c_en": "2.5%",
     "w": [
       "5%",
       "10%",
       "1%"
     ],
-    "w_en": [],
+    "w_en": [
+      "5%",
+      "10%",
+      "1%"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم مرة يجب على المسلم أداء الحج في العمر؟",
-    "q_en": "",
+    "q_en": "How many times is a Muslim required to perform Hajj in a lifetime?",
     "c": "مرة واحدة",
-    "c_en": "",
+    "c_en": "Once",
     "w": [
       "مرتان",
       "ثلاث مرات",
       "أربع مرات"
     ],
-    "w_en": [],
+    "w_en": [
+      "Twice",
+      "Three times",
+      "Four times"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو أول أشهر الحج؟",
-    "q_en": "",
+    "q_en": "Which is the first of the months of Hajj?",
     "c": "شوال",
-    "c_en": "",
+    "c_en": "Shawwal",
     "w": [
       "ذو القعدة",
       "ذو الحجة",
       "رمضان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Dhu al-Qa'dah",
+      "Dhu al-Hijjah",
+      "Ramadan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي يوم يقف الحجاج بعرفة؟",
-    "q_en": "",
+    "q_en": "On which day do pilgrims stand at Arafah?",
     "c": "9 ذو الحجة",
-    "c_en": "",
+    "c_en": "The 9th of Dhu al-Hijjah",
     "w": [
       "8 ذو الحجة",
       "10 ذو الحجة",
       "11 ذو الحجة"
     ],
-    "w_en": [],
+    "w_en": [
+      "The 8th of Dhu al-Hijjah",
+      "The 10th of Dhu al-Hijjah",
+      "The 11th of Dhu al-Hijjah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو يوم النحر؟",
-    "q_en": "",
+    "q_en": "What is the Day of Sacrifice (Yawm an-Nahr)?",
     "c": "10 ذو الحجة",
-    "c_en": "",
+    "c_en": "The 10th of Dhu al-Hijjah",
     "w": [
       "9 ذو الحجة",
       "11 ذو الحجة",
       "12 ذو الحجة"
     ],
-    "w_en": [],
+    "w_en": [
+      "The 9th of Dhu al-Hijjah",
+      "The 11th of Dhu al-Hijjah",
+      "The 12th of Dhu al-Hijjah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد أشواط الطواف حول الكعبة؟",
-    "q_en": "",
+    "q_en": "How many circuits are performed when circumambulating the Kaaba (Tawaf)?",
     "c": "7",
-    "c_en": "",
+    "c_en": "7",
     "w": [
       "5",
       "6",
       "8"
     ],
-    "w_en": [],
+    "w_en": [
+      "5",
+      "6",
+      "8"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد أشواط السعي بين الصفا والمروة؟",
-    "q_en": "",
+    "q_en": "How many trips are made during Sa'i between Safa and Marwah?",
     "c": "7",
-    "c_en": "",
+    "c_en": "7",
     "w": [
       "5",
       "6",
       "8"
     ],
-    "w_en": [],
+    "w_en": [
+      "5",
+      "6",
+      "8"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو الماء الذي يشرب منه الحجاج؟",
-    "q_en": "",
+    "q_en": "What water do pilgrims drink in Makkah?",
     "c": "ماء زمزم",
-    "c_en": "",
+    "c_en": "Zamzam water",
     "w": [
       "ماء بئر معونة",
       "ماء بئر رومة",
       "ماء بئر بضاعة"
     ],
-    "w_en": [],
+    "w_en": [
+      "The water of the Well of Ma'unah",
+      "The water of the Well of Rumah",
+      "The water of the Well of Buda'ah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي أول سورة في القرآن الكريم؟",
-    "q_en": "",
+    "q_en": "Which is the first surah in the Quran?",
     "c": "الفاتحة",
-    "c_en": "",
+    "c_en": "Al-Fatihah",
     "w": [
       "البقرة",
       "العلق",
       "الناس"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Baqarah",
+      "Al-'Alaq",
+      "An-Nas"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي آخر سورة في القرآن الكريم؟",
-    "q_en": "",
+    "q_en": "Which is the last surah in the Quran?",
     "c": "الناس",
-    "c_en": "",
+    "c_en": "An-Nas",
     "w": [
       "الفلق",
       "الإخلاص",
       "الكوثر"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Falaq",
+      "Al-Ikhlas",
+      "Al-Kawthar"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد أجزاء القرآن الكريم؟",
-    "q_en": "",
+    "q_en": "How many juz' (parts) are there in the Quran?",
     "c": "30 جزءًا",
-    "c_en": "",
+    "c_en": "30 juz'",
     "w": [
       "20 جزءًا",
       "40 جزءًا",
       "60 جزءًا"
     ],
-    "w_en": [],
+    "w_en": [
+      "20 juz'",
+      "40 juz'",
+      "60 juz'"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد أحزاب القرآن الكريم؟",
-    "q_en": "",
+    "q_en": "How many hizb sections are there in the Quran?",
     "c": "60 حزبًا",
-    "c_en": "",
+    "c_en": "60 hizb",
     "w": [
       "30 حزبًا",
       "50 حزبًا",
       "70 حزبًا"
     ],
-    "w_en": [],
+    "w_en": [
+      "30 hizb",
+      "50 hizb",
+      "70 hizb"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي تسمى قلب القرآن؟",
-    "q_en": "",
+    "q_en": "Which surah is known as 'the Heart of the Quran'?",
     "c": "يس",
-    "c_en": "",
+    "c_en": "Ya-Sin",
     "w": [
       "الرحمن",
       "الواقعة",
       "الملك"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ar-Rahman",
+      "Al-Waqi'ah",
+      "Al-Mulk"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي تعدل ربع القرآن؟",
-    "q_en": "",
+    "q_en": "Which surah is described as equivalent to one-quarter of the Quran?",
     "c": "الكافرون",
-    "c_en": "",
+    "c_en": "Al-Kafirun",
     "w": [
       "الإخلاص",
       "الزلزلة",
       "النصر"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Ikhlas",
+      "Az-Zalzalah",
+      "An-Nasr"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي تسمى سورة العرش؟",
-    "q_en": "",
+    "q_en": "Which surah is known as 'the Surah of the Throne'?",
     "c": "يس",
-    "c_en": "",
+    "c_en": "Ya-Sin",
     "w": [
       "الرحمن",
       "الملك",
       "الواقعة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ar-Rahman",
+      "Al-Mulk",
+      "Al-Waqi'ah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد السور التي تبدأ بـ 'الحمد لله'؟",
-    "q_en": "",
+    "q_en": "How many surahs begin with the words 'All praise is due to Allah'?",
     "c": "5 سور",
-    "c_en": "",
+    "c_en": "5 surahs",
     "w": [
       "4 سور",
       "6 سور",
       "7 سور"
     ],
-    "w_en": [],
+    "w_en": [
+      "4 surahs",
+      "6 surahs",
+      "7 surahs"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السور التي تبدأ بـ 'الحمد لله'؟",
-    "q_en": "",
+    "q_en": "Which surahs begin with the words 'All praise is due to Allah'?",
     "c": "الفاتحة، الأنعام، الكهف، سبأ، فاطر",
-    "c_en": "",
+    "c_en": "Al-Fatihah, Al-An'am, Al-Kahf, Saba, and Fatir",
     "w": [
       "الفاتحة، البقرة، آل عمران",
       "الفاتحة، الإسراء، مريم",
       "الفاتحة، يونس، هود"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Fatihah, Al-Baqarah, and Ali 'Imran",
+      "Al-Fatihah, Al-Isra, and Maryam",
+      "Al-Fatihah, Yunus, and Hud"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد السور التي تبدأ بـ 'تبارك'؟",
-    "q_en": "",
+    "q_en": "How many surahs begin with the word 'Tabarak'?",
     "c": "2",
-    "c_en": "",
+    "c_en": "2",
     "w": [
       "3",
       "1",
       "4"
     ],
-    "w_en": [],
+    "w_en": [
+      "3",
+      "1",
+      "4"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هما السورتان اللتان تبدأان بـ 'تبارك'؟",
-    "q_en": "",
+    "q_en": "Which two surahs begin with the word 'Tabarak'?",
     "c": "الملك والفرقان",
-    "c_en": "",
+    "c_en": "Al-Mulk and Al-Furqan",
     "w": [
       "الملك والسجدة",
       "الملك والقلم",
       "الملك والحاقة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Mulk and As-Sajdah",
+      "Al-Mulk and Al-Qalam",
+      "Al-Mulk and Al-Haqqah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد السور التي تبدأ بـ 'سبح'؟",
-    "q_en": "",
+    "q_en": "How many surahs begin with a form of the word 'Sabbaha' (glorified)?",
     "c": "7 سور",
-    "c_en": "",
+    "c_en": "7 surahs",
     "w": [
       "6 سور",
       "5 سور",
       "8 سور"
     ],
-    "w_en": [],
+    "w_en": [
+      "6 surahs",
+      "5 surahs",
+      "8 surahs"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السور التي تبدأ بـ 'سبح'؟",
-    "q_en": "",
+    "q_en": "Which surahs begin with a form of the word 'Sabbaha'?",
     "c": "الإسراء، الحديد، الحشر، الصف، الجمعة، التغابن، الأعلى",
-    "c_en": "",
+    "c_en": "Al-Isra, Al-Hadid, Al-Hashr, As-Saff, Al-Jumu'ah, At-Taghabun, and Al-A'la",
     "w": [
       "الإسراء، الكهف، مريم",
       "الحديد، الحشر، الصف",
       "الأعلى، الغاشية، الفجر"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Isra, Al-Kahf, and Maryam",
+      "Al-Hadid, Al-Hashr, and As-Saff",
+      "Al-A'la, Al-Ghashiyah, and Al-Fajr"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد السور التي تبدأ بـ 'قل'؟",
-    "q_en": "",
+    "q_en": "How many surahs begin with the word 'Qul' (Say)?",
     "c": "5 سور",
-    "c_en": "",
+    "c_en": "5 surahs",
     "w": [
       "4 سور",
       "6 سور",
       "7 سور"
     ],
-    "w_en": [],
+    "w_en": [
+      "4 surahs",
+      "6 surahs",
+      "7 surahs"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السور التي تبدأ بـ 'قل'؟",
-    "q_en": "",
+    "q_en": "Which surahs begin with the word 'Qul' (Say)?",
     "c": "الكافرون، الإخلاص، الفلق، الناس، الجن",
-    "c_en": "",
+    "c_en": "Al-Kafirun, Al-Ikhlas, Al-Falaq, An-Nas, and Al-Jinn",
     "w": [
       "الكافرون، الإخلاص، الفلق، الناس",
       "الإخلاص، الفلق، الناس",
       "الكافرون، الإخلاص، الناس"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Kafirun, Al-Ikhlas, Al-Falaq, and An-Nas",
+      "Al-Ikhlas, Al-Falaq, and An-Nas",
+      "Al-Kafirun, Al-Ikhlas, and An-Nas"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد السور التي تبدأ بـ 'يا أيها النبي'؟",
-    "q_en": "",
+    "q_en": "How many surahs begin with the words 'O Prophet'?",
     "c": "5 سور",
-    "c_en": "",
+    "c_en": "5 surahs",
     "w": [
       "4 سور",
       "6 سور",
       "3 سور"
     ],
-    "w_en": [],
+    "w_en": [
+      "4 surahs",
+      "6 surahs",
+      "3 surahs"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السور التي تبدأ بـ 'يا أيها النبي'؟",
-    "q_en": "",
+    "q_en": "Which surahs begin with the words 'O Prophet'?",
     "c": "الأحزاب، الطلاق، التحريم، المزمل، المدثر",
-    "c_en": "",
+    "c_en": "Al-Ahzab, At-Talaq, At-Tahrim, Al-Muzzammil, and Al-Muddaththir",
     "w": [
       "الأحزاب، الطلاق، التحريم",
       "المزمل، المدثر",
       "الأحزاب، التحريم، المزمل"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Ahzab, At-Talaq, and At-Tahrim",
+      "Al-Muzzammil and Al-Muddaththir",
+      "Al-Ahzab, At-Tahrim, and Al-Muzzammil"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد السور التي تبدأ بـ 'يا أيها الناس'؟",
-    "q_en": "",
+    "q_en": "How many surahs begin with the words 'O mankind'?",
     "c": "2",
-    "c_en": "",
+    "c_en": "2",
     "w": [
       "3",
       "1",
       "4"
     ],
-    "w_en": [],
+    "w_en": [
+      "3",
+      "1",
+      "4"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هما السورتان اللتان تبدأان بـ 'يا أيها الناس'؟",
-    "q_en": "",
+    "q_en": "Which two surahs begin with the words 'O mankind'?",
     "c": "النساء والحج",
-    "c_en": "",
+    "c_en": "An-Nisa and Al-Hajj",
     "w": [
       "البقرة وآل عمران",
       "النساء والمائدة",
       "الحج والمؤمنون"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Baqarah and Ali 'Imran",
+      "An-Nisa and Al-Ma'idah",
+      "Al-Hajj and Al-Mu'minun"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد السور التي تبدأ بـ 'يا أيها الذين آمنوا'؟",
-    "q_en": "",
+    "q_en": "How many surahs begin with the words 'O you who have believed'?",
     "c": "89 سورة",
-    "c_en": "",
+    "c_en": "89 surahs",
     "w": [
       "85 سورة",
       "90 سورة",
       "95 سورة"
     ],
-    "w_en": [],
+    "w_en": [
+      "85 surahs",
+      "90 surahs",
+      "95 surahs"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي تبدأ بـ 'يا أيها الذين آمنوا لا تتخذوا عدوي وعدوكم أولياء'؟",
-    "q_en": "",
+    "q_en": "Which surah begins with the words 'O you who have believed, do not take My enemies and your enemies as allies'?",
     "c": "الممتحنة",
-    "c_en": "",
+    "c_en": "Al-Mumtahanah",
     "w": [
       "المجادلة",
       "الحشر",
       "الصف"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Mujadilah",
+      "Al-Hashr",
+      "As-Saff"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي تسمى سورة النساء الكبرى؟",
-    "q_en": "",
+    "q_en": "Which surah is known as 'the Greater Surah of Women'?",
     "c": "النساء",
-    "c_en": "",
+    "c_en": "An-Nisa",
     "w": [
       "الطلاق",
       "الممتحنة",
       "المجادلة"
     ],
-    "w_en": [],
+    "w_en": [
+      "At-Talaq",
+      "Al-Mumtahanah",
+      "Al-Mujadilah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
