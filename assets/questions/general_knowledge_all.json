@@ -7316,600 +7316,760 @@
   },
   {
     "q": "ما هي الغزوة التي استشهد فيها سبعون من الصحابة؟",
-    "q_en": "",
+    "q_en": "In which battle were seventy Companions martyred?",
     "c": "أحد",
-    "c_en": "",
+    "c_en": "Uhud",
     "w": [
       "بدر",
       "الخندق",
       "حنين"
     ],
-    "w_en": [],
+    "w_en": [
+      "Badr",
+      "The Trench",
+      "Hunayn"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الذي قتل حمزة بن عبد المطلب في غزوة أحد؟",
-    "q_en": "",
+    "q_en": "Who killed Hamzah ibn Abd al-Muttalib at the Battle of Uhud?",
     "c": "وحشي بن حرب",
-    "c_en": "",
+    "c_en": "Wahshi ibn Harb",
     "w": [
       "خالد بن الوليد",
       "أبو سفيان",
       "عكرمة بن أبي جهل"
     ],
-    "w_en": [],
+    "w_en": [
+      "Khalid ibn al-Walid",
+      "Abu Sufyan",
+      "Ikrimah ibn Abi Jahl"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي الغزوة التي حفر فيها المسلمون الخندق؟",
-    "q_en": "",
+    "q_en": "During which battle did the Muslims dig a trench?",
     "c": "الخندق",
-    "c_en": "",
+    "c_en": "The Battle of the Trench (Al-Khandaq)",
     "w": [
       "أحد",
       "بدر",
       "خيبر"
     ],
-    "w_en": [],
+    "w_en": [
+      "Uhud",
+      "Badr",
+      "Khaybar"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي عام هجري كانت غزوة الخندق؟",
-    "q_en": "",
+    "q_en": "In which Hijri year did the Battle of the Trench take place?",
     "c": "5 هـ",
-    "c_en": "",
+    "c_en": "5 AH",
     "w": [
       "4 هـ",
       "6 هـ",
       "3 هـ"
     ],
-    "w_en": [],
+    "w_en": [
+      "4 AH",
+      "6 AH",
+      "3 AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي الغزوة التي سميت بغزوة الأحزاب؟",
-    "q_en": "",
+    "q_en": "Which battle is also known as the Battle of the Confederates (Al-Ahzab)?",
     "c": "الخندق",
-    "c_en": "",
+    "c_en": "The Battle of the Trench",
     "w": [
       "أحد",
       "بدر",
       "حنين"
     ],
-    "w_en": [],
+    "w_en": [
+      "Uhud",
+      "Badr",
+      "Hunayn"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي عام هجري كانت غزوة خيبر؟",
-    "q_en": "",
+    "q_en": "In which Hijri year did the Battle of Khaybar take place?",
     "c": "7 هـ",
-    "c_en": "",
+    "c_en": "7 AH",
     "w": [
       "6 هـ",
       "8 هـ",
       "5 هـ"
     ],
-    "w_en": [],
+    "w_en": [
+      "6 AH",
+      "8 AH",
+      "5 AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي الذي أعطاه النبي صلى الله عليه وسلم الراية في خيبر؟",
-    "q_en": "",
+    "q_en": "Which Companion was given the banner by the Prophet at Khaybar?",
     "c": "علي بن أبي طالب",
-    "c_en": "",
+    "c_en": "Ali ibn Abi Talib",
     "w": [
       "عمر بن الخطاب",
       "أبو بكر الصديق",
       "الزبير بن العوام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Umar ibn al-Khattab",
+      "Abu Bakr As-Siddiq",
+      "Az-Zubayr ibn al-Awwam"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو الحصن الذي فتحه علي بن أبي طالب في خيبر؟",
-    "q_en": "",
+    "q_en": "Which fortress did Ali ibn Abi Talib capture at Khaybar?",
     "c": "حصن خيبر",
-    "c_en": "",
+    "c_en": "The Fortress of Khaybar",
     "w": [
       "حصن القموص",
       "حصن الصعب",
       "حصن النطاة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Qamus Fortress",
+      "As-Sa'b Fortress",
+      "An-Natat Fortress"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي عام هجري كان فتح مكة؟",
-    "q_en": "",
+    "q_en": "In which Hijri year was Makkah conquered?",
     "c": "8 هـ",
-    "c_en": "",
+    "c_en": "8 AH",
     "w": [
       "7 هـ",
       "9 هـ",
       "10 هـ"
     ],
-    "w_en": [],
+    "w_en": [
+      "7 AH",
+      "9 AH",
+      "10 AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم كان عدد جيش المسلمين في فتح مكة؟",
-    "q_en": "",
+    "q_en": "How large was the Muslim army at the Conquest of Makkah?",
     "c": "10,000",
-    "c_en": "",
+    "c_en": "10,000",
     "w": [
       "5,000",
       "8,000",
       "12,000"
     ],
-    "w_en": [],
+    "w_en": [
+      "5,000",
+      "8,000",
+      "12,000"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الذي دخل مكة على فرسه والنبي صلى الله عليه وسلم معه؟",
-    "q_en": "",
+    "q_en": "Who entered Makkah riding his horse alongside the Prophet?",
     "c": "أبو بكر الصديق",
-    "c_en": "",
+    "c_en": "Abu Bakr As-Siddiq",
     "w": [
       "عمر بن الخطاب",
       "علي بن أبي طالب",
       "خالد بن الوليد"
     ],
-    "w_en": [],
+    "w_en": [
+      "Umar ibn al-Khattab",
+      "Ali ibn Abi Talib",
+      "Khalid ibn al-Walid"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي الغزوة التي كانت بعد فتح مكة؟",
-    "q_en": "",
+    "q_en": "Which battle took place after the Conquest of Makkah?",
     "c": "حنين",
-    "c_en": "",
+    "c_en": "Hunayn",
     "w": [
       "تبوك",
       "خيبر",
       "الطائف"
     ],
-    "w_en": [],
+    "w_en": [
+      "Tabuk",
+      "Khaybar",
+      "Ta'if"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي عام هجري كانت غزوة حنين؟",
-    "q_en": "",
+    "q_en": "In which Hijri year did the Battle of Hunayn take place?",
     "c": "8 هـ",
-    "c_en": "",
+    "c_en": "8 AH",
     "w": [
       "9 هـ",
       "7 هـ",
       "10 هـ"
     ],
-    "w_en": [],
+    "w_en": [
+      "9 AH",
+      "7 AH",
+      "10 AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الذي ثبت مع النبي صلى الله عليه وسلم في غزوة حنين؟",
-    "q_en": "",
+    "q_en": "Who stood firm alongside the Prophet during the Battle of Hunayn?",
     "c": "العباس بن عبد المطلب",
-    "c_en": "",
+    "c_en": "Al-Abbas ibn Abd al-Muttalib",
     "w": [
       "أبو بكر الصديق",
       "عمر بن الخطاب",
       "علي بن أبي طالب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr As-Siddiq",
+      "Umar ibn al-Khattab",
+      "Ali ibn Abi Talib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السنة التي حج فيها النبي صلى الله عليه وسلم حجة الوداع؟",
-    "q_en": "",
+    "q_en": "In which year did the Prophet perform the Farewell Hajj?",
     "c": "10 هـ",
-    "c_en": "",
+    "c_en": "10 AH",
     "w": [
       "9 هـ",
       "11 هـ",
       "8 هـ"
     ],
-    "w_en": [],
+    "w_en": [
+      "9 AH",
+      "11 AH",
+      "8 AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي مكان خطب النبي صلى الله عليه وسلم خطبة الوداع؟",
-    "q_en": "",
+    "q_en": "Where did the Prophet deliver the Farewell Sermon?",
     "c": "عرفة",
-    "c_en": "",
+    "c_en": "Arafah",
     "w": [
       "منى",
       "مزدلفة",
       "المسجد الحرام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Mina",
+      "Muzdalifah",
+      "Al-Masjid al-Haram"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي آخر وصية للنبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "What were the Prophet's final instructions?",
     "c": "الصلاة الصلاة وما ملكت أيمانكم",
-    "c_en": "",
+    "c_en": "The prayer, the prayer, and those under your care",
     "w": [
       "الزكاة",
       "الجهاد",
       "الصيام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Zakah",
+      "Jihad",
+      "Fasting"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي شهر توفي النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "In which month did the Prophet pass away?",
     "c": "ربيع الأول",
-    "c_en": "",
+    "c_en": "Rabi' al-Awwal",
     "w": [
       "رمضان",
       "محرم",
       "صفر"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ramadan",
+      "Muharram",
+      "Safar"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم كان عمر النبي صلى الله عليه وسلم عند وفاته؟",
-    "q_en": "",
+    "q_en": "How old was the Prophet when he passed away?",
     "c": "63 سنة",
-    "c_en": "",
+    "c_en": "63 years old",
     "w": [
       "60 سنة",
       "65 سنة",
       "62 سنة"
     ],
-    "w_en": [],
+    "w_en": [
+      "60 years old",
+      "65 years old",
+      "62 years old"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "أين دفن النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "Where was the Prophet buried?",
     "c": "في حجرة عائشة",
-    "c_en": "",
+    "c_en": "In the chamber of Aishah",
     "w": [
       "في البقيع",
       "في مكة",
       "في الطائف"
     ],
-    "w_en": [],
+    "w_en": [
+      "In Al-Baqi Cemetery",
+      "In Makkah",
+      "In Ta'if"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الذي غسل النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "Who washed the Prophet's body after his death?",
     "c": "علي بن أبي طالب",
-    "c_en": "",
+    "c_en": "Ali ibn Abi Talib",
     "w": [
       "أبو بكر الصديق",
       "عمر بن الخطاب",
       "عثمان بن عفان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr As-Siddiq",
+      "Umar ibn al-Khattab",
+      "Uthman ibn Affan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم دامت خلافة أبي بكر الصديق؟",
-    "q_en": "",
+    "q_en": "How long did the caliphate of Abu Bakr As-Siddiq last?",
     "c": "سنتان",
-    "c_en": "",
+    "c_en": "Two years",
     "w": [
       "3 سنوات",
       "4 سنوات",
       "5 سنوات"
     ],
-    "w_en": [],
+    "w_en": [
+      "Three years",
+      "Four years",
+      "Five years"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الذي قاتل المرتدين في عهد أبي بكر الصديق؟",
-    "q_en": "",
+    "q_en": "Who fought the apostate groups during the caliphate of Abu Bakr As-Siddiq?",
     "c": "خالد بن الوليد",
-    "c_en": "",
+    "c_en": "Khalid ibn al-Walid",
     "w": [
       "سعد بن أبي وقاص",
       "أبو عبيدة بن الجراح",
       "عمرو بن العاص"
     ],
-    "w_en": [],
+    "w_en": [
+      "Sa'd ibn Abi Waqqas",
+      "Abu Ubaydah ibn al-Jarrah",
+      "Amr ibn al-As"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الذي جمع القرآن في عهد أبي بكر الصديق؟",
-    "q_en": "",
+    "q_en": "Who compiled the Quran during the caliphate of Abu Bakr As-Siddiq?",
     "c": "زيد بن ثابت",
-    "c_en": "",
+    "c_en": "Zayd ibn Thabit",
     "w": [
       "أبي بن كعب",
       "عبد الله بن مسعود",
       "عثمان بن عفان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ubayy ibn Ka'b",
+      "Abdullah ibn Mas'ud",
+      "Uthman ibn Affan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم دامت خلافة عمر بن الخطاب؟",
-    "q_en": "",
+    "q_en": "How long did the caliphate of Umar ibn al-Khattab last?",
     "c": "10 سنوات",
-    "c_en": "",
+    "c_en": "10 years",
     "w": [
       "12 سنة",
       "8 سنوات",
       "6 سنوات"
     ],
-    "w_en": [],
+    "w_en": [
+      "12 years",
+      "8 years",
+      "6 years"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو أول من وضع التاريخ الهجري؟",
-    "q_en": "",
+    "q_en": "Who first established the Hijri calendar?",
     "c": "عمر بن الخطاب",
-    "c_en": "",
+    "c_en": "Umar ibn al-Khattab",
     "w": [
       "أبو بكر الصديق",
       "عثمان بن عفان",
       "علي بن أبي طالب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr As-Siddiq",
+      "Uthman ibn Affan",
+      "Ali ibn Abi Talib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو أول من دون الدواوين في الإسلام؟",
-    "q_en": "",
+    "q_en": "Who first established the administrative registers (diwans) in Islam?",
     "c": "عمر بن الخطاب",
-    "c_en": "",
+    "c_en": "Umar ibn al-Khattab",
     "w": [
       "أبو بكر الصديق",
       "معاوية بن أبي سفيان",
       "عبد الملك بن مروان"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr As-Siddiq",
+      "Mu'awiyah ibn Abi Sufyan",
+      "Abd al-Malik ibn Marwan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو أول من فتح مصر؟",
-    "q_en": "",
+    "q_en": "Who first conquered Egypt for the Muslims?",
     "c": "عمرو بن العاص",
-    "c_en": "",
+    "c_en": "Amr ibn al-As",
     "w": [
       "خالد بن الوليد",
       "سعد بن أبي وقاص",
       "أبو عبيدة بن الجراح"
     ],
-    "w_en": [],
+    "w_en": [
+      "Khalid ibn al-Walid",
+      "Sa'd ibn Abi Waqqas",
+      "Abu Ubaydah ibn al-Jarrah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي عام هجري فتحت مصر؟",
-    "q_en": "",
+    "q_en": "In which Hijri year was Egypt conquered?",
     "c": "20 هـ",
-    "c_en": "",
+    "c_en": "20 AH",
     "w": [
       "18 هـ",
       "22 هـ",
       "15 هـ"
     ],
-    "w_en": [],
+    "w_en": [
+      "18 AH",
+      "22 AH",
+      "15 AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الذي فتح بلاد فارس؟",
-    "q_en": "",
+    "q_en": "Who led the conquest of Persia?",
     "c": "سعد بن أبي وقاص",
-    "c_en": "",
+    "c_en": "Sa'd ibn Abi Waqqas",
     "w": [
       "خالد بن الوليد",
       "عمرو بن العاص",
       "المثنى بن حارثة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Khalid ibn al-Walid",
+      "Amr ibn al-As",
+      "Al-Muthanna ibn Harithah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي معركة هزم المسلمون الفرس نهائياً؟",
-    "q_en": "",
+    "q_en": "In which battle were the Persians decisively defeated by the Muslims?",
     "c": "القادسية",
-    "c_en": "",
+    "c_en": "The Battle of al-Qadisiyyah",
     "w": [
       "اليرموك",
       "نهاوند",
       "أجنادين"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Battle of Yarmouk",
+      "The Battle of Nahavand",
+      "The Battle of Ajnadayn"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم دامت خلافة عثمان بن عفان؟",
-    "q_en": "",
+    "q_en": "How long did the caliphate of Uthman ibn Affan last?",
     "c": "12 سنة",
-    "c_en": "",
+    "c_en": "12 years",
     "w": [
       "10 سنوات",
       "14 سنة",
       "8 سنوات"
     ],
-    "w_en": [],
+    "w_en": [
+      "10 years",
+      "14 years",
+      "8 years"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الذي جمع الناس على مصحف واحد؟",
-    "q_en": "",
+    "q_en": "Who brought the people together upon one standardized Quranic codex?",
     "c": "عثمان بن عفان",
-    "c_en": "",
+    "c_en": "Uthman ibn Affan",
     "w": [
       "أبو بكر الصديق",
       "عمر بن الخطاب",
       "علي بن أبي طالب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr As-Siddiq",
+      "Umar ibn al-Khattab",
+      "Ali ibn Abi Talib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد المصاحف التي كتبت في عهد عثمان بن عفان؟",
-    "q_en": "",
+    "q_en": "How many copies of the Quran were prepared during the caliphate of Uthman ibn Affan?",
     "c": "7",
-    "c_en": "",
+    "c_en": "7",
     "w": [
       "5",
       "6",
       "8"
     ],
-    "w_en": [],
+    "w_en": [
+      "5",
+      "6",
+      "8"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم دامت خلافة علي بن أبي طالب؟",
-    "q_en": "",
+    "q_en": "How long did the caliphate of Ali ibn Abi Talib last?",
     "c": "6 سنوات",
-    "c_en": "",
+    "c_en": "6 years",
     "w": [
       "4 سنوات",
       "5 سنوات",
       "7 سنوات"
     ],
-    "w_en": [],
+    "w_en": [
+      "4 years",
+      "5 years",
+      "7 years"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي المعركة التي وقعت بين علي ومعاوية؟",
-    "q_en": "",
+    "q_en": "Which battle took place between Ali and Mu'awiyah?",
     "c": "صفين",
-    "c_en": "",
+    "c_en": "Siffin",
     "w": [
       "الجمل",
       "النهروان",
       "كربلاء"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Battle of the Camel",
+      "An-Nahrawan",
+      "Karbala"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي عام هجري وقعت معركة صفين؟",
-    "q_en": "",
+    "q_en": "In which Hijri year did the Battle of Siffin take place?",
     "c": "37 هـ",
-    "c_en": "",
+    "c_en": "37 AH",
     "w": [
       "35 هـ",
       "36 هـ",
       "38 هـ"
     ],
-    "w_en": [],
+    "w_en": [
+      "35 AH",
+      "36 AH",
+      "38 AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي المعركة التي وقعت بين علي وعائشة؟",
-    "q_en": "",
+    "q_en": "Which battle took place between Ali and Aishah's supporters?",
     "c": "الجمل",
-    "c_en": "",
+    "c_en": "The Battle of the Camel (Al-Jamal)",
     "w": [
       "صفين",
       "النهروان",
       "كربلاء"
     ],
-    "w_en": [],
+    "w_en": [
+      "Siffin",
+      "An-Nahrawan",
+      "Karbala"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي عام هجري وقعت معركة الجمل؟",
-    "q_en": "",
+    "q_en": "In which Hijri year did the Battle of the Camel take place?",
     "c": "36 هـ",
-    "c_en": "",
+    "c_en": "36 AH",
     "w": [
       "35 هـ",
       "37 هـ",
       "38 هـ"
     ],
-    "w_en": [],
+    "w_en": [
+      "35 AH",
+      "37 AH",
+      "38 AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي المعركة التي وقعت بين علي والخوارج؟",
-    "q_en": "",
+    "q_en": "Which battle took place between Ali and the Kharijites?",
     "c": "النهروان",
-    "c_en": "",
+    "c_en": "An-Nahrawan",
     "w": [
       "صفين",
       "الجمل",
       "كربلاء"
     ],
-    "w_en": [],
+    "w_en": [
+      "Siffin",
+      "The Battle of the Camel",
+      "Karbala"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
