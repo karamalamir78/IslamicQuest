@@ -1996,600 +1996,760 @@
   },
   {
     "q": "كم دامت خلافة أبو بكر الصديق؟",
-    "q_en": "",
+    "q_en": "How long did the caliphate of Abu Bakr As-Siddiq last?",
     "c": "سنتان",
-    "c_en": "",
+    "c_en": "Two years",
     "w": [
       "عشر سنوات",
       "اثنا عشر",
       "ست سنوات"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ten years",
+      "Twelve years",
+      "Six years"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما المسجد الذي استشهد فيه علي بن أبي طالب؟",
-    "q_en": "",
+    "q_en": "In which mosque was Ali ibn Abi Talib martyred?",
     "c": "مسجد الكوفة",
-    "c_en": "",
+    "c_en": "The Mosque of Kufa",
     "w": [
       "المسجد النبوي",
       "مسجد قباء",
       "المسجد الحرام"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Prophet's Mosque",
+      "Quba Mosque",
+      "Al-Masjid al-Haram"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من الذي لقبه الرسول الكريم بالطيب المطيب؟",
-    "q_en": "",
+    "q_en": "Whom did the noble Messenger nickname 'the good and purified one'?",
     "c": "عمار بن ياسر",
-    "c_en": "",
+    "c_en": "Ammar ibn Yasir",
     "w": [
       "بلال بن رباح",
       "سلمان الفارسي",
       "صهيب الرومي"
     ],
-    "w_en": [],
+    "w_en": [
+      "Bilal ibn Rabah",
+      "Salman al-Farisi",
+      "Suhayb ar-Rumi"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو الحج الأصغر؟",
-    "q_en": "",
+    "q_en": "What is the 'lesser pilgrimage'?",
     "c": "العمرة",
-    "c_en": "",
+    "c_en": "Umrah",
     "w": [
       "الطواف",
       "السعي",
       "الوقوف بعرفة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Tawaf (circumambulation)",
+      "Sa'i (walking between Safa and Marwah)",
+      "Standing at Arafah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من الذي قتل مسيلمة الكذاب؟",
-    "q_en": "",
+    "q_en": "Who killed Musaylimah the Liar?",
     "c": "وحشي بن حرب وأبو دجانة",
-    "c_en": "",
+    "c_en": "Wahshi ibn Harb and Abu Dujanah",
     "w": [
       "خالد بن الوليد",
       "عكرمة بن أبي جهل",
       "الزبير بن العوام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Khalid ibn al-Walid",
+      "Ikrimah ibn Abi Jahl",
+      "Az-Zubayr ibn al-Awwam"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أعظم سورة في القرآن الكريم؟",
-    "q_en": "",
+    "q_en": "Which is the greatest surah in the Noble Quran?",
     "c": "الفاتحة",
-    "c_en": "",
+    "c_en": "Al-Fatihah",
     "w": [
       "البقرة",
       "الإخلاص",
       "آية الكرسي"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Baqarah",
+      "Al-Ikhlas",
+      "Ayat al-Kursi"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي لا تحوي حرف الميم؟",
-    "q_en": "",
+    "q_en": "Which surah contains no letter Meem (م)?",
     "c": "سورة الكوثر",
-    "c_en": "",
+    "c_en": "Surah Al-Kawthar",
     "w": [
       "سورة الإخلاص",
       "سورة الفلق",
       "سورة الناس"
     ],
-    "w_en": [],
+    "w_en": [
+      "Surah Al-Ikhlas",
+      "Surah Al-Falaq",
+      "Surah An-Nas"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أحب رجلين إلى الله تعالى؟",
-    "q_en": "",
+    "q_en": "Who were the two men most beloved to Allah Almighty?",
     "c": "عمر بن الخطاب، عمرو بن هشام",
-    "c_en": "",
+    "c_en": "Umar ibn al-Khattab and Amr ibn Hisham",
     "w": [
       "أبو بكر، عمر",
       "عثمان، علي",
       "حمزة، العباس"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Bakr and Umar",
+      "Uthman and Ali",
+      "Hamzah and al-Abbas"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو الصحابي المستجاب الدعاء؟",
-    "q_en": "",
+    "q_en": "Which Companion's supplications were answered?",
     "c": "سعد بن أبي وقاص",
-    "c_en": "",
+    "c_en": "Sa'd ibn Abi Waqqas",
     "w": [
       "سعيد بن زيد",
       "طلحة بن عبيد الله",
       "الزبير بن العوام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Sa'id ibn Zayd",
+      "Talhah ibn Ubaydullah",
+      "Az-Zubayr ibn al-Awwam"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هي السورة التي تسمى سورة المنافقين؟",
-    "q_en": "",
+    "q_en": "Which surah is called Surah al-Munafiqun (The Hypocrites)?",
     "c": "التوبة",
-    "c_en": "",
+    "c_en": "At-Tawbah",
     "w": [
       "المنافقون",
       "الأحزاب",
       "محمد"
     ],
-    "w_en": [],
+    "w_en": [
+      "Al-Munafiqun",
+      "Al-Ahzab",
+      "Muhammad"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد السور التي افتتحت بثلاثة أحرف؟",
-    "q_en": "",
+    "q_en": "How many surahs begin with three separate letters?",
     "c": "13 سورة",
-    "c_en": "",
+    "c_en": "13 surahs",
     "w": [
       "14 سورة",
       "15 سورة",
       "12 سورة"
     ],
-    "w_en": [],
+    "w_en": [
+      "14 surahs",
+      "15 surahs",
+      "12 surahs"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد المواضع التي أقسم الله بنفسه في القرآن؟",
-    "q_en": "",
+    "q_en": "How many places in the Quran does Allah swear by Himself?",
     "c": "سبعة مواضع",
-    "c_en": "",
+    "c_en": "Seven places",
     "w": [
       "ثمانية مواضع",
       "ستة مواضع",
       "عشرة مواضع"
     ],
-    "w_en": [],
+    "w_en": [
+      "Eight places",
+      "Six places",
+      "Ten places"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي الغزوات أسرت الشيماء أخت الرسول صلى الله عليه وسلم من الرضاعة؟",
-    "q_en": "",
+    "q_en": "During which battle was ash-Shayma, the foster sister of the Messenger of Allah, captured?",
     "c": "غزوة حنين",
-    "c_en": "",
+    "c_en": "The Battle of Hunayn",
     "w": [
       "غزوة بدر",
       "غزوة أحد",
       "غزوة خيبر"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Battle of Badr",
+      "The Battle of Uhud",
+      "The Battle of Khaybar"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من أسد الله؟",
-    "q_en": "",
+    "q_en": "Who is known as the Lion of Allah?",
     "c": "حمزة بن عبد المطلب",
-    "c_en": "",
+    "c_en": "Hamzah ibn Abd al-Muttalib",
     "w": [
       "علي بن أبي طالب",
       "خالد بن الوليد",
       "الزبير بن العوام"
     ],
-    "w_en": [],
+    "w_en": [
+      "Ali ibn Abi Talib",
+      "Khalid ibn al-Walid",
+      "Az-Zubayr ibn al-Awwam"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من الذي اهتز لموته عرش الرحمن؟",
-    "q_en": "",
+    "q_en": "Whose death caused the Throne of the Most Merciful to shake?",
     "c": "سعد بن معاذ",
-    "c_en": "",
+    "c_en": "Sa'd ibn Mu'adh",
     "w": [
       "سعد بن عبادة",
       "أسيد بن حضير",
       "عبادة بن الصامت"
     ],
-    "w_en": [],
+    "w_en": [
+      "Sa'd ibn Ubadah",
+      "Usayd ibn Hudayr",
+      "Ubadah ibn as-Samit"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هو النجاشي؟",
-    "q_en": "",
+    "q_en": "Who was An-Najashi (the Negus)?",
     "c": "مصحمه 'أصحم' ومعناه بالعربية عطيه",
-    "c_en": "",
+    "c_en": "Mushahimah, known as Ashamah; the name is said to mean 'his gift' in Arabic",
     "w": [
       "ملك الروم",
       "ملك الفرس",
       "ملك مصر"
     ],
-    "w_en": [],
+    "w_en": [
+      "The king of the Romans",
+      "The king of Persia",
+      "The king of Egypt"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هي المجادلة ومن زوجها؟",
-    "q_en": "",
+    "q_en": "Who was the woman who pleaded her case, and who was her husband?",
     "c": "خولة بنت ثعلبة زوجها أوس",
-    "c_en": "",
+    "c_en": "Khawlah bint Tha'labah; her husband was Aws",
     "w": [
       "خولة بنت الأزور",
       "أسماء بنت يزيد",
       "أم سلمة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Khawlah bint al-Azwar",
+      "Asma bint Yazid",
+      "Umm Salamah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من كبير المنافقين في الإسلام؟",
-    "q_en": "",
+    "q_en": "Who was the chief of the hypocrites in Islam?",
     "c": "عبدالله بن أبي (ابن سلول)",
-    "c_en": "",
+    "c_en": "Abdullah ibn Ubayy (Ibn Salul)",
     "w": [
       "عبدالله بن أُبي",
       "أبو عامر الراهب",
       "الجلاس بن سويد"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abdullah ibn Ubayy",
+      "Abu Amir the Monk",
+      "Al-Jallas ibn Suwayd"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هم الثلاثة الذين تخلفوا عن غزوة تبوك؟",
-    "q_en": "",
+    "q_en": "Who were the three men who stayed behind from the expedition to Tabuk?",
     "c": "كعب بن مالك، مرارة بن الربيع، هلال بن أمية",
-    "c_en": "",
+    "c_en": "Ka'b ibn Malik, Murarah ibn ar-Rabi', and Hilal ibn Umayyah",
     "w": [
       "أبو ذر، سلمان، صهيب",
       "خالد، سعد، أبو عبيدة",
       "ابن عباس، ابن عمر، ابن عمرو"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abu Dharr, Salman, and Suhayb",
+      "Khalid, Sa'd, and Abu Ubaydah",
+      "Ibn Abbas, Ibn Umar, and Ibn Amr"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "على من يطلق لقب ابن الذبيحين؟",
-    "q_en": "",
+    "q_en": "Who is given the title 'son of the two intended sacrifices'?",
     "c": "على الرسول صلى الله عليه وسلم",
-    "c_en": "",
+    "c_en": "The Messenger of Allah (peace and blessings be upon him)",
     "w": [
       "على إسماعيل عليه السلام",
       "على إسحاق عليه السلام",
       "على عبد الله بن عبد المطلب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Isma'il (Ishmael), peace be upon him",
+      "Ishaq (Isaac), peace be upon him",
+      "Abdullah ibn Abd al-Muttalib"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد أبواب النار؟",
-    "q_en": "",
+    "q_en": "How many gates does Hell have?",
     "c": "سبعة أبواب",
-    "c_en": "",
+    "c_en": "Seven gates",
     "w": [
       "ثمانية أبواب",
       "ستة أبواب",
       "تسعة أبواب"
     ],
-    "w_en": [],
+    "w_en": [
+      "Eight gates",
+      "Six gates",
+      "Nine gates"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد الأنبياء؟",
-    "q_en": "",
+    "q_en": "How many prophets were there?",
     "c": "124000",
-    "c_en": "",
+    "c_en": "124,000",
     "w": [
       "313",
       "25",
       "1000"
     ],
-    "w_en": [],
+    "w_en": [
+      "313",
+      "25",
+      "1,000"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من الغلام الذي كان يرافق السيدة خديجة قبل أن تتزوج الرسول صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "What was the name of the young man who accompanied Lady Khadijah before she married the Messenger of Allah?",
     "c": "ميسره",
-    "c_en": "",
+    "c_en": "Maysarah",
     "w": [
       "زيد بن حارثة",
       "بلال بن رباح",
       "عمار بن ياسر"
     ],
-    "w_en": [],
+    "w_en": [
+      "Zayd ibn Harithah",
+      "Bilal ibn Rabah",
+      "Ammar ibn Yasir"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هم الأنصار؟",
-    "q_en": "",
+    "q_en": "Who were the Ansar (the Helpers)?",
     "c": "الخزرج وهي قبيلة عربية من الأزد",
-    "c_en": "",
+    "c_en": "The Khazraj, an Arab tribe from the Azd",
     "w": [
       "قريش",
       "ثقيف",
       "هوازن"
     ],
-    "w_en": [],
+    "w_en": [
+      "Quraysh",
+      "Thaqif",
+      "Hawazin"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "أين يوجد قبر النبي هود؟",
-    "q_en": "",
+    "q_en": "Where is the grave of Prophet Hud said to be located?",
     "c": "في حضر موت",
-    "c_en": "",
+    "c_en": "In Hadramawt",
     "w": [
       "في مكة",
       "في المدينة",
       "في القدس"
     ],
-    "w_en": [],
+    "w_en": [
+      "In Makkah",
+      "In Madinah",
+      "In Jerusalem"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما أخر سورة نزلت كاملة؟",
-    "q_en": "",
+    "q_en": "Which was the last surah to be revealed in its entirety?",
     "c": "المدثر",
-    "c_en": "",
+    "c_en": "Al-Muddaththir",
     "w": [
       "النصر",
       "الفاتحة",
       "البقرة"
     ],
-    "w_en": [],
+    "w_en": [
+      "An-Nasr",
+      "Al-Fatihah",
+      "Al-Baqarah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هي أم المؤمنين الصوامة القوامة؟",
-    "q_en": "",
+    "q_en": "Which Mother of the Believers was known for frequent fasting and night prayers?",
     "c": "حفصة بنت عمر",
-    "c_en": "",
+    "c_en": "Hafsah bint Umar",
     "w": [
       "عائشة بنت أبي بكر",
       "أم سلمة",
       "زينب بنت جحش"
     ],
-    "w_en": [],
+    "w_en": [
+      "Aishah bint Abi Bakr",
+      "Umm Salamah",
+      "Zaynab bint Jahsh"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من الذي افتداه الرسول صلى الله عليه وسلم بأبويه يوم أحد؟",
-    "q_en": "",
+    "q_en": "For whom did the Messenger of Allah say he would ransom his parents on the Day of Uhud?",
     "c": "سعد بن أبي وقاص",
-    "c_en": "",
+    "c_en": "Sa'd ibn Abi Waqqas",
     "w": [
       "طلحة بن عبيد الله",
       "الزبير بن العوام",
       "عبد الرحمن بن عوف"
     ],
-    "w_en": [],
+    "w_en": [
+      "Talhah ibn Ubaydullah",
+      "Az-Zubayr ibn al-Awwam",
+      "Abd ar-Rahman ibn Awf"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد الملائكة الذين قاتلوا مع الرسول صلى الله عليه وسلم والمسلمين في بدر؟",
-    "q_en": "",
+    "q_en": "How many angels fought alongside the Messenger of Allah and the Muslims at Badr?",
     "c": "5000",
-    "c_en": "",
+    "c_en": "5,000",
     "w": [
       "3000",
       "1000",
       "4000"
     ],
-    "w_en": [],
+    "w_en": [
+      "3,000",
+      "1,000",
+      "4,000"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "أين تقع الأعراف؟",
-    "q_en": "",
+    "q_en": "Where is Al-A'raf located?",
     "c": "بين الجنة والنار",
-    "c_en": "",
+    "c_en": "Between Paradise and Hell",
     "w": [
       "في السماء السابعة",
       "في الأرض",
       "في البحر"
     ],
-    "w_en": [],
+    "w_en": [
+      "In the seventh heaven",
+      "On Earth",
+      "In the sea"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما اسم امرأة لوط؟",
-    "q_en": "",
+    "q_en": "What was the name of Lot's wife?",
     "c": "والهة",
-    "c_en": "",
+    "c_en": "Waliha",
     "w": [
       "والغة",
       "رحيل",
       "حنة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Waliqah",
+      "Rahil",
+      "Hannah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما اسم امرأة نوح؟",
-    "q_en": "",
+    "q_en": "What was the name of Noah's wife?",
     "c": "والغة",
-    "c_en": "",
+    "c_en": "Waliqah",
     "w": [
       "والهة",
       "رحيل",
       "حنة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Waliha",
+      "Rahil",
+      "Hannah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من قاتل الحسين في كربلاء؟",
-    "q_en": "",
+    "q_en": "Who fought against Husayn at Karbala?",
     "c": "عمر بن سعد بن أبي وقاص",
-    "c_en": "",
+    "c_en": "Umar ibn Sa'd ibn Abi Waqqas",
     "w": [
       "يزيد بن معاوية",
       "عبيد الله بن زياد",
       "شمر بن ذي الجوشن"
     ],
-    "w_en": [],
+    "w_en": [
+      "Yazid ibn Mu'awiyah",
+      "Ubaydullah ibn Ziyad",
+      "Shimr ibn Dhil-Jawshan"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما اسم والدة مريم العذراء؟",
-    "q_en": "",
+    "q_en": "What was the name of the mother of the Virgin Mary?",
     "c": "حنة",
-    "c_en": "",
+    "c_en": "Hannah",
     "w": [
       "والهة",
       "والغة",
       "رحيل"
     ],
-    "w_en": [],
+    "w_en": [
+      "Waliha",
+      "Waliqah",
+      "Rahil"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "كم عدد غزوات النبي صلى الله عليه وسلم؟",
-    "q_en": "",
+    "q_en": "How many military expeditions did the Prophet personally participate in?",
     "c": "27 غزوة",
-    "c_en": "",
+    "c_en": "27 expeditions",
     "w": [
       "25 غزوة",
       "30 غزوة",
       "20 غزوة"
     ],
-    "w_en": [],
+    "w_en": [
+      "25 expeditions",
+      "30 expeditions",
+      "20 expeditions"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو أول مسجد في الإسلام؟",
-    "q_en": "",
+    "q_en": "What was the first mosque in Islam?",
     "c": "مسجد قباء",
-    "c_en": "",
+    "c_en": "Quba Mosque",
     "w": [
       "المسجد النبوي",
       "المسجد الحرام",
       "المسجد الأقصى"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Prophet's Mosque",
+      "Al-Masjid al-Haram",
+      "Al-Aqsa Mosque"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من هي الصحابية التي استطاعت أن تخلص أخوها من الأسر؟",
-    "q_en": "",
+    "q_en": "Which female Companion managed to free her brother from captivity?",
     "c": "خولة بنت الأزور",
-    "c_en": "",
+    "c_en": "Khawlah bint al-Azwar",
     "w": [
       "خولة بنت ثعلبة",
       "أسماء بنت يزيد",
       "أم سلمة"
     ],
-    "w_en": [],
+    "w_en": [
+      "Khawlah bint Tha'labah",
+      "Asma bint Yazid",
+      "Umm Salamah"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "في أي سنة حج النبي صلى الله عليه وسلم حجة الوداع؟",
-    "q_en": "",
+    "q_en": "In which year did the Prophet perform the Farewell Hajj?",
     "c": "السنة العاشرة",
-    "c_en": "",
+    "c_en": "The tenth year AH",
     "w": [
       "السنة التاسعة",
       "السنة الحادية عشرة",
       "السنة الثانية عشرة"
     ],
-    "w_en": [],
+    "w_en": [
+      "The ninth year AH",
+      "The eleventh year AH",
+      "The twelfth year AH"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "ما هو يوم السبع؟",
-    "q_en": "",
+    "q_en": "What is the Day of the Seven?",
     "c": "يوم القيامة",
-    "c_en": "",
+    "c_en": "The Day of Resurrection",
     "w": [
       "يوم عرفة",
       "يوم بدر",
       "يوم الفتح"
     ],
-    "w_en": [],
+    "w_en": [
+      "The Day of Arafah",
+      "The Day of Badr",
+      "The Day of the Conquest"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
   },
   {
     "q": "من الذي أودي مزمار من مزامير آل داود؟",
-    "q_en": "",
+    "q_en": "Which Companion was blessed with a beautiful voice like one of the instruments of the family of Dawud?",
     "c": "أبو موسى الأشعري",
-    "c_en": "",
+    "c_en": "Abu Musa al-Ash'ari",
     "w": [
       "عبد الله بن مسعود",
       "أبي بن كعب",
       "زيد بن ثابت"
     ],
-    "w_en": [],
+    "w_en": [
+      "Abdullah ibn Mas'ud",
+      "Ubayy ibn Ka'b",
+      "Zayd ibn Thabit"
+    ],
     "e": "",
     "e_en": "",
     "source": "user_question_bank"
