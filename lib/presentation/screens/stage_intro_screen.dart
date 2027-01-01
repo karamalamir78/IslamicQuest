@@ -8,7 +8,8 @@ import '../../game/quiz_controller.dart';
 import 'quiz_screen.dart';
 
 class StageIntroScreen extends StatelessWidget {
-  const StageIntroScreen({super.key});
+  const StageIntroScreen({super.key, this.stageNumber});
+  final int? stageNumber;
 
 
   @override
@@ -16,12 +17,12 @@ class StageIntroScreen extends StatelessWidget {
     final QuizController quizController = context.watch<QuizController>();
     final l10n = context.l10n;
     final bool isArabic = context.watch<LocaleController>().isArabic;
-    final int stageNumber = quizController.currentStageNumber;
+    final int stage = stageNumber ?? quizController.currentStageNumber;
     final String categoryName = isArabic ? 'الثقافة الإسلامية العامة' : 'General Islamic Knowledge';
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(l10n.stageLabel(stageNumber)),
+        title: Text(l10n.stageLabel(stage)),
       ),
       body: SafeArea(
         child: Padding(
@@ -69,7 +70,7 @@ class StageIntroScreen extends StatelessWidget {
                       child: Text(
                         l10n.stageRulesSummary(
                           GameConstants.questionsPerStage,
-                          GameConstants.passThresholdForStage(stageNumber),
+                          GameConstants.passThresholdForStage(stage),
                         ),
                         style:
                             Theme.of(context).textTheme.titleMedium?.copyWith(
@@ -83,7 +84,7 @@ class StageIntroScreen extends StatelessWidget {
               const Spacer(),
               ElevatedButton(
                 onPressed: () async {
-                  await quizController.startStage(stageNumber: stageNumber);
+                  await quizController.startStage(stageNumber: stage);
                   if (!context.mounted) return;
                   Navigator.of(context).pushReplacement(
                     MaterialPageRoute<void>(builder: (_) => const QuizScreen()),
