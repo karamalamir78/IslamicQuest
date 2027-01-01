@@ -92,8 +92,22 @@ void main() {
     }
     expect(controller.stageCompleted, isTrue);
     expect(controller.lastStageResult?.passed, isFalse);
-    expect(controller.activePoolIndex, 0);
+    expect(controller.activePoolIndex, 1);
     expect(controller.progress.totalScore, 0);
+    final firstAttempt = await repository.loadPool(
+      categoryId: GameConstants.categories.first.id,
+      poolIndex: 0,
+    );
+    final retryAttempt = await repository.loadPool(
+      categoryId: GameConstants.categories.first.id,
+      poolIndex: 1,
+    );
+    expect(firstAttempt.questions.first.questionAr, contains('سؤال 0'));
+    expect(retryAttempt.questions.first.questionAr, contains('سؤال 20'));
+    expect(
+      retryAttempt.questions.map((question) => question.questionAr).toSet(),
+      hasLength(GameConstants.questionsPerStage),
+    );
     controller.dispose();
   });
 
