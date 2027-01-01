@@ -1,9 +1,12 @@
+import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
 import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:provider/provider.dart';
 import '../../core/theme/app_colors.dart';
+import '../../data/services/audio_service.dart';
 
 class YesNoQuizScreen extends StatefulWidget {
   const YesNoQuizScreen({super.key});
@@ -35,9 +38,16 @@ class _YesNoQuizScreenState extends State<YesNoQuizScreen> {
 
   void _answer(String value) {
     if (_chosen != null || _finished) return;
+    final bool isCorrect = value == _questions[_index]['answer'];
     setState(() {
       _chosen = value;
-      if (value == _questions[_index]['answer']) _score++;
+      if (isCorrect) _score++;
+    });
+    final audio = context.read<AudioService>();
+    unawaited(isCorrect ? audio.playCorrect() : audio.playWrong());
+    Future<void>.delayed(const Duration(milliseconds: 900), () {
+      if (!mounted || _chosen != value || _finished) return;
+      _next();
     });
   }
 
@@ -45,6 +55,7 @@ class _YesNoQuizScreenState extends State<YesNoQuizScreen> {
     setState(() {
       if (_index + 1 >= _questions.length) {
         _finished = true;
+        unawaited(context.read<AudioService>().playStagePass());
       } else {
         _index++;
         _chosen = null;
