@@ -175,7 +175,7 @@ class _HomeTileCard extends StatelessWidget {
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(
           gradient: tile.primary ? const LinearGradient(
-            colors: [AppColors.deepGreen, AppColors.green]) : null),
+            colors: [AppColors.deepGreen, AppColors.darkGreen]) : null),
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
@@ -191,7 +191,7 @@ class _HomeTileCard extends StatelessWidget {
             Text(tile.subtitle, textAlign: TextAlign.center, maxLines: 2,
               overflow: TextOverflow.ellipsis,
               style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                color: tile.primary ? AppColors.white : AppColors.textSecondary)),
+                color: tile.primary ? AppColors.white : AppColors.mutedInk)),
           ],
         ),
       ),
