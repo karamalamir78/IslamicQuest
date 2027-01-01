@@ -1,6 +1,9 @@
+import 'dart:async';
 import 'dart:math';
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 import '../../core/theme/app_colors.dart';
+import '../../data/services/audio_service.dart';
 
 class IslamicHistoryQuizScreen extends StatefulWidget {
   const IslamicHistoryQuizScreen({super.key});
@@ -45,9 +48,16 @@ class _IslamicHistoryQuizScreenState extends State<IslamicHistoryQuizScreen> {
 
   void _answer(int value) {
     if (_selected != null || _finished) return;
+    final bool isCorrect = value == _questions[_index]['a'];
     setState(() {
       _selected = value;
-      if (value == _questions[_index]['a']) _score++;
+      if (isCorrect) _score++;
+    });
+    final audio = context.read<AudioService>();
+    unawaited(isCorrect ? audio.playCorrect() : audio.playWrong());
+    Future<void>.delayed(const Duration(milliseconds: 900), () {
+      if (!mounted || _selected != value || _finished) return;
+      _next();
     });
   }
 
@@ -55,6 +65,7 @@ class _IslamicHistoryQuizScreenState extends State<IslamicHistoryQuizScreen> {
     setState(() {
       if (_index == _questions.length - 1) {
         _finished = true;
+        unawaited(context.read<AudioService>().playStagePass());
       } else {
         _index++;
         _selected = null;
