@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:io';
 import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -61,7 +62,7 @@ class _YesNoQuizScreenState extends State<YesNoQuizScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('مسابقة نعم أو لا')),
+      appBar: AppBar(title: const Text('مسابقة نعم أم لا')),
       body: FutureBuilder<List<Map<String, dynamic>>>(
         future: _load,
         builder: (context, snapshot) {
