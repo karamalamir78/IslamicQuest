@@ -11,7 +11,6 @@ class StageIntroScreen extends StatelessWidget {
   const StageIntroScreen({super.key, this.stageNumber});
   final int? stageNumber;
 
-
   @override
   Widget build(BuildContext context) {
     final QuizController quizController = context.watch<QuizController>();
@@ -21,9 +20,7 @@ class StageIntroScreen extends StatelessWidget {
     final String categoryName = isArabic ? 'الثقافة الإسلامية العامة' : 'General Islamic Knowledge';
 
     return Scaffold(
-      appBar: AppBar(
-        title: Text(l10n.stageLabel(stage)),
-      ),
+      appBar: AppBar(title: Text(l10n.stageLabel(stage))),
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.all(24),
@@ -41,28 +38,24 @@ class StageIntroScreen extends StatelessWidget {
                 child: Column(
                   children: [
                     Text(
-                      l10n.stageLabel(stageNumber),
+                      l10n.stageLabel(stage),
                       style: Theme.of(context).textTheme.labelLarge?.copyWith(
-                            color: AppColors.gold,
-                            fontWeight: FontWeight.w800,
-                          ),
+                        color: AppColors.gold,
+                        fontWeight: FontWeight.w800,
+                      ),
                     ),
                     const SizedBox(height: 10),
                     Text(
                       categoryName,
                       textAlign: TextAlign.center,
-                      style:
-                          Theme.of(context).textTheme.headlineSmall?.copyWith(
-                                color: AppColors.deepGreen,
-                                fontWeight: FontWeight.w800,
-                              ),
+                      style: Theme.of(context).textTheme.headlineSmall?.copyWith(
+                        color: AppColors.deepGreen,
+                        fontWeight: FontWeight.w800,
+                      ),
                     ),
                     const SizedBox(height: 20),
                     Container(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 16,
-                        vertical: 10,
-                      ),
+                      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
                       decoration: BoxDecoration(
                         color: AppColors.cream,
                         borderRadius: BorderRadius.circular(12),
@@ -72,10 +65,9 @@ class StageIntroScreen extends StatelessWidget {
                           GameConstants.questionsPerStage,
                           GameConstants.passThresholdForStage(stage),
                         ),
-                        style:
-                            Theme.of(context).textTheme.titleMedium?.copyWith(
-                                  fontWeight: FontWeight.w700,
-                                ),
+                        style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                          fontWeight: FontWeight.w700,
+                        ),
                       ),
                     ),
                   ],
