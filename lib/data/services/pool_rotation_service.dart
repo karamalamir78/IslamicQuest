@@ -21,7 +21,7 @@ class PoolRotationService {
       throw StateError('No question pools configured for $categoryId');
     }
     final storedIndex = progress.poolIndexFor(categoryId);
-    return ((storedIndex % poolCount) + poolCount) % poolCount;
+    return storedIndex < 0 ? 0 : storedIndex;
   }
 
   Future<GameProgress> rotatePool(
