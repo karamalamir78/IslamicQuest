@@ -16,8 +16,7 @@ class PoolRotationService {
         'Unknown question category',
       ),
     );
-    final poolCount = category.pools.length;
-    if (poolCount == 0) {
+    if (category.pools.isEmpty) {
       throw StateError('No question pools configured for $categoryId');
     }
     final storedIndex = progress.poolIndexFor(categoryId);
@@ -29,9 +28,6 @@ class PoolRotationService {
     String categoryId,
   ) async {
     final int currentIndex = currentPoolIndex(current, categoryId);
-    final category = GameConstants.categories.firstWhere(
-      (item) => item.id == categoryId,
-    );
     // Keep a monotonically increasing retry counter. QuestionRepository
     // uses it to select a different window even when only one asset exists.
     final int nextIndex = currentIndex + 1;
