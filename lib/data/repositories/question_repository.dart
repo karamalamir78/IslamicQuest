@@ -19,8 +19,6 @@ class QuestionRepository {
 
   static const String _apiBase = 'https://islamicquiz.i8x.net/api';
 
-  // Resolve IDs from /categories at runtime. The API's IDs are data, not
-  // constants: hard-coding them previously mapped some stages to wrong topics.
   static const Map<String, List<String>> _categoryAliases = {
     'quran': ['tafseer', 'tafsir', 'التفسير'],
     'aqeedah': ['aqeedah', 'العقيدة'],
@@ -44,14 +42,10 @@ class QuestionRepository {
     if (category.pools.isEmpty) {
       throw StateError('No question pools configured for $categoryId');
     }
-    // poolIndex is a retry rotation counter, not just a file index.
-    // Categories may currently contain one asset file, so preserve the
-    // counter and rotate through the validated questions within that file.
     final int safeIndex = poolIndex < 0 ? 0 : poolIndex;
     final String fileName =
         category.pools[safeIndex % category.pools.length];
 
-    // Prefer source questions. A successful page is cached on-device for offline replay.
     final List<Question>? apiQuestions =
         await _loadQuestionsFromApi(categoryId, safeIndex + 1);
     if (apiQuestions != null &&
@@ -69,7 +63,7 @@ class QuestionRepository {
     final validQuestions =
         questions.where((question) => question.isValidForQuiz).toList();
     final int stageNumber = int.tryParse(categoryId.split('_').last) ?? 1;
-    final int requiredQuestions = GameConstants.questionsPerStage;
+    const int requiredQuestions = GameConstants.questionsPerStage;
     final int baseStart =
         (stageNumber - 1) * GameConstants.questionsPerStage;
     if (validQuestions.length < GameConstants.totalStages * requiredQuestions) {
@@ -80,9 +74,6 @@ class QuestionRepository {
       );
     }
 
-    // On a failed attempt, move forward through the bank by one stage-sized
-    // window. Wrap at the end while keeping all questions in this attempt
-    // unique. This provides a genuinely different retry even with one asset.
     final int start =
         (baseStart + safeIndex * requiredQuestions) % validQuestions.length;
     final List<Question> rotatedQuestions = List<Question>.generate(
@@ -157,8 +148,6 @@ class QuestionRepository {
       return cached;
     }
 
-    // Local persistence is optional: a storage plugin failure must not prevent
-    // online loading or crash the quiz. The in-memory cache still works.
     SharedPreferences? prefs;
     try {
       prefs = await SharedPreferences.getInstance();
@@ -180,9 +169,7 @@ class QuestionRepository {
         } catch (_) {
           try {
             await prefs.remove(cacheKey);
-          } catch (_) {
-            // Ignore an unreadable or non-removable cache entry.
-          }
+          } catch (_) {}
         }
       }
     } catch (_) {
@@ -220,9 +207,7 @@ class QuestionRepository {
       if (prefs != null) {
         try {
           await prefs.setString(cacheKey, jsonEncode(rawQuestions));
-        } catch (_) {
-          // Keep the valid in-memory result even if disk caching is unavailable.
-        }
+        } catch (_) {}
       }
       return questions;
     } catch (_) {
