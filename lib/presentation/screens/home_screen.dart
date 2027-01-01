@@ -12,6 +12,7 @@ import 'settings_screen.dart';
 import 'stage_intro_screen.dart';
 import 'stages_archive_screen.dart';
 import 'yes_no_quiz_screen.dart';
+import 'islamic_history_quiz_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -58,6 +59,12 @@ class _HomeScreenState extends State<HomeScreen> {
         subtitle: locale.isArabic ? 'اختبر معلوماتك بـ 300 سؤال' : 'Test yourself with 300 questions',
         icon: Icons.rule_rounded,
         onTap: () => _open(const YesNoQuizScreen()),
+      ),
+      _HomeTile(
+        title: locale.isArabic ? 'تاريخ الإسلام' : 'Islamic History',
+        subtitle: locale.isArabic ? 'اختبر معلوماتك في السيرة والتاريخ الإسلامي' : 'Explore the Seerah and Islamic history',
+        icon: Icons.account_balance_rounded,
+        onTap: () => _open(const IslamicHistoryQuizScreen()),
       ),
       _HomeTile(
         title: l10n.settings,
