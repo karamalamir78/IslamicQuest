@@ -10,7 +10,6 @@ import '../../game/quiz_controller.dart';
 import '../../data/services/audio_service.dart';
 import 'settings_screen.dart';
 import 'stage_intro_screen.dart';
-import 'stages_archive_screen.dart';
 import 'yes_no_quiz_screen.dart';
 import 'islamic_history_quiz_screen.dart';
 
@@ -41,18 +40,11 @@ class _HomeScreenState extends State<HomeScreen> {
     final progress = quiz.progress;
     final tiles = <_HomeTile>[
       _HomeTile(
-        title: progress.totalScore > 0 || progress.currentStage > 1
-            ? l10n.continueGame : l10n.startGame,
-        subtitle: locale.isArabic ? 'تابع مسابقة المراحل' : 'Continue the stage quiz',
+        title: locale.isArabic ? 'مراحل' : 'Stages',
+        subtitle: locale.isArabic ? 'ابدأ أو تابع مسابقة المراحل' : 'Start or continue the stage quiz',
         icon: Icons.play_circle_fill_rounded,
         onTap: () => _open(const StageIntroScreen()),
         primary: true,
-      ),
-      _HomeTile(
-        title: locale.isArabic ? 'مراحل وأسئلة سابقة' : 'Stages & past questions',
-        subtitle: locale.isArabic ? 'استعرض المراحل وبنك الأسئلة' : 'Browse stages and question bank',
-        icon: Icons.history_edu_rounded,
-        onTap: () => _open(const StagesArchiveScreen()),
       ),
       _HomeTile(
         title: locale.isArabic ? 'نعم أو لا' : 'Yes or No',
@@ -133,8 +125,8 @@ class _HomeScreenState extends State<HomeScreen> {
                   physics: const NeverScrollableScrollPhysics(),
                   itemCount: tiles.length,
                   gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-                    crossAxisCount: 2, crossAxisSpacing: 12, mainAxisSpacing: 12,
-                    childAspectRatio: 1.18,
+                    crossAxisCount: 2, crossAxisSpacing: 12, mainAxisSpacing: 14,
+                    childAspectRatio: 0.92,
                   ),
                   itemBuilder: (context, index) {
                     final tile = tiles[index];
@@ -179,14 +171,14 @@ class _HomeTileCard extends StatelessWidget {
     child: InkWell(
       onTap: tile.onTap,
       child: Container(
-        padding: const EdgeInsets.all(12),
+        padding: const EdgeInsets.all(10),
         decoration: BoxDecoration(
           gradient: tile.primary ? const LinearGradient(
             colors: [AppColors.deepGreen, AppColors.darkGreen]) : null),
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Icon(tile.icon, size: 32,
+            Icon(tile.icon, size: 30,
               color: tile.primary ? AppColors.white : AppColors.deepGreen),
             const SizedBox(height: 8),
             Text(tile.title, textAlign: TextAlign.center, maxLines: 2,
