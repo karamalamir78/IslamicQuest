@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:math';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import '../../core/theme/app_colors.dart';
 
 class YesNoQuizScreen extends StatefulWidget {
@@ -23,8 +24,7 @@ class _YesNoQuizScreenState extends State<YesNoQuizScreen> {
   }
 
   Future<List<Map<String, dynamic>>> _readQuestions() async {
-    final encoded = await DefaultAssetBundle.of(context)
-        .loadString('assets/questions/islamic_true_false_300.json.gz.b64');
+    final encoded = await rootBundle.loadString('assets/questions/islamic_true_false_300.json.gz.b64');
     final decoded = utf8.decode(gzip.decode(base64.decode(encoded.trim())));
     final list = (jsonDecode(decoded) as List).whereType<Map>()
         .map((e) => Map<String, dynamic>.from(e)).toList();
