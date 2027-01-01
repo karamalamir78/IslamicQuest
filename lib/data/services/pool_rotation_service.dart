@@ -32,7 +32,9 @@ class PoolRotationService {
     final category = GameConstants.categories.firstWhere(
       (item) => item.id == categoryId,
     );
-    final int nextIndex = (currentIndex + 1) % category.pools.length;
+    // Keep a monotonically increasing retry counter. QuestionRepository
+    // uses it to select a different window even when only one asset exists.
+    final int nextIndex = currentIndex + 1;
     final Map<String, int> updatedMap = Map<String, int>.from(
       current.poolIndexByCategory,
     )..[categoryId] = nextIndex;
