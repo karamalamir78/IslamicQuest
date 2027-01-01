@@ -44,10 +44,12 @@ class QuestionRepository {
     if (category.pools.isEmpty) {
       throw StateError('No question pools configured for $categoryId');
     }
-    final int safeIndex =
-        ((poolIndex % category.pools.length) + category.pools.length) %
-        category.pools.length;
-    final String fileName = category.pools[safeIndex];
+    // poolIndex is a retry rotation counter, not just a file index.
+    // Categories may currently contain one asset file, so preserve the
+    // counter and rotate through the validated questions within that file.
+    final int safeIndex = poolIndex < 0 ? 0 : poolIndex;
+    final String fileName =
+        category.pools[safeIndex % category.pools.length];
 
     // Prefer source questions. A successful page is cached on-device for offline replay.
     final List<Question>? apiQuestions =
@@ -67,19 +69,32 @@ class QuestionRepository {
     final validQuestions =
         questions.where((question) => question.isValidForQuiz).toList();
     final int stageNumber = int.tryParse(categoryId.split('_').last) ?? 1;
-    final int start = (stageNumber - 1) * GameConstants.questionsPerStage;
-    final int end = start + GameConstants.questionsPerStage;
-    if (validQuestions.length < end) {
+    final int requiredQuestions = GameConstants.questionsPerStage;
+    final int baseStart =
+        (stageNumber - 1) * GameConstants.questionsPerStage;
+    if (validQuestions.length < GameConstants.totalStages * requiredQuestions) {
       throw StateError(
         'Insufficient valid questions for $categoryId. '
-        'Expected $end, found ${validQuestions.length}.',
+        'Expected at least ${GameConstants.totalStages * requiredQuestions}, '
+        'found ${validQuestions.length}.',
       );
     }
+
+    // On a failed attempt, move forward through the bank by one stage-sized
+    // window. Wrap at the end while keeping all questions in this attempt
+    // unique. This provides a genuinely different retry even with one asset.
+    final int start =
+        (baseStart + safeIndex * requiredQuestions) % validQuestions.length;
+    final List<Question> rotatedQuestions = List<Question>.generate(
+      requiredQuestions,
+      (index) => validQuestions[(start + index) % validQuestions.length],
+      growable: false,
+    );
     return QuestionPool(
       categoryId: category.id,
       poolIndex: safeIndex,
       assetFile: fileName,
-      questions: validQuestions.sublist(start, end),
+      questions: rotatedQuestions,
     );
   }
 
