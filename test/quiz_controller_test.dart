@@ -151,6 +151,19 @@ void main() {
     controller.dispose();
   });
 
+  test('persists retry rotation counter across progress reloads', () async {
+    final String categoryId = GameConstants.categories.first.id;
+    final GameProgress initial = storageService.loadProgress();
+
+    final GameProgress firstRetry =
+        await poolRotationService.rotatePool(initial, categoryId);
+    final GameProgress secondRetry =
+        await poolRotationService.rotatePool(firstRetry, categoryId);
+
+    expect(secondRetry.poolIndexFor(categoryId), 2);
+    expect(storageService.loadProgress().poolIndexFor(categoryId), 2);
+  });
+
   test('uses the requested pass threshold for each stage range', () {
     expect(GameConstants.passThresholdForStage(1), 12);
     expect(GameConstants.passThresholdForStage(5), 12);
