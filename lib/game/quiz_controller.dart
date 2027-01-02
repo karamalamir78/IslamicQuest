@@ -25,7 +25,9 @@ class QuizController extends ChangeNotifier {
     required QuestionRepository questionRepository,
     required PoolRotationService poolRotationService,
     Random? random,
-  })  : _storageService = storageService,
+    Duration feedbackAdvanceDelay = GameConstants.feedbackAdvanceDelay,
+  })  : _feedbackAdvanceDelay = feedbackAdvanceDelay,
+        _storageService = storageService,
         _audioService = audioService,
         _questionRepository = questionRepository,
         _poolRotationService = poolRotationService,
@@ -36,6 +38,7 @@ class QuizController extends ChangeNotifier {
   final QuestionRepository _questionRepository;
   final PoolRotationService _poolRotationService;
   final Random _random;
+  final Duration _feedbackAdvanceDelay;
 
   Timer? _questionTimer;
   Timer? _feedbackTimer;
@@ -206,7 +209,7 @@ class QuizController extends ChangeNotifier {
 
   void _scheduleAdvance() {
     _feedbackTimer?.cancel();
-    _feedbackTimer = Timer(GameConstants.feedbackAdvanceDelay, () {
+    _feedbackTimer = Timer(_feedbackAdvanceDelay, () {
       _advanceQuestionOrFinishStage();
     });
   }

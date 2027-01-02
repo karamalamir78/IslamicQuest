@@ -10,8 +10,8 @@ import 'data/services/storage_service.dart';
 import 'game/quiz_controller.dart';
 import 'presentation/screens/splash_screen.dart';
 
-class NoorQuestApp extends StatelessWidget {
-  const NoorQuestApp({
+class NoorAlIslamApp extends StatelessWidget {
+  const NoorAlIslamApp({
     super.key,
     required this.storageService,
     required this.audioService,

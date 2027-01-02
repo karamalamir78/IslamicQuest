@@ -12,13 +12,14 @@ Future<void> main() async {
   final SharedPreferences prefs = await SharedPreferences.getInstance();
   final StorageService storageService = StorageService(prefs);
   final AudioService audioService = AudioService(storageService);
+  await audioService.initialize();
   final QuestionRepository questionRepository = QuestionRepository();
   final PoolRotationService poolRotationService = PoolRotationService(
     storageService,
   );
 
   runApp(
-    NoorQuestApp(
+    NoorAlIslamApp(
       storageService: storageService,
       audioService: audioService,
       questionRepository: questionRepository,

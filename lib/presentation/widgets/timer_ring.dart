@@ -16,7 +16,6 @@ class TimerRing extends StatelessWidget {
     final double progress = totalSeconds > 0
         ? (secondsRemaining / totalSeconds).clamp(0.0, 1.0)
         : 0.0;
-
     final Color ringColor = secondsRemaining <= 5
         ? AppColors.wrongRed
         : secondsRemaining <= 10
@@ -32,7 +31,7 @@ class TimerRing extends StatelessWidget {
           CircularProgressIndicator(
             value: progress,
             strokeWidth: 3.5,
-            backgroundColor: AppColors.white.withValues(alpha: 0.25),
+            backgroundColor: AppColors.white.withOpacity(0.25),
             valueColor: AlwaysStoppedAnimation<Color>(ringColor),
           ),
           Center(

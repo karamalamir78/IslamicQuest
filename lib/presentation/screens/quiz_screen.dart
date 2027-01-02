@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../../core/constants/game_constants.dart';
@@ -5,6 +6,7 @@ import '../../core/localization/app_localizations.dart';
 import '../../core/localization/locale_controller.dart';
 import '../../core/theme/app_colors.dart';
 import '../../data/models/question.dart';
+import '../../data/services/audio_service.dart';
 import '../../game/quiz_controller.dart';
 import '../widgets/answer_button.dart';
 import '../widgets/feedback_overlay.dart';
@@ -73,9 +75,41 @@ class _QuizScreenState extends State<QuizScreen> {
                 ? Center(
                     child: Padding(
                       padding: const EdgeInsets.all(24),
-                      child: Text(
-                        l10n.errorLoadingQuestions,
-                        textAlign: TextAlign.center,
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          const Icon(
+                            Icons.error_outline,
+                            size: 48,
+                            color: AppColors.wrongRed,
+                          ),
+                          const SizedBox(height: 12),
+                          Text(
+                            l10n.errorLoadingQuestions,
+                            textAlign: TextAlign.center,
+                          ),
+                          const SizedBox(height: 20),
+                          SizedBox(
+                            width: double.infinity,
+                            child: ElevatedButton(
+                              onPressed: controller.isLoading
+                                  ? null
+                                  : () {
+                                      unawaited(context.read<AudioService>().playTap());
+                                      controller.startStage();
+                                    },
+                              child: Text(l10n.retry),
+                            ),
+                          ),
+                          TextButton(
+                            onPressed: () {
+                              unawaited(context.read<AudioService>().playTap());
+                              Navigator.of(context)
+                                  .popUntil((route) => route.isFirst);
+                            },
+                            child: Text(l10n.backToHome),
+                          ),
+                        ],
                       ),
                     ),
                   )
@@ -124,10 +158,13 @@ class _QuizScreenState extends State<QuizScreen> {
                                     showResult: controller.isLocked,
                                     isSelected: isSelected,
                                     isCorrect: isCorrect,
-                                    onTap: () => controller.submitAnswer(
-                                      option,
-                                      isArabic: isArabic,
-                                    ),
+                                    onTap: () {
+                                      unawaited(context.read<AudioService>().playSelect());
+                                      controller.submitAnswer(
+                                        option,
+                                        isArabic: isArabic,
+                                      );
+                                    },
                                   );
                                 },
                               ),

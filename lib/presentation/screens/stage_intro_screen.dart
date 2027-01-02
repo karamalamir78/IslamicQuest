@@ -2,47 +2,25 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../../core/constants/game_constants.dart';
 import '../../core/localization/app_localizations.dart';
+import '../../core/localization/locale_controller.dart';
 import '../../core/theme/app_colors.dart';
 import '../../game/quiz_controller.dart';
 import 'quiz_screen.dart';
 
 class StageIntroScreen extends StatelessWidget {
-  const StageIntroScreen({super.key});
-
-  String _categoryTitle(AppLocalizations l10n, String categoryId) {
-    switch (categoryId) {
-      case 'quran':
-        return l10n.categoryQuran;
-      case 'hadith':
-        return l10n.categoryHadith;
-      case 'seerah':
-        return l10n.categorySeerah;
-      case 'companions':
-        return l10n.categoryCompanions;
-      case 'fiqh':
-        return l10n.categoryFiqh;
-      case 'aqeedah':
-        return l10n.categoryAqeedah;
-      case 'prophets':
-        return l10n.categoryProphets;
-      case 'pillars':
-      default:
-        return l10n.categoryPillars;
-    }
-  }
+  const StageIntroScreen({super.key, this.stageNumber});
+  final int? stageNumber;
 
   @override
   Widget build(BuildContext context) {
     final QuizController quizController = context.watch<QuizController>();
     final l10n = context.l10n;
-    final int stageNumber = quizController.currentStageNumber;
-    final String categoryName =
-        _categoryTitle(l10n, quizController.currentCategory.id);
+    final bool isArabic = context.watch<LocaleController>().isArabic;
+    final int stage = stageNumber ?? quizController.currentStageNumber;
+    final String categoryName = isArabic ? 'الثقافة الإسلامية العامة' : 'General Islamic Knowledge';
 
     return Scaffold(
-      appBar: AppBar(
-        title: Text(l10n.stageLabel(stageNumber)),
-      ),
+      appBar: AppBar(title: Text(l10n.stageLabel(stage))),
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.all(24),
@@ -60,28 +38,24 @@ class StageIntroScreen extends StatelessWidget {
                 child: Column(
                   children: [
                     Text(
-                      l10n.stageLabel(stageNumber),
+                      l10n.stageLabel(stage),
                       style: Theme.of(context).textTheme.labelLarge?.copyWith(
-                            color: AppColors.gold,
-                            fontWeight: FontWeight.w800,
-                          ),
+                        color: AppColors.gold,
+                        fontWeight: FontWeight.w800,
+                      ),
                     ),
                     const SizedBox(height: 10),
                     Text(
                       categoryName,
                       textAlign: TextAlign.center,
-                      style:
-                          Theme.of(context).textTheme.headlineSmall?.copyWith(
-                                color: AppColors.deepGreen,
-                                fontWeight: FontWeight.w800,
-                              ),
+                      style: Theme.of(context).textTheme.headlineSmall?.copyWith(
+                        color: AppColors.deepGreen,
+                        fontWeight: FontWeight.w800,
+                      ),
                     ),
                     const SizedBox(height: 20),
                     Container(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 16,
-                        vertical: 10,
-                      ),
+                      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
                       decoration: BoxDecoration(
                         color: AppColors.cream,
                         borderRadius: BorderRadius.circular(12),
@@ -89,12 +63,11 @@ class StageIntroScreen extends StatelessWidget {
                       child: Text(
                         l10n.stageRulesSummary(
                           GameConstants.questionsPerStage,
-                          GameConstants.passThreshold,
+                          GameConstants.passThresholdForStage(stage),
                         ),
-                        style:
-                            Theme.of(context).textTheme.titleMedium?.copyWith(
-                                  fontWeight: FontWeight.w700,
-                                ),
+                        style: Theme.of(context).textTheme.titleMedium?.copyWith(
+                          fontWeight: FontWeight.w700,
+                        ),
                       ),
                     ),
                   ],
@@ -103,7 +76,7 @@ class StageIntroScreen extends StatelessWidget {
               const Spacer(),
               ElevatedButton(
                 onPressed: () async {
-                  await quizController.startStage(stageNumber: stageNumber);
+                  await quizController.startStage(stageNumber: stage);
                   if (!context.mounted) return;
                   Navigator.of(context).pushReplacement(
                     MaterialPageRoute<void>(builder: (_) => const QuizScreen()),

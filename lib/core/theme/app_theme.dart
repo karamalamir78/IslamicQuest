@@ -1,16 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
 import 'app_colors.dart';
 
 class AppTheme {
   AppTheme._();
 
   static ThemeData buildTheme(Locale locale) {
-    final bool isArabic = locale.languageCode == 'ar';
-    final TextTheme baseTextTheme = isArabic
-        ? GoogleFonts.cairoTextTheme()
-        : GoogleFonts.interTextTheme();
-
     final ColorScheme colorScheme = ColorScheme.fromSeed(
       seedColor: AppColors.deepGreen,
       primary: AppColors.deepGreen,
@@ -24,20 +18,22 @@ class AppTheme {
       brightness: Brightness.light,
     );
 
+    final TextTheme baseTextTheme = ThemeData.light().textTheme.apply(
+          bodyColor: AppColors.ink,
+          displayColor: AppColors.ink,
+        );
+
     return ThemeData(
       useMaterial3: true,
       colorScheme: colorScheme,
       scaffoldBackgroundColor: AppColors.cream,
-      textTheme: baseTextTheme.apply(
-        bodyColor: AppColors.ink,
-        displayColor: AppColors.ink,
-      ),
-      appBarTheme: AppBarTheme(
+      textTheme: baseTextTheme,
+      appBarTheme: const AppBarTheme(
         backgroundColor: AppColors.deepGreen,
         foregroundColor: AppColors.white,
         elevation: 0,
         centerTitle: true,
-        titleTextStyle: (isArabic ? GoogleFonts.cairo : GoogleFonts.inter)(
+        titleTextStyle: TextStyle(
           fontSize: 20,
           fontWeight: FontWeight.w700,
           color: AppColors.white,
@@ -51,7 +47,7 @@ class AppTheme {
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(14),
           ),
-          textStyle: (isArabic ? GoogleFonts.cairo : GoogleFonts.inter)(
+          textStyle: const TextStyle(
             fontSize: 16,
             fontWeight: FontWeight.w700,
           ),

@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:math';
+
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:noorquest/core/constants/game_constants.dart';
@@ -20,8 +21,8 @@ class _FakeAssetBundle extends CachingAssetBundle {
 
   @override
   Future<String> loadString(String key, {bool cache = true}) async {
-    final List> items = >[];
-    for (int i = 0; i < GameConstants.questionsPerStage; i++) {
+    final List<Map<String, dynamic>> items = <Map<String, dynamic>>[];
+    for (int i = 0; i < GameConstants.totalStages * GameConstants.questionsPerStage; i++) {
       items.add(<String, dynamic>{
         'q': 'سؤال $i في $key',
         'q_en': 'Question $i in $key',
@@ -38,20 +39,20 @@ class _FakeAssetBundle extends CachingAssetBundle {
 }
 
 class _SilentAudioService extends AudioService {
-  _SilentAudioService(super.storageService);
+  // Keep the explicit constructor: AudioService exposes its storage dependency
+  // as a private field-formal parameter from another library.
+  // ignore: use_super_parameters
+  _SilentAudioService(StorageService storageService)
+      : super(storageService, player: null);
 
   @override
   Future<void> playCorrect() async {}
-
   @override
   Future<void> playWrong() async {}
-
   @override
   Future<void> playTimeout() async {}
-
   @override
   Future<void> playStagePass() async {}
-
   @override
   Future<void> playStageFail() async {}
 }
@@ -71,62 +72,110 @@ void main() {
     repository = QuestionRepository(bundle: _FakeAssetBundle());
   });
 
-  test('rotates pool on failure (< 15/20) and retries with pool2', () async {
+  test('retries the same stage pool on failure (< 12/20)', () async {
     final QuizController controller = QuizController(
       storageService: storageService,
       audioService: _SilentAudioService(storageService),
       questionRepository: repository,
       poolRotationService: poolRotationService,
       random: Random(42),
+      feedbackAdvanceDelay: const Duration(milliseconds: 1),
     );
-
     await controller.startStage(stageNumber: 1);
     expect(controller.activePoolIndex, 0);
-
     for (int i = 0; i < GameConstants.questionsPerStage; i++) {
-      final String chosenOption = i < 14
+      final String chosenOption = i < 9
           ? controller.currentQuestion!.wrongEn.first
           : controller.currentQuestion!.correctEn;
       controller.submitAnswer(chosenOption, isArabic: false);
-      await Future<void>.delayed(
-        GameConstants.feedbackAdvanceDelay + const Duration(milliseconds: 50),
-      );
+      await Future<void>.delayed(const Duration(milliseconds: 10));
     }
-
     expect(controller.stageCompleted, isTrue);
     expect(controller.lastStageResult?.passed, isFalse);
     expect(controller.activePoolIndex, 1);
     expect(controller.progress.totalScore, 0);
+    final firstAttempt = await repository.loadPool(
+      categoryId: GameConstants.categories.first.id,
+      poolIndex: 0,
+    );
+    final retryAttempt = await repository.loadPool(
+      categoryId: GameConstants.categories.first.id,
+      poolIndex: 1,
+    );
+    expect(firstAttempt.questions.first.questionAr, contains('سؤال 0'));
+    expect(retryAttempt.questions.first.questionAr, contains('سؤال 20'));
+    expect(
+      retryAttempt.questions.map((question) => question.questionAr).toSet(),
+      hasLength(GameConstants.questionsPerStage),
+    );
+    controller.dispose();
   });
 
-  test('advances stage and banks score on pass (>= 15/20)', () async {
+  test('advances stage and banks score on pass (>= 12/20)', () async {
     final QuizController controller = QuizController(
       storageService: storageService,
       audioService: _SilentAudioService(storageService),
       questionRepository: repository,
       poolRotationService: poolRotationService,
       random: Random(42),
+      feedbackAdvanceDelay: const Duration(milliseconds: 1),
     );
-
     await controller.startStage(stageNumber: 1);
-
     for (int i = 0; i < GameConstants.questionsPerStage; i++) {
-      final String chosenOption = i < 15
+      final String chosenOption = i < 12
           ? controller.currentQuestion!.correctEn
           : controller.currentQuestion!.wrongEn.first;
       controller.submitAnswer(chosenOption, isArabic: false);
-      await Future<void>.delayed(
-        GameConstants.feedbackAdvanceDelay + const Duration(milliseconds: 50),
-      );
+      await Future<void>.delayed(const Duration(milliseconds: 10));
     }
-
     expect(controller.stageCompleted, isTrue);
     expect(controller.lastStageResult?.passed, isTrue);
     expect(controller.progress.currentStage, 2);
-    expect(
-      controller.progress.totalScore,
-      15 * GameConstants.pointsPerCorrectAnswer,
+    expect(controller.progress.totalScore, 12 * GameConstants.pointsPerCorrectAnswer);
+    controller.dispose();
+  });
+
+  test('loads a distinct 20-question slice for stage 2', () async {
+    final QuizController controller = QuizController(
+      storageService: storageService,
+      audioService: _SilentAudioService(storageService),
+      questionRepository: repository,
+      poolRotationService: poolRotationService,
+      random: Random(42),
+      feedbackAdvanceDelay: const Duration(milliseconds: 1),
     );
+    await controller.startStage(stageNumber: 2);
+    expect(controller.currentQuestion, isNotNull);
+    expect(controller.currentQuestion!.questionAr, contains('سؤال 20'));
+    expect(controller.questions, hasLength(GameConstants.questionsPerStage));
+    controller.dispose();
+  });
+
+  test('persists retry rotation counter across progress reloads', () async {
+    final String categoryId = GameConstants.categories.first.id;
+    final GameProgress initial = storageService.loadProgress();
+
+    final GameProgress firstRetry =
+        await poolRotationService.rotatePool(initial, categoryId);
+    final GameProgress secondRetry =
+        await poolRotationService.rotatePool(firstRetry, categoryId);
+
+    expect(secondRetry.poolIndexFor(categoryId), 2);
+    expect(storageService.loadProgress().poolIndexFor(categoryId), 2);
+  });
+
+  test('uses the requested pass threshold for each stage range', () {
+    expect(GameConstants.passThresholdForStage(1), 12);
+    expect(GameConstants.passThresholdForStage(5), 12);
+    expect(GameConstants.passThresholdForStage(6), 14);
+    expect(GameConstants.passThresholdForStage(10), 14);
+    expect(GameConstants.passThresholdForStage(11), 16);
+    expect(GameConstants.passThresholdForStage(20), 16);
+    expect(GameConstants.passThresholdForStage(21), 18);
+    expect(GameConstants.passThresholdForStage(30), 18);
+    expect(GameConstants.passThresholdForStage(31), 19);
+    expect(GameConstants.passThresholdForStage(40), 19);
+    expect(GameConstants.passThresholdForStage(41), 20);
   });
 
   test('verifies initial progress and score evaluator tiers', () {

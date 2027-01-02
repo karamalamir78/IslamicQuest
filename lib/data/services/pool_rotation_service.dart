@@ -8,7 +8,19 @@ class PoolRotationService {
   final StorageService _storageService;
 
   int currentPoolIndex(GameProgress progress, String categoryId) {
-    return progress.poolIndexFor(categoryId) % GameConstants.poolsPerCategory;
+    final category = GameConstants.categories.firstWhere(
+      (item) => item.id == categoryId,
+      orElse: () => throw ArgumentError.value(
+        categoryId,
+        'categoryId',
+        'Unknown question category',
+      ),
+    );
+    if (category.pools.isEmpty) {
+      throw StateError('No question pools configured for $categoryId');
+    }
+    final storedIndex = progress.poolIndexFor(categoryId);
+    return storedIndex < 0 ? 0 : storedIndex;
   }
 
   Future<GameProgress> rotatePool(
@@ -16,7 +28,9 @@ class PoolRotationService {
     String categoryId,
   ) async {
     final int currentIndex = currentPoolIndex(current, categoryId);
-    final int nextIndex = (currentIndex + 1) % GameConstants.poolsPerCategory;
+    // Keep a monotonically increasing retry counter. QuestionRepository
+    // uses it to select a different window even when only one asset exists.
+    final int nextIndex = currentIndex + 1;
     final Map<String, int> updatedMap = Map<String, int>.from(
       current.poolIndexByCategory,
     )..[categoryId] = nextIndex;
