@@ -54,6 +54,7 @@ class _IslamicHistoryQuizScreenState extends State<IslamicHistoryQuizScreen> {
       if (isCorrect) _score++;
     });
     final audio = context.read<AudioService>();
+    unawaited(audio.playSelect());
     unawaited(isCorrect ? audio.playCorrect() : audio.playWrong());
     Future<void>.delayed(const Duration(milliseconds: 900), () {
       if (!mounted || _selected != value || _finished) return;
@@ -74,6 +75,7 @@ class _IslamicHistoryQuizScreenState extends State<IslamicHistoryQuizScreen> {
   }
 
   void _restart() {
+    unawaited(context.read<AudioService>().playTap());
     setState(() {
       _index = 0;
       _score = 0;
@@ -134,9 +136,6 @@ class _IslamicHistoryQuizScreenState extends State<IslamicHistoryQuizScreen> {
                   if (_selected != null) ...[
                     Text(_selected == answer ? 'إجابة صحيحة' : 'الإجابة الصحيحة: ${options[answer]}',
                       textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.bold)),
-                    const SizedBox(height: 8),
-                    ElevatedButton(onPressed: _next,
-                      child: Text(_index == _questions.length - 1 ? 'عرض النتيجة' : 'السؤال التالي')),
                   ],
                 ]),
         ),

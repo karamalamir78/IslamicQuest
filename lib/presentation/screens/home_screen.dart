@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -29,6 +30,7 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   void _open(Widget screen) {
+    unawaited(context.read<AudioService>().playTap());
     Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => screen));
   }
 

@@ -1,6 +1,5 @@
 import 'dart:async';
 import 'dart:convert';
-import 'dart:io';
 import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -44,6 +43,7 @@ class _YesNoQuizScreenState extends State<YesNoQuizScreen> {
       if (isCorrect) _score++;
     });
     final audio = context.read<AudioService>();
+    unawaited(audio.playSelect());
     unawaited(isCorrect ? audio.playCorrect() : audio.playWrong());
     Future<void>.delayed(const Duration(milliseconds: 900), () {
       if (!mounted || _chosen != value || _finished) return;
@@ -64,6 +64,7 @@ class _YesNoQuizScreenState extends State<YesNoQuizScreen> {
   }
 
   void _restart() {
+    unawaited(context.read<AudioService>().playTap());
     setState(() {
       _index = 0; _score = 0; _chosen = null; _finished = false;
       _load = _readQuestions();
@@ -144,11 +145,6 @@ class _YesNoQuizScreenState extends State<YesNoQuizScreen> {
                     minimumSize: const Size.fromHeight(56)),
                   child: const Text('لا', style: TextStyle(fontSize: 20)))),
               ]),
-              if (_chosen != null) ...[
-                const SizedBox(height: 10),
-                ElevatedButton(onPressed: _next,
-                  child: Text(_index + 1 == _questions.length ? 'عرض النتيجة' : 'السؤال التالي')),
-              ],
             ]),
           ));
         },
